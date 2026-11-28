@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 97745,
-    "lost": 23097,
+    "won": 97748,
+    "lost": 23091,
     "rate": 80.9,
-    "total": 120842,
+    "total": 120839,
     "last_24h": {
-      "won": 880,
+      "won": 883,
       "lost": 211,
       "rate": 80.7,
-      "total": 1091
+      "total": 1094
     },
     "all": {
-      "won": 108365,
-      "lost": 55956,
-      "total": 164321,
+      "won": 108368,
+      "lost": 55958,
+      "total": 164326,
       "rate": 65.9,
-      "excluded": 43479
+      "excluded": 43487
     }
   },
   "by_day": [
@@ -37,7 +37,7 @@
     {
       "label": "Sunday",
       "rate": 80.7,
-      "count": 27600
+      "count": 27599
     },
     {
       "label": "Thursday",
@@ -47,7 +47,7 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 18207
+      "count": 18205
     },
     {
       "label": "Saturday",
@@ -69,12 +69,12 @@
     {
       "label": "12:00",
       "rate": 81.3,
-      "count": 8473
+      "count": 8472
     },
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 9607
+      "count": 9606
     },
     {
       "label": "14:00",
@@ -84,7 +84,7 @@
     {
       "label": "15:00",
       "rate": 81.1,
-      "count": 12311
+      "count": 12312
     },
     {
       "label": "16:00",
@@ -99,12 +99,12 @@
     {
       "label": "18:00",
       "rate": 80.6,
-      "count": 13012
+      "count": 13009
     },
     {
       "label": "19:00",
       "rate": 80.7,
-      "count": 11490
+      "count": 11492
     },
     {
       "label": "20:00",
@@ -113,8 +113,8 @@
     },
     {
       "label": "11:00",
-      "rate": 80.6,
-      "count": 6841
+      "rate": 80.7,
+      "count": 6840
     },
     {
       "label": "05:00",
@@ -239,6 +239,11 @@
       "count": 24
     },
     {
+      "team": "Enugu Rangers",
+      "rate": 95.65,
+      "count": 23
+    },
+    {
       "team": "Weymouth",
       "rate": 95.45,
       "count": 22
@@ -250,11 +255,6 @@
     },
     {
       "team": "Jeunesse Sporti",
-      "rate": 95.45,
-      "count": 22
-    },
-    {
-      "team": "Enugu Rangers",
       "rate": 95.45,
       "count": 22
     },
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 165881,
-    "elite_pattern": 44944,
-    "scanner_pattern": 104073,
-    "elite_satir": 74848,
-    "scanner_satir": 122098,
-    "skorlanan": 1562,
+    "gecmis_satir": 165891,
+    "elite_pattern": 44947,
+    "scanner_pattern": 104076,
+    "elite_satir": 74855,
+    "scanner_satir": 122099,
+    "skorlanan": 1569,
     "min_ornek": 10,
-    "guncelleme": "2026-11-29T00:18:07"
+    "guncelleme": "2026-11-29T00:28:10"
   }
 }
