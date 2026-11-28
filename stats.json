@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 97735,
-    "lost": 23096,
+    "won": 97745,
+    "lost": 23097,
     "rate": 80.9,
-    "total": 120831,
+    "total": 120842,
     "last_24h": {
-      "won": 870,
+      "won": 880,
       "lost": 211,
-      "rate": 80.5,
-      "total": 1081
+      "rate": 80.7,
+      "total": 1091
     },
     "all": {
-      "won": 108363,
-      "lost": 55953,
-      "total": 164316,
+      "won": 108365,
+      "lost": 55956,
+      "total": 164321,
       "rate": 65.9,
-      "excluded": 43485
+      "excluded": 43479
     }
   },
   "by_day": [
@@ -32,7 +32,7 @@
     {
       "label": "Wednesday",
       "rate": 81.8,
-      "count": 9177
+      "count": 9179
     },
     {
       "label": "Sunday",
@@ -47,12 +47,12 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 18206
+      "count": 18207
     },
     {
       "label": "Saturday",
       "rate": 80.8,
-      "count": 40523
+      "count": 40531
     }
   ],
   "by_hour": [
@@ -104,7 +104,7 @@
     {
       "label": "19:00",
       "rate": 80.7,
-      "count": 11479
+      "count": 11490
     },
     {
       "label": "20:00",
@@ -550,17 +550,17 @@
     },
     {
       "name": "Match Result 1",
-      "won": 2890,
-      "lost": 582,
-      "rate": 83.24,
-      "count": 3472
+      "won": 2891,
+      "lost": 583,
+      "rate": 83.22,
+      "count": 3474
     },
     {
       "name": "Both Teams to Score - No",
-      "won": 1014,
+      "won": 1015,
       "lost": 208,
-      "rate": 82.98,
-      "count": 1222
+      "rate": 82.99,
+      "count": 1223
     }
   ],
   "top_odds": [
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 165881,
-    "elite_pattern": 44940,
-    "scanner_pattern": 104066,
-    "elite_satir": 74843,
+    "elite_pattern": 44944,
+    "scanner_pattern": 104073,
+    "elite_satir": 74848,
     "scanner_satir": 122098,
-    "skorlanan": 1582,
+    "skorlanan": 1562,
     "min_ornek": 10,
-    "guncelleme": "2026-11-29T00:08:36"
+    "guncelleme": "2026-11-29T00:18:07"
   }
 }
