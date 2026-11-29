@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 97852,
-    "lost": 23115,
+    "won": 97849,
+    "lost": 23116,
     "rate": 80.9,
-    "total": 120967,
+    "total": 120965,
     "last_24h": {
-      "won": 957,
+      "won": 958,
       "lost": 227,
       "rate": 80.8,
-      "total": 1184
+      "total": 1185
     },
     "all": {
       "won": 108464,
       "lost": 56004,
       "total": 164468,
       "rate": 65.9,
-      "excluded": 43501
+      "excluded": 43503
     }
   },
   "by_day": [
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.8,
-      "count": 40652
+      "count": 40650
     }
   ],
   "by_hour": [
@@ -79,12 +79,12 @@
     {
       "label": "14:00",
       "rate": 80.9,
-      "count": 13090
+      "count": 13091
     },
     {
       "label": "15:00",
       "rate": 81.1,
-      "count": 12315
+      "count": 12312
     },
     {
       "label": "16:00",
@@ -515,10 +515,10 @@
     },
     {
       "name": "1st Half Result 1",
-      "won": 406,
+      "won": 403,
       "lost": 67,
-      "rate": 85.84,
-      "count": 473
+      "rate": 85.74,
+      "count": 470
     },
     {
       "name": "Over 0.5 Goals",
@@ -557,10 +557,10 @@
     },
     {
       "name": "Both Teams to Score - No",
-      "won": 1018,
+      "won": 1017,
       "lost": 208,
-      "rate": 83.03,
-      "count": 1226
+      "rate": 83.02,
+      "count": 1225
     }
   ],
   "top_odds": [
@@ -661,8 +661,8 @@
     },
     {
       "odd": 1.45,
-      "rate": 84.36,
-      "count": 326
+      "rate": 84.16,
+      "count": 322
     }
   ],
   "top_matches": [
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 165906,
-    "elite_pattern": 45010,
+    "gecmis_satir": 165913,
+    "elite_pattern": 45009,
     "scanner_pattern": 104173,
-    "elite_satir": 74873,
-    "scanner_satir": 122132,
-    "skorlanan": 1440,
+    "elite_satir": 74878,
+    "scanner_satir": 122133,
+    "skorlanan": 1451,
     "min_ornek": 10,
-    "guncelleme": "2026-11-29T03:18:28"
+    "guncelleme": "2026-11-29T03:29:14"
   }
 }
