@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 97903,
+    "won": 97905,
     "lost": 23134,
     "rate": 80.9,
-    "total": 121037,
+    "total": 121039,
     "last_24h": {
-      "won": 966,
-      "lost": 225,
-      "rate": 81.1,
-      "total": 1191
+      "won": 958,
+      "lost": 226,
+      "rate": 80.9,
+      "total": 1184
     },
     "all": {
       "won": 108517,
       "lost": 56030,
       "total": 164547,
       "rate": 65.9,
-      "excluded": 43510
+      "excluded": 43508
     }
   },
   "by_day": [
@@ -37,7 +37,7 @@
     {
       "label": "Sunday",
       "rate": 80.7,
-      "count": 27634
+      "count": 27636
     },
     {
       "label": "Thursday",
@@ -104,7 +104,7 @@
     {
       "label": "19:00",
       "rate": 80.7,
-      "count": 11549
+      "count": 11548
     },
     {
       "label": "20:00",
@@ -133,8 +133,8 @@
     },
     {
       "label": "01:00",
-      "rate": 81.0,
-      "count": 1131
+      "rate": 80.9,
+      "count": 1135
     },
     {
       "label": "06:00",
@@ -154,7 +154,7 @@
     {
       "label": "00:00",
       "rate": 81.6,
-      "count": 1693
+      "count": 1692
     },
     {
       "label": "21:00",
@@ -543,10 +543,10 @@
     },
     {
       "name": "Match Result 1",
-      "won": 2898,
+      "won": 2899,
       "lost": 582,
       "rate": 83.28,
-      "count": 3480
+      "count": 3481
     },
     {
       "name": "Over 3.5 Goals",
@@ -661,8 +661,8 @@
     },
     {
       "odd": 1.44,
-      "rate": 83.77,
-      "count": 567
+      "rate": 83.92,
+      "count": 566
     }
   ],
   "top_matches": [
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 165933,
-    "elite_pattern": 45028,
+    "gecmis_satir": 165935,
+    "elite_pattern": 45026,
     "scanner_pattern": 104237,
-    "elite_satir": 74888,
-    "scanner_satir": 122181,
-    "skorlanan": 1394,
+    "elite_satir": 74877,
+    "scanner_satir": 122173,
+    "skorlanan": 1388,
     "min_ornek": 10,
-    "guncelleme": "2026-11-29T07:14:29"
+    "guncelleme": "2026-11-29T07:26:57"
   }
 }
