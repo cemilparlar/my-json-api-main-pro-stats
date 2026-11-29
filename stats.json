@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 97966,
-    "lost": 23139,
+    "won": 97977,
+    "lost": 23140,
     "rate": 80.9,
-    "total": 121105,
+    "total": 121117,
     "last_24h": {
-      "won": 957,
-      "lost": 226,
-      "rate": 80.9,
-      "total": 1183
+      "won": 970,
+      "lost": 227,
+      "rate": 81.0,
+      "total": 1197
     },
     "all": {
       "won": 108606,
       "lost": 56071,
       "total": 164677,
       "rate": 66.0,
-      "excluded": 43572
+      "excluded": 43560
     }
   },
   "by_day": [
@@ -37,12 +37,12 @@
     {
       "label": "Sunday",
       "rate": 80.7,
-      "count": 27713
+      "count": 27727
     },
     {
       "label": "Thursday",
       "rate": 81.5,
-      "count": 7127
+      "count": 7126
     },
     {
       "label": "Friday",
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.8,
-      "count": 40670
+      "count": 40669
     }
   ],
   "by_hour": [
@@ -119,7 +119,7 @@
     {
       "label": "05:00",
       "rate": 81.2,
-      "count": 2618
+      "count": 2617
     },
     {
       "label": "09:00",
@@ -138,8 +138,8 @@
     },
     {
       "label": "06:00",
-      "rate": 80.8,
-      "count": 655
+      "rate": 80.9,
+      "count": 669
     },
     {
       "label": "07:00",
@@ -173,8 +173,8 @@
     },
     {
       "label": "04:00",
-      "rate": 82.6,
-      "count": 407
+      "rate": 82.8,
+      "count": 406
     }
   ],
   "top_teams": [
@@ -508,10 +508,10 @@
     },
     {
       "name": "Match Result 2",
-      "won": 1094,
+      "won": 1093,
       "lost": 179,
-      "rate": 85.94,
-      "count": 1273
+      "rate": 85.93,
+      "count": 1272
     },
     {
       "name": "1st Half Result 1",
@@ -530,9 +530,9 @@
     {
       "name": "Handicap (0:1) 2",
       "won": 1948,
-      "lost": 349,
-      "rate": 84.81,
-      "count": 2297
+      "lost": 348,
+      "rate": 84.84,
+      "count": 2296
     },
     {
       "name": "Total Goals 2-3",
@@ -557,10 +557,10 @@
     },
     {
       "name": "Both Teams to Score - No",
-      "won": 1018,
+      "won": 1019,
       "lost": 208,
-      "rate": 83.03,
-      "count": 1226
+      "rate": 83.05,
+      "count": 1227
     }
   ],
   "top_odds": [
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 166062,
-    "elite_pattern": 45078,
-    "scanner_pattern": 104284,
-    "elite_satir": 74945,
-    "scanner_satir": 122247,
-    "skorlanan": 1418,
+    "gecmis_satir": 166056,
+    "elite_pattern": 45093,
+    "scanner_pattern": 104322,
+    "elite_satir": 74935,
+    "scanner_satir": 122232,
+    "skorlanan": 1384,
     "min_ornek": 10,
-    "guncelleme": "2026-11-29T11:05:25"
+    "guncelleme": "2026-11-29T11:15:44"
   }
 }
