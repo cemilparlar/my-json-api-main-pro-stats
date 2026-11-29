@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 97880,
-    "lost": 23127,
+    "won": 97884,
+    "lost": 23130,
     "rate": 80.9,
-    "total": 121007,
+    "total": 121014,
     "last_24h": {
-      "won": 950,
-      "lost": 222,
-      "rate": 81.1,
-      "total": 1172
+      "won": 953,
+      "lost": 223,
+      "rate": 81.0,
+      "total": 1176
     },
     "all": {
-      "won": 108492,
-      "lost": 56012,
-      "total": 164504,
+      "won": 108493,
+      "lost": 56013,
+      "total": 164506,
       "rate": 66.0,
-      "excluded": 43497
+      "excluded": 43492
     }
   },
   "by_day": [
@@ -27,17 +27,17 @@
     {
       "label": "Tuesday",
       "rate": 81.0,
-      "count": 9862
+      "count": 9863
     },
     {
       "label": "Wednesday",
       "rate": 81.8,
-      "count": 9180
+      "count": 9181
     },
     {
       "label": "Sunday",
       "rate": 80.7,
-      "count": 27611
+      "count": 27615
     },
     {
       "label": "Thursday",
@@ -47,7 +47,7 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 18210
+      "count": 18211
     },
     {
       "label": "Saturday",
@@ -84,7 +84,7 @@
     {
       "label": "15:00",
       "rate": 81.1,
-      "count": 12313
+      "count": 12314
     },
     {
       "label": "16:00",
@@ -104,7 +104,7 @@
     {
       "label": "19:00",
       "rate": 80.7,
-      "count": 11547
+      "count": 11549
     },
     {
       "label": "20:00",
@@ -114,7 +114,7 @@
     {
       "label": "11:00",
       "rate": 80.7,
-      "count": 6841
+      "count": 6842
     },
     {
       "label": "05:00",
@@ -154,7 +154,7 @@
     {
       "label": "00:00",
       "rate": 81.6,
-      "count": 1690
+      "count": 1693
     },
     {
       "label": "21:00",
@@ -529,10 +529,10 @@
     },
     {
       "name": "Handicap (0:1) 2",
-      "won": 1941,
+      "won": 1943,
       "lost": 349,
-      "rate": 84.76,
-      "count": 2290
+      "rate": 84.77,
+      "count": 2292
     },
     {
       "name": "Total Goals 2-3",
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 165924,
-    "elite_pattern": 45018,
-    "scanner_pattern": 104217,
-    "elite_satir": 74885,
-    "scanner_satir": 122166,
+    "elite_pattern": 45021,
+    "scanner_pattern": 104223,
+    "elite_satir": 74886,
+    "scanner_satir": 122170,
     "skorlanan": 1424,
     "min_ornek": 10,
-    "guncelleme": "2026-11-29T05:45:45"
+    "guncelleme": "2026-11-29T05:54:25"
   }
 }
