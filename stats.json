@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 97885,
-    "lost": 23130,
+    "won": 97890,
+    "lost": 23129,
     "rate": 80.9,
-    "total": 121015,
+    "total": 121019,
     "last_24h": {
-      "won": 952,
-      "lost": 223,
+      "won": 960,
+      "lost": 225,
       "rate": 81.0,
-      "total": 1175
+      "total": 1185
     },
     "all": {
-      "won": 108493,
-      "lost": 56013,
-      "total": 164506,
+      "won": 108502,
+      "lost": 56017,
+      "total": 164519,
       "rate": 66.0,
-      "excluded": 43491
+      "excluded": 43500
     }
   },
   "by_day": [
@@ -37,12 +37,12 @@
     {
       "label": "Sunday",
       "rate": 80.7,
-      "count": 27616
+      "count": 27622
     },
     {
       "label": "Thursday",
       "rate": 81.5,
-      "count": 7130
+      "count": 7128
     },
     {
       "label": "Friday",
@@ -79,7 +79,7 @@
     {
       "label": "14:00",
       "rate": 80.9,
-      "count": 13091
+      "count": 13092
     },
     {
       "label": "15:00",
@@ -133,8 +133,8 @@
     },
     {
       "label": "01:00",
-      "rate": 80.9,
-      "count": 1112
+      "rate": 81.1,
+      "count": 1114
     },
     {
       "label": "06:00",
@@ -164,7 +164,7 @@
     {
       "label": "02:00",
       "rate": 82.3,
-      "count": 575
+      "count": 576
     },
     {
       "label": "03:00",
@@ -529,31 +529,31 @@
     },
     {
       "name": "Handicap (0:1) 2",
-      "won": 1943,
+      "won": 1945,
       "lost": 349,
-      "rate": 84.77,
-      "count": 2292
+      "rate": 84.79,
+      "count": 2294
     },
     {
       "name": "Total Goals 2-3",
-      "won": 332,
+      "won": 331,
       "lost": 63,
-      "rate": 84.05,
-      "count": 395
-    },
-    {
-      "name": "Over 3.5 Goals",
-      "won": 301,
-      "lost": 60,
-      "rate": 83.38,
-      "count": 361
+      "rate": 84.01,
+      "count": 394
     },
     {
       "name": "Match Result 1",
       "won": 2896,
-      "lost": 583,
-      "rate": 83.24,
-      "count": 3479
+      "lost": 582,
+      "rate": 83.27,
+      "count": 3478
+    },
+    {
+      "name": "Over 3.5 Goals",
+      "won": 302,
+      "lost": 61,
+      "rate": 83.2,
+      "count": 363
     },
     {
       "name": "Both Teams to Score - No",
@@ -661,8 +661,8 @@
     },
     {
       "odd": 1.44,
-      "rate": 83.8,
-      "count": 568
+      "rate": 83.77,
+      "count": 567
     }
   ],
   "top_matches": [
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 165924,
-    "elite_pattern": 45021,
-    "scanner_pattern": 104223,
-    "elite_satir": 74886,
-    "scanner_satir": 122170,
-    "skorlanan": 1418,
+    "gecmis_satir": 165926,
+    "elite_pattern": 45022,
+    "scanner_pattern": 104230,
+    "elite_satir": 74884,
+    "scanner_satir": 122167,
+    "skorlanan": 1414,
     "min_ornek": 10,
-    "guncelleme": "2026-11-29T06:02:26"
+    "guncelleme": "2026-11-29T06:12:35"
   }
 }
