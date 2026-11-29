@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 98363,
-    "lost": 23236,
+    "won": 98377,
+    "lost": 23245,
     "rate": 80.9,
-    "total": 121599,
+    "total": 121622,
     "last_24h": {
-      "won": 544,
-      "lost": 123,
-      "rate": 81.6,
-      "total": 667
+      "won": 549,
+      "lost": 128,
+      "rate": 81.1,
+      "total": 677
     },
     "all": {
-      "won": 109030,
-      "lost": 56277,
-      "total": 165307,
+      "won": 109058,
+      "lost": 56301,
+      "total": 165359,
       "rate": 66.0,
-      "excluded": 43708
+      "excluded": 43737
     }
   },
   "by_day": [
@@ -36,8 +36,8 @@
     },
     {
       "label": "Sunday",
-      "rate": 80.8,
-      "count": 28200
+      "rate": 80.7,
+      "count": 28221
     },
     {
       "label": "Thursday",
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.8,
-      "count": 40682
+      "count": 40684
     }
   ],
   "by_hour": [
@@ -74,17 +74,17 @@
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 9745
+      "count": 9747
     },
     {
       "label": "14:00",
       "rate": 80.9,
-      "count": 13204
+      "count": 13205
     },
     {
       "label": "15:00",
       "rate": 81.2,
-      "count": 12338
+      "count": 12356
     },
     {
       "label": "16:00",
@@ -109,7 +109,7 @@
     {
       "label": "20:00",
       "rate": 80.7,
-      "count": 3586
+      "count": 3587
     },
     {
       "label": "11:00",
@@ -129,7 +129,7 @@
     {
       "label": "22:00",
       "rate": 81.3,
-      "count": 2069
+      "count": 2070
     },
     {
       "label": "01:00",
@@ -479,18 +479,18 @@
       "count": 90
     },
     {
+      "name": "HT/FT 2/2",
+      "won": 39,
+      "lost": 5,
+      "rate": 88.64,
+      "count": 44
+    },
+    {
       "name": "Total Goals 6+",
       "won": 7,
       "lost": 1,
       "rate": 87.5,
       "count": 8
-    },
-    {
-      "name": "HT/FT 2/2",
-      "won": 34,
-      "lost": 5,
-      "rate": 87.18,
-      "count": 39
     },
     {
       "name": "Away Team 1st Half Under 0.5",
@@ -508,10 +508,10 @@
     },
     {
       "name": "Match Result 2",
-      "won": 1097,
+      "won": 1098,
       "lost": 182,
-      "rate": 85.77,
-      "count": 1279
+      "rate": 85.78,
+      "count": 1280
     },
     {
       "name": "1st Half Result 1",
@@ -641,8 +641,8 @@
     },
     {
       "odd": 1.46,
-      "rate": 84.64,
-      "count": 306
+      "rate": 84.69,
+      "count": 307
     },
     {
       "odd": 1.6,
@@ -721,6 +721,14 @@
       "odds": "12.80",
       "prediction": "HT/FT 1/X",
       "date": "10.01.2026 14:30"
+    },
+    {
+      "match": "FC Luzern vs FC Winterthur",
+      "ht": "1 - 2",
+      "ft": "1 - 2",
+      "odds": "11.80",
+      "prediction": "HT/FT 2/2",
+      "date": "15.03.2026 15:30"
     },
     {
       "match": "Ml Vitebsk vs Dnepr Mogilev",
@@ -1057,24 +1065,16 @@
       "odds": "5.30",
       "prediction": "HT/FT X/X",
       "date": "12.02.2026 20:00"
-    },
-    {
-      "match": "Oulu vs Seinajoen Jk",
-      "ht": "0 - 0",
-      "ft": "0 - 0",
-      "odds": "5.25",
-      "prediction": "HT/FT X/X",
-      "date": "31.08.2026 16:00"
     }
   ],
   "patterns": {
-    "gecmis_satir": 166149,
-    "elite_pattern": 45234,
-    "scanner_pattern": 104724,
-    "elite_satir": 74964,
-    "scanner_satir": 122280,
-    "skorlanan": 841,
+    "gecmis_satir": 166156,
+    "elite_pattern": 45222,
+    "scanner_pattern": 104712,
+    "elite_satir": 74954,
+    "scanner_satir": 122294,
+    "skorlanan": 829,
     "min_ornek": 10,
-    "guncelleme": "2026-11-29T20:09:03"
+    "guncelleme": "2026-11-29T20:25:34"
   }
 }
