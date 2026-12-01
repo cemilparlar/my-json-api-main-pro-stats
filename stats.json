@@ -1,9 +1,9 @@
 {
   "summary": {
-    "won": 98804,
-    "lost": 23341,
+    "won": 98801,
+    "lost": 23339,
     "rate": 80.9,
-    "total": 122145,
+    "total": 122140,
     "last_24h": {
       "won": 88,
       "lost": 23,
@@ -15,7 +15,7 @@
       "lost": 56568,
       "total": 166095,
       "rate": 65.9,
-      "excluded": 43950
+      "excluded": 43955
     }
   },
   "by_day": [
@@ -47,12 +47,12 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 18213
+      "count": 18210
     },
     {
       "label": "Saturday",
       "rate": 80.8,
-      "count": 40686
+      "count": 40684
     }
   ],
   "by_hour": [
@@ -123,8 +123,8 @@
     },
     {
       "label": "09:00",
-      "rate": 81.0,
-      "count": 1493
+      "rate": 81.1,
+      "count": 1488
     },
     {
       "label": "22:00",
@@ -393,6 +393,13 @@
       "count": 8
     },
     {
+      "name": "MYN",
+      "won": 6,
+      "lost": 0,
+      "rate": 100.0,
+      "count": 6
+    },
+    {
       "name": "U20EL",
       "won": 11,
       "lost": 0,
@@ -412,13 +419,6 @@
       "lost": 0,
       "rate": 100.0,
       "count": 7
-    },
-    {
-      "name": "ENLK",
-      "won": 10,
-      "lost": 0,
-      "rate": 100.0,
-      "count": 10
     }
   ],
   "top_predictions": [
@@ -529,10 +529,10 @@
     },
     {
       "name": "Handicap (0:1) 2",
-      "won": 1973,
+      "won": 1972,
       "lost": 353,
       "rate": 84.82,
-      "count": 2326
+      "count": 2325
     },
     {
       "name": "Total Goals 2-3",
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 166835,
-    "elite_pattern": 45364,
-    "scanner_pattern": 105048,
-    "elite_satir": 75181,
-    "scanner_satir": 122698,
-    "skorlanan": 757,
+    "gecmis_satir": 166825,
+    "elite_pattern": 45365,
+    "scanner_pattern": 105046,
+    "elite_satir": 75178,
+    "scanner_satir": 122687,
+    "skorlanan": 729,
     "min_ornek": 10,
-    "guncelleme": "2026-12-01T13:28:19"
+    "guncelleme": "2026-12-01T13:37:26"
   }
 }
