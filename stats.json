@@ -1,33 +1,33 @@
 {
   "summary": {
-    "won": 98876,
-    "lost": 23363,
+    "won": 98884,
+    "lost": 23364,
     "rate": 80.9,
-    "total": 122239,
+    "total": 122248,
     "last_24h": {
-      "won": 67,
+      "won": 73,
       "lost": 16,
-      "rate": 80.7,
-      "total": 83
+      "rate": 82.0,
+      "total": 89
     },
     "all": {
-      "won": 109616,
+      "won": 109618,
       "lost": 56616,
-      "total": 166232,
+      "total": 166234,
       "rate": 65.9,
-      "excluded": 43993
+      "excluded": 43986
     }
   },
   "by_day": [
     {
       "label": "Monday",
       "rate": 80.7,
-      "count": 8496
+      "count": 8498
     },
     {
       "label": "Tuesday",
       "rate": 81.0,
-      "count": 9950
+      "count": 9957
     },
     {
       "label": "Wednesday",
@@ -79,7 +79,7 @@
     {
       "label": "14:00",
       "rate": 80.9,
-      "count": 13238
+      "count": 13239
     },
     {
       "label": "15:00",
@@ -94,7 +94,7 @@
     {
       "label": "17:00",
       "rate": 80.7,
-      "count": 11029
+      "count": 11035
     },
     {
       "label": "18:00",
@@ -104,7 +104,7 @@
     {
       "label": "19:00",
       "rate": 80.7,
-      "count": 11597
+      "count": 11599
     },
     {
       "label": "20:00",
@@ -550,10 +550,10 @@
     },
     {
       "name": "Match Result 1",
-      "won": 2929,
+      "won": 2930,
       "lost": 590,
-      "rate": 83.23,
-      "count": 3519
+      "rate": 83.24,
+      "count": 3520
     },
     {
       "name": "Both Teams to Score - No",
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 166888,
-    "elite_pattern": 45383,
-    "scanner_pattern": 105100,
-    "elite_satir": 75199,
-    "scanner_satir": 122754,
-    "skorlanan": 667,
+    "gecmis_satir": 166905,
+    "elite_pattern": 45385,
+    "scanner_pattern": 105108,
+    "elite_satir": 75196,
+    "scanner_satir": 122773,
+    "skorlanan": 685,
     "min_ornek": 10,
-    "guncelleme": "2026-12-01T21:49:21"
+    "guncelleme": "2026-12-01T22:04:40"
   }
 }
