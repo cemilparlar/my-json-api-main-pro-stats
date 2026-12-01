@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 98914,
-    "lost": 23382,
+    "won": 98919,
+    "lost": 23385,
     "rate": 80.9,
-    "total": 122296,
+    "total": 122304,
     "last_24h": {
-      "won": 101,
+      "won": 104,
       "lost": 19,
-      "rate": 84.2,
-      "total": 120
+      "rate": 84.6,
+      "total": 123
     },
     "all": {
-      "won": 109654,
-      "lost": 56634,
-      "total": 166288,
+      "won": 109657,
+      "lost": 56642,
+      "total": 166299,
       "rate": 65.9,
-      "excluded": 43992
+      "excluded": 43995
     }
   },
   "by_day": [
@@ -27,7 +27,7 @@
     {
       "label": "Tuesday",
       "rate": 80.9,
-      "count": 10006
+      "count": 10014
     },
     {
       "label": "Wednesday",
@@ -74,7 +74,7 @@
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 9780
+      "count": 9788
     },
     {
       "label": "14:00",
@@ -529,10 +529,10 @@
     },
     {
       "name": "Handicap (0:1) 2",
-      "won": 1973,
+      "won": 1974,
       "lost": 352,
-      "rate": 84.86,
-      "count": 2325
+      "rate": 84.87,
+      "count": 2326
     },
     {
       "name": "Total Goals 2-3",
@@ -558,9 +558,9 @@
     {
       "name": "Both Teams to Score - No",
       "won": 1031,
-      "lost": 209,
-      "rate": 83.15,
-      "count": 1240
+      "lost": 210,
+      "rate": 83.08,
+      "count": 1241
     }
   ],
   "top_odds": [
@@ -1070,11 +1070,11 @@
   "patterns": {
     "gecmis_satir": 166901,
     "elite_pattern": 45390,
-    "scanner_pattern": 105134,
+    "scanner_pattern": 105138,
     "elite_satir": 75200,
-    "scanner_satir": 122782,
-    "skorlanan": 615,
+    "scanner_satir": 122788,
+    "skorlanan": 612,
     "min_ornek": 10,
-    "guncelleme": "2026-12-01T23:53:04"
+    "guncelleme": "2026-12-02T00:03:03"
   }
 }
