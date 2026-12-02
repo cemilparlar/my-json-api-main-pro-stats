@@ -1,43 +1,43 @@
 {
   "summary": {
-    "won": 99003,
-    "lost": 23409,
+    "won": 99015,
+    "lost": 23415,
     "rate": 80.9,
-    "total": 122412,
+    "total": 122430,
     "last_24h": {
-      "won": 188,
-      "lost": 34,
-      "rate": 84.7,
-      "total": 222
+      "won": 196,
+      "lost": 35,
+      "rate": 84.8,
+      "total": 231
     },
     "all": {
-      "won": 109759,
-      "lost": 56683,
-      "total": 166442,
+      "won": 109764,
+      "lost": 56685,
+      "total": 166449,
       "rate": 65.9,
-      "excluded": 44030
+      "excluded": 44019
     }
   },
   "by_day": [
     {
       "label": "Monday",
       "rate": 80.7,
-      "count": 8492
+      "count": 8493
     },
     {
       "label": "Tuesday",
       "rate": 80.9,
-      "count": 10120
+      "count": 10131
     },
     {
       "label": "Wednesday",
       "rate": 81.7,
-      "count": 9186
+      "count": 9188
     },
     {
       "label": "Sunday",
       "rate": 80.8,
-      "count": 28588
+      "count": 28590
     },
     {
       "label": "Thursday",
@@ -47,12 +47,12 @@
     {
       "label": "Friday",
       "rate": 80.6,
-      "count": 18210
+      "count": 18211
     },
     {
       "label": "Saturday",
       "rate": 80.8,
-      "count": 40692
+      "count": 40693
     }
   ],
   "by_hour": [
@@ -99,12 +99,12 @@
     {
       "label": "18:00",
       "rate": 80.5,
-      "count": 13074
+      "count": 13075
     },
     {
       "label": "19:00",
       "rate": 80.7,
-      "count": 11683
+      "count": 11700
     },
     {
       "label": "20:00",
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 166906,
-    "elite_pattern": 45434,
-    "scanner_pattern": 105259,
-    "elite_satir": 75216,
-    "scanner_satir": 122783,
-    "skorlanan": 472,
+    "elite_pattern": 45443,
+    "scanner_pattern": 105285,
+    "elite_satir": 75222,
+    "scanner_satir": 122793,
+    "skorlanan": 463,
     "min_ornek": 10,
-    "guncelleme": "2026-12-02T03:33:52"
+    "guncelleme": "2026-12-02T03:42:21"
   }
 }
