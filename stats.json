@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 99359,
-    "lost": 23514,
+    "won": 99369,
+    "lost": 23517,
     "rate": 80.9,
-    "total": 122873,
+    "total": 122886,
     "last_24h": {
-      "won": 199,
+      "won": 207,
       "lost": 35,
-      "rate": 85.0,
-      "total": 234
+      "rate": 85.5,
+      "total": 242
     },
     "all": {
       "won": 110129,
       "lost": 56859,
       "total": 166988,
       "rate": 66.0,
-      "excluded": 44115
+      "excluded": 44102
     }
   },
   "by_day": [
@@ -37,12 +37,12 @@
     {
       "label": "Sunday",
       "rate": 80.7,
-      "count": 28604
+      "count": 28606
     },
     {
       "label": "Thursday",
       "rate": 81.6,
-      "count": 7248
+      "count": 7259
     },
     {
       "label": "Friday",
@@ -69,17 +69,17 @@
     {
       "label": "12:00",
       "rate": 81.2,
-      "count": 8628
+      "count": 8629
     },
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 9814
+      "count": 9823
     },
     {
       "label": "14:00",
       "rate": 80.9,
-      "count": 13250
+      "count": 13251
     },
     {
       "label": "15:00",
@@ -89,12 +89,12 @@
     {
       "label": "16:00",
       "rate": 80.6,
-      "count": 10038
+      "count": 10039
     },
     {
       "label": "17:00",
       "rate": 80.7,
-      "count": 11089
+      "count": 11090
     },
     {
       "label": "18:00",
@@ -543,10 +543,10 @@
     },
     {
       "name": "Over 3.5 Goals",
-      "won": 304,
+      "won": 305,
       "lost": 59,
-      "rate": 83.75,
-      "count": 363
+      "rate": 83.79,
+      "count": 364
     },
     {
       "name": "Match Result 1",
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 168284,
-    "elite_pattern": 45655,
-    "scanner_pattern": 105731,
-    "elite_satir": 75897,
-    "scanner_satir": 123913,
-    "skorlanan": 1302,
+    "elite_pattern": 45669,
+    "scanner_pattern": 105754,
+    "elite_satir": 75915,
+    "scanner_satir": 123923,
+    "skorlanan": 1291,
     "min_ornek": 10,
-    "guncelleme": "2026-12-03T18:10:27"
+    "guncelleme": "2026-12-03T18:19:25"
   }
 }
