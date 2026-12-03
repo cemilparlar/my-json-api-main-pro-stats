@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 99325,
+    "won": 99331,
     "lost": 23509,
     "rate": 80.9,
-    "total": 122834,
+    "total": 122840,
     "last_24h": {
-      "won": 201,
-      "lost": 42,
-      "rate": 82.7,
-      "total": 243
+      "won": 200,
+      "lost": 39,
+      "rate": 83.7,
+      "total": 239
     },
     "all": {
       "won": 110089,
       "lost": 56840,
       "total": 166929,
       "rate": 65.9,
-      "excluded": 44095
+      "excluded": 44089
     }
   },
   "by_day": [
@@ -27,7 +27,7 @@
     {
       "label": "Tuesday",
       "rate": 80.9,
-      "count": 10152
+      "count": 10154
     },
     {
       "label": "Wednesday",
@@ -37,17 +37,17 @@
     {
       "label": "Sunday",
       "rate": 80.7,
-      "count": 28606
+      "count": 28605
     },
     {
       "label": "Thursday",
       "rate": 81.6,
-      "count": 7205
+      "count": 7211
     },
     {
       "label": "Friday",
       "rate": 80.6,
-      "count": 18218
+      "count": 18217
     },
     {
       "label": "Saturday",
@@ -64,17 +64,17 @@
     {
       "label": "10:00",
       "rate": 80.1,
-      "count": 4249
+      "count": 4256
     },
     {
       "label": "12:00",
       "rate": 81.3,
-      "count": 8598
+      "count": 8599
     },
     {
       "label": "13:00",
       "rate": 81.2,
-      "count": 9823
+      "count": 9822
     },
     {
       "label": "14:00",
@@ -124,7 +124,7 @@
     {
       "label": "09:00",
       "rate": 81.1,
-      "count": 1500
+      "count": 1499
     },
     {
       "label": "22:00",
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 167978,
-    "elite_pattern": 45631,
-    "scanner_pattern": 105682,
-    "elite_satir": 75780,
-    "scanner_satir": 123685,
-    "skorlanan": 1051,
+    "gecmis_satir": 168021,
+    "elite_pattern": 45633,
+    "scanner_pattern": 105691,
+    "elite_satir": 75811,
+    "scanner_satir": 123725,
+    "skorlanan": 1078,
     "min_ornek": 10,
-    "guncelleme": "2026-12-03T14:55:11"
+    "guncelleme": "2026-12-03T15:06:25"
   }
 }
