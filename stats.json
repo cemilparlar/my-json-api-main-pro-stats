@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 99380,
-    "lost": 23520,
+    "won": 99388,
+    "lost": 23521,
     "rate": 80.9,
-    "total": 122900,
+    "total": 122909,
     "last_24h": {
-      "won": 162,
-      "lost": 21,
-      "rate": 88.5,
-      "total": 183
+      "won": 151,
+      "lost": 18,
+      "rate": 89.3,
+      "total": 169
     },
     "all": {
-      "won": 110147,
+      "won": 110148,
       "lost": 56863,
-      "total": 167010,
+      "total": 167011,
       "rate": 66.0,
-      "excluded": 44110
+      "excluded": 44102
     }
   },
   "by_day": [
@@ -42,7 +42,7 @@
     {
       "label": "Thursday",
       "rate": 81.6,
-      "count": 7273
+      "count": 7282
     },
     {
       "label": "Friday",
@@ -84,7 +84,7 @@
     {
       "label": "15:00",
       "rate": 81.1,
-      "count": 12418
+      "count": 12428
     },
     {
       "label": "16:00",
@@ -99,7 +99,7 @@
     {
       "label": "18:00",
       "rate": 80.5,
-      "count": 13097
+      "count": 13096
     },
     {
       "label": "19:00",
@@ -316,13 +316,6 @@
       "count": 13
     },
     {
-      "name": " KAZKK",
-      "won": 8,
-      "lost": 0,
-      "rate": 100.0,
-      "count": 8
-    },
-    {
       "name": " BELP",
       "won": 7,
       "lost": 0,
@@ -419,6 +412,13 @@
       "lost": 3,
       "rate": 94.44,
       "count": 54
+    },
+    {
+      "name": " MAKE1",
+      "won": 16,
+      "lost": 1,
+      "rate": 94.12,
+      "count": 17
     }
   ],
   "top_predictions": [
@@ -515,10 +515,10 @@
     },
     {
       "name": "Match Result 2",
-      "won": 1119,
+      "won": 1120,
       "lost": 187,
-      "rate": 85.68,
-      "count": 1306
+      "rate": 85.69,
+      "count": 1307
     },
     {
       "name": "Handicap (0:1) 2",
@@ -557,10 +557,10 @@
     },
     {
       "name": "Both Teams to Score - No",
-      "won": 1037,
-      "lost": 210,
-      "rate": 83.16,
-      "count": 1247
+      "won": 1038,
+      "lost": 211,
+      "rate": 83.11,
+      "count": 1249
     }
   ],
   "top_odds": [
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 168470,
-    "elite_pattern": 45672,
-    "scanner_pattern": 105769,
-    "elite_satir": 76018,
-    "scanner_satir": 124083,
-    "skorlanan": 1465,
+    "gecmis_satir": 168492,
+    "elite_pattern": 45676,
+    "scanner_pattern": 105775,
+    "elite_satir": 76036,
+    "scanner_satir": 124104,
+    "skorlanan": 1481,
     "min_ornek": 10,
-    "guncelleme": "2026-12-03T20:08:32"
+    "guncelleme": "2026-12-03T20:18:16"
   }
 }
