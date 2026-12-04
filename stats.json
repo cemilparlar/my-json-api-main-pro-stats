@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 99575,
-    "lost": 23562,
+    "won": 99583,
+    "lost": 23563,
     "rate": 80.9,
-    "total": 123137,
+    "total": 123146,
     "last_24h": {
-      "won": 103,
-      "lost": 20,
-      "rate": 83.7,
-      "total": 123
+      "won": 106,
+      "lost": 22,
+      "rate": 82.8,
+      "total": 128
     },
     "all": {
       "won": 110355,
       "lost": 56965,
       "total": 167320,
       "rate": 66.0,
-      "excluded": 44183
+      "excluded": 44174
     }
   },
   "by_day": [
@@ -37,7 +37,7 @@
     {
       "label": "Sunday",
       "rate": 80.7,
-      "count": 28614
+      "count": 28612
     },
     {
       "label": "Thursday",
@@ -47,12 +47,12 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 18332
+      "count": 18340
     },
     {
       "label": "Saturday",
       "rate": 80.8,
-      "count": 40718
+      "count": 40721
     }
   ],
   "by_hour": [
@@ -74,7 +74,7 @@
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 9851
+      "count": 9852
     },
     {
       "label": "14:00",
@@ -84,22 +84,22 @@
     {
       "label": "15:00",
       "rate": 81.1,
-      "count": 12455
+      "count": 12456
     },
     {
       "label": "16:00",
       "rate": 80.6,
-      "count": 10060
+      "count": 10063
     },
     {
       "label": "17:00",
       "rate": 80.7,
-      "count": 11106
+      "count": 11107
     },
     {
       "label": "18:00",
       "rate": 80.6,
-      "count": 13105
+      "count": 13106
     },
     {
       "label": "19:00",
@@ -124,7 +124,7 @@
     {
       "label": "09:00",
       "rate": 81.1,
-      "count": 1503
+      "count": 1504
     },
     {
       "label": "22:00",
@@ -154,7 +154,7 @@
     {
       "label": "00:00",
       "rate": 81.8,
-      "count": 1745
+      "count": 1746
     },
     {
       "label": "21:00",
@@ -209,17 +209,17 @@
       "count": 28
     },
     {
+      "team": "Schwaben Augsbu",
+      "rate": 96.3,
+      "count": 27
+    },
+    {
       "team": "Albania",
       "rate": 96.3,
       "count": 27
     },
     {
       "team": "Walton And Hers",
-      "rate": 96.15,
-      "count": 26
-    },
-    {
-      "team": "Schwaben Augsbu",
       "rate": 96.15,
       "count": 26
     },
@@ -508,10 +508,10 @@
     },
     {
       "name": "Match Result 2",
-      "won": 1123,
-      "lost": 187,
-      "rate": 85.73,
-      "count": 1310
+      "won": 1128,
+      "lost": 188,
+      "rate": 85.71,
+      "count": 1316
     },
     {
       "name": "Over 0.5 Goals",
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 169490,
-    "elite_pattern": 45758,
-    "scanner_pattern": 105945,
-    "elite_satir": 76538,
-    "scanner_satir": 124940,
-    "skorlanan": 2194,
+    "elite_pattern": 45757,
+    "scanner_pattern": 105943,
+    "elite_satir": 76537,
+    "scanner_satir": 124943,
+    "skorlanan": 2170,
     "min_ornek": 10,
-    "guncelleme": "2026-12-04T20:57:57"
+    "guncelleme": "2026-12-04T21:06:42"
   }
 }
