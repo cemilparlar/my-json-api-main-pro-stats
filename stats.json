@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 99454,
+    "won": 99455,
     "lost": 23535,
     "rate": 80.9,
-    "total": 122989,
+    "total": 122990,
     "last_24h": {
-      "won": 108,
+      "won": 109,
       "lost": 9,
-      "rate": 92.3,
-      "total": 117
+      "rate": 92.4,
+      "total": 118
     },
     "all": {
       "won": 110226,
       "lost": 56897,
       "total": 167123,
       "rate": 66.0,
-      "excluded": 44134
+      "excluded": 44133
     }
   },
   "by_day": [
@@ -42,7 +42,7 @@
     {
       "label": "Thursday",
       "rate": 81.6,
-      "count": 7350
+      "count": 7351
     },
     {
       "label": "Friday",
@@ -109,7 +109,7 @@
     {
       "label": "20:00",
       "rate": 80.7,
-      "count": 3688
+      "count": 3689
     },
     {
       "label": "11:00",
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 169272,
+    "gecmis_satir": 169273,
     "elite_pattern": 45736,
     "scanner_pattern": 105874,
-    "elite_satir": 76494,
-    "scanner_satir": 124781,
-    "skorlanan": 2146,
+    "elite_satir": 76495,
+    "scanner_satir": 124782,
+    "skorlanan": 2145,
     "min_ornek": 10,
-    "guncelleme": "2026-12-04T11:23:41"
+    "guncelleme": "2026-12-04T11:35:31"
   }
 }
