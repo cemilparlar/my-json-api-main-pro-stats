@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 99542,
-    "lost": 23558,
+    "won": 99551,
+    "lost": 23561,
     "rate": 80.9,
-    "total": 123100,
+    "total": 123112,
     "last_24h": {
-      "won": 89,
-      "lost": 16,
-      "rate": 84.8,
-      "total": 105
+      "won": 96,
+      "lost": 17,
+      "rate": 85.0,
+      "total": 113
     },
     "all": {
       "won": 110324,
       "lost": 56941,
       "total": 167265,
       "rate": 66.0,
-      "excluded": 44165
+      "excluded": 44153
     }
   },
   "by_day": [
@@ -27,7 +27,7 @@
     {
       "label": "Tuesday",
       "rate": 80.9,
-      "count": 10155
+      "count": 10156
     },
     {
       "label": "Wednesday",
@@ -47,12 +47,12 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 18295
+      "count": 18305
     },
     {
       "label": "Saturday",
       "rate": 80.8,
-      "count": 40718
+      "count": 40719
     }
   ],
   "by_hour": [
@@ -79,7 +79,7 @@
     {
       "label": "14:00",
       "rate": 80.9,
-      "count": 13266
+      "count": 13278
     },
     {
       "label": "15:00",
@@ -550,17 +550,17 @@
     },
     {
       "name": "Match Result 1",
-      "won": 2952,
-      "lost": 598,
-      "rate": 83.15,
-      "count": 3550
+      "won": 2954,
+      "lost": 599,
+      "rate": 83.14,
+      "count": 3553
     },
     {
       "name": "Both Teams to Score - No",
-      "won": 1044,
-      "lost": 213,
-      "rate": 83.05,
-      "count": 1257
+      "won": 1046,
+      "lost": 214,
+      "rate": 83.02,
+      "count": 1260
     }
   ],
   "top_odds": [
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 169465,
-    "elite_pattern": 45765,
-    "scanner_pattern": 105936,
-    "elite_satir": 76548,
-    "scanner_satir": 124932,
-    "skorlanan": 2234,
+    "elite_pattern": 45761,
+    "scanner_pattern": 105940,
+    "elite_satir": 76546,
+    "scanner_satir": 124936,
+    "skorlanan": 2200,
     "min_ornek": 10,
-    "guncelleme": "2026-12-04T19:09:53"
+    "guncelleme": "2026-12-04T19:18:53"
   }
 }
