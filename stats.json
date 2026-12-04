@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 99504,
-    "lost": 23543,
+    "won": 99517,
+    "lost": 23553,
     "rate": 80.9,
-    "total": 123047,
+    "total": 123070,
     "last_24h": {
-      "won": 73,
-      "lost": 7,
-      "rate": 91.2,
-      "total": 80
+      "won": 75,
+      "lost": 13,
+      "rate": 85.2,
+      "total": 88
     },
     "all": {
-      "won": 110293,
-      "lost": 56926,
-      "total": 167219,
+      "won": 110297,
+      "lost": 56930,
+      "total": 167227,
       "rate": 66.0,
-      "excluded": 44172
+      "excluded": 44157
     }
   },
   "by_day": [
@@ -37,22 +37,22 @@
     {
       "label": "Sunday",
       "rate": 80.7,
-      "count": 28610
+      "count": 28615
     },
     {
       "label": "Thursday",
       "rate": 81.6,
-      "count": 7369
+      "count": 7373
     },
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 18253
+      "count": 18269
     },
     {
       "label": "Saturday",
       "rate": 80.8,
-      "count": 40717
+      "count": 40715
     }
   ],
   "by_hour": [
@@ -64,17 +64,17 @@
     {
       "label": "10:00",
       "rate": 80.2,
-      "count": 4257
+      "count": 4256
     },
     {
       "label": "12:00",
-      "rate": 81.2,
-      "count": 8661
+      "rate": 81.1,
+      "count": 8679
     },
     {
       "label": "13:00",
       "rate": 81.2,
-      "count": 9830
+      "count": 9835
     },
     {
       "label": "14:00",
@@ -84,12 +84,12 @@
     {
       "label": "15:00",
       "rate": 81.1,
-      "count": 12442
+      "count": 12444
     },
     {
       "label": "16:00",
       "rate": 80.6,
-      "count": 10059
+      "count": 10060
     },
     {
       "label": "17:00",
@@ -99,7 +99,7 @@
     {
       "label": "18:00",
       "rate": 80.6,
-      "count": 13105
+      "count": 13106
     },
     {
       "label": "19:00",
@@ -114,7 +114,7 @@
     {
       "label": "11:00",
       "rate": 80.8,
-      "count": 6959
+      "count": 6957
     },
     {
       "label": "05:00",
@@ -134,7 +134,7 @@
     {
       "label": "01:00",
       "rate": 81.1,
-      "count": 1152
+      "count": 1151
     },
     {
       "label": "06:00",
@@ -229,6 +229,11 @@
       "count": 25
     },
     {
+      "team": "Emirates Club",
+      "rate": 95.65,
+      "count": 23
+    },
+    {
       "team": "Enugu Rangers",
       "rate": 95.65,
       "count": 23
@@ -270,11 +275,6 @@
     },
     {
       "team": "Club Atletico Penarol",
-      "rate": 95.0,
-      "count": 20
-    },
-    {
-      "team": "Belconnen Unite",
       "rate": 95.0,
       "count": 20
     }
@@ -407,18 +407,18 @@
       "count": 21
     },
     {
-      "name": "ALU19",
-      "won": 51,
-      "lost": 3,
-      "rate": 94.44,
-      "count": 54
-    },
-    {
       "name": " MAKE1",
       "won": 16,
       "lost": 1,
       "rate": 94.12,
       "count": 17
+    },
+    {
+      "name": "ROK",
+      "won": 13,
+      "lost": 1,
+      "rate": 92.86,
+      "count": 14
     }
   ],
   "top_predictions": [
@@ -507,18 +507,18 @@
       "count": 479
     },
     {
+      "name": "Match Result 2",
+      "won": 1122,
+      "lost": 187,
+      "rate": 85.71,
+      "count": 1309
+    },
+    {
       "name": "Over 0.5 Goals",
       "won": 42,
       "lost": 7,
       "rate": 85.71,
       "count": 49
-    },
-    {
-      "name": "Match Result 2",
-      "won": 1121,
-      "lost": 187,
-      "rate": 85.7,
-      "count": 1308
     },
     {
       "name": "Handicap (0:1) 2",
@@ -549,18 +549,18 @@
       "count": 363
     },
     {
-      "name": "Both Teams to Score - No",
-      "won": 1041,
-      "lost": 211,
-      "rate": 83.15,
-      "count": 1252
-    },
-    {
       "name": "Match Result 1",
       "won": 2952,
-      "lost": 598,
-      "rate": 83.15,
-      "count": 3550
+      "lost": 597,
+      "rate": 83.18,
+      "count": 3549
+    },
+    {
+      "name": "Both Teams to Score - No",
+      "won": 1041,
+      "lost": 212,
+      "rate": 83.08,
+      "count": 1253
     }
   ],
   "top_odds": [
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 169439,
-    "elite_pattern": 45769,
-    "scanner_pattern": 105921,
-    "elite_satir": 76552,
-    "scanner_satir": 124898,
-    "skorlanan": 2254,
+    "elite_pattern": 45758,
+    "scanner_pattern": 105914,
+    "elite_satir": 76535,
+    "scanner_satir": 124897,
+    "skorlanan": 2212,
     "min_ornek": 10,
-    "guncelleme": "2026-12-04T17:48:50"
+    "guncelleme": "2026-12-04T18:07:21"
   }
 }
