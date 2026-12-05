@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 100038,
-    "lost": 23694,
-    "rate": 80.9,
-    "total": 123732,
+    "won": 100069,
+    "lost": 23706,
+    "rate": 80.8,
+    "total": 123775,
     "last_24h": {
-      "won": 328,
-      "lost": 75,
-      "rate": 81.4,
-      "total": 403
+      "won": 359,
+      "lost": 87,
+      "rate": 80.5,
+      "total": 446
     },
     "all": {
-      "won": 110858,
-      "lost": 57214,
-      "total": 168072,
+      "won": 110892,
+      "lost": 57226,
+      "total": 168118,
       "rate": 66.0,
-      "excluded": 44340
+      "excluded": 44343
     }
   },
   "by_day": [
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 41048
+      "count": 41091
     }
   ],
   "by_hour": [
@@ -79,7 +79,7 @@
     {
       "label": "14:00",
       "rate": 80.8,
-      "count": 13290
+      "count": 13333
     },
     {
       "label": "15:00",
@@ -522,10 +522,10 @@
     },
     {
       "name": "Handicap (0:1) 2",
-      "won": 1995,
+      "won": 1996,
       "lost": 358,
       "rate": 84.79,
-      "count": 2353
+      "count": 2354
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -549,18 +549,18 @@
       "count": 365
     },
     {
-      "name": "Match Result 1",
-      "won": 2967,
-      "lost": 603,
+      "name": "Both Teams to Score - No",
+      "won": 1053,
+      "lost": 214,
       "rate": 83.11,
-      "count": 3570
+      "count": 1267
     },
     {
-      "name": "Both Teams to Score - No",
-      "won": 1051,
-      "lost": 214,
-      "rate": 83.08,
-      "count": 1265
+      "name": "Match Result 1",
+      "won": 2968,
+      "lost": 604,
+      "rate": 83.09,
+      "count": 3572
     }
   ],
   "top_odds": [
@@ -606,8 +606,8 @@
     },
     {
       "odd": 1.71,
-      "rate": 86.67,
-      "count": 90
+      "rate": 86.81,
+      "count": 91
     },
     {
       "odd": 1.94,
@@ -655,14 +655,14 @@
       "count": 99
     },
     {
-      "odd": 1.44,
-      "rate": 83.8,
-      "count": 568
-    },
-    {
       "odd": 1.85,
       "rate": 83.78,
       "count": 74
+    },
+    {
+      "odd": 1.99,
+      "rate": 83.72,
+      "count": 43
     }
   ],
   "top_matches": [
@@ -1073,8 +1073,8 @@
     "scanner_pattern": 106461,
     "elite_satir": 76858,
     "scanner_satir": 125491,
-    "skorlanan": 2086,
+    "skorlanan": 2078,
     "min_ornek": 10,
-    "guncelleme": "2026-12-05T18:57:54"
+    "guncelleme": "2026-12-05T19:09:06"
   }
 }
