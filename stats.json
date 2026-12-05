@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 100265,
+    "won": 100269,
     "lost": 23737,
     "rate": 80.9,
-    "total": 124002,
+    "total": 124006,
     "last_24h": {
-      "won": 516,
-      "lost": 127,
+      "won": 521,
+      "lost": 129,
       "rate": 80.2,
-      "total": 643
+      "total": 650
     },
     "all": {
-      "won": 111144,
-      "lost": 57355,
-      "total": 168499,
+      "won": 111170,
+      "lost": 57365,
+      "total": 168535,
       "rate": 66.0,
-      "excluded": 44497
+      "excluded": 44529
     }
   },
   "by_day": [
@@ -32,7 +32,7 @@
     {
       "label": "Wednesday",
       "rate": 81.7,
-      "count": 9449
+      "count": 9448
     },
     {
       "label": "Sunday",
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.8,
-      "count": 41323
+      "count": 41328
     }
   ],
   "by_hour": [
@@ -74,7 +74,7 @@
     {
       "label": "13:00",
       "rate": 81.2,
-      "count": 9959
+      "count": 9958
     },
     {
       "label": "14:00",
@@ -89,7 +89,7 @@
     {
       "label": "16:00",
       "rate": 80.5,
-      "count": 10120
+      "count": 10124
     },
     {
       "label": "17:00",
@@ -99,7 +99,7 @@
     {
       "label": "18:00",
       "rate": 80.5,
-      "count": 13147
+      "count": 13148
     },
     {
       "label": "19:00",
@@ -558,9 +558,9 @@
     {
       "name": "Match Result 1",
       "won": 2967,
-      "lost": 606,
-      "rate": 83.04,
-      "count": 3573
+      "lost": 607,
+      "rate": 83.02,
+      "count": 3574
     }
   ],
   "top_odds": [
@@ -1070,11 +1070,11 @@
   "patterns": {
     "gecmis_satir": 170204,
     "elite_pattern": 45901,
-    "scanner_pattern": 106572,
-    "elite_satir": 76790,
-    "scanner_satir": 125473,
-    "skorlanan": 1713,
+    "scanner_pattern": 106574,
+    "elite_satir": 76791,
+    "scanner_satir": 125470,
+    "skorlanan": 1706,
     "min_ornek": 10,
-    "guncelleme": "2026-12-05T21:19:40"
+    "guncelleme": "2026-12-05T21:29:40"
   }
 }
