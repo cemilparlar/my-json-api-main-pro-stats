@@ -1,43 +1,43 @@
 {
   "summary": {
-    "won": 99954,
-    "lost": 23664,
+    "won": 99994,
+    "lost": 23673,
     "rate": 80.9,
-    "total": 123618,
+    "total": 123667,
     "last_24h": {
-      "won": 306,
-      "lost": 71,
-      "rate": 81.2,
-      "total": 377
+      "won": 338,
+      "lost": 80,
+      "rate": 80.9,
+      "total": 418
     },
     "all": {
-      "won": 110746,
-      "lost": 57176,
-      "total": 167922,
+      "won": 110806,
+      "lost": 57197,
+      "total": 168003,
       "rate": 66.0,
-      "excluded": 44304
+      "excluded": 44336
     }
   },
   "by_day": [
     {
       "label": "Monday",
       "rate": 80.7,
-      "count": 8494
+      "count": 8495
     },
     {
       "label": "Tuesday",
       "rate": 80.9,
-      "count": 10151
+      "count": 10150
     },
     {
       "label": "Wednesday",
       "rate": 81.7,
-      "count": 9452
+      "count": 9453
     },
     {
       "label": "Sunday",
       "rate": 80.7,
-      "count": 28625
+      "count": 28628
     },
     {
       "label": "Thursday",
@@ -47,12 +47,12 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 18582
+      "count": 18581
     },
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 40939
+      "count": 40985
     }
   ],
   "by_hour": [
@@ -68,33 +68,33 @@
     },
     {
       "label": "12:00",
-      "rate": 81.1,
-      "count": 8772
+      "rate": 81.2,
+      "count": 8776
     },
     {
       "label": "13:00",
       "rate": 81.2,
-      "count": 9856
+      "count": 9903
     },
     {
       "label": "14:00",
       "rate": 80.8,
-      "count": 13291
+      "count": 13289
     },
     {
       "label": "15:00",
       "rate": 81.1,
-      "count": 12465
+      "count": 12463
     },
     {
       "label": "16:00",
       "rate": 80.6,
-      "count": 10084
+      "count": 10085
     },
     {
       "label": "17:00",
       "rate": 80.7,
-      "count": 11136
+      "count": 11139
     },
     {
       "label": "18:00",
@@ -104,17 +104,17 @@
     {
       "label": "19:00",
       "rate": 80.7,
-      "count": 11898
+      "count": 11897
     },
     {
       "label": "20:00",
       "rate": 80.7,
-      "count": 3712
+      "count": 3713
     },
     {
       "label": "11:00",
       "rate": 80.8,
-      "count": 6992
+      "count": 6991
     },
     {
       "label": "05:00",
@@ -159,7 +159,7 @@
     {
       "label": "21:00",
       "rate": 80.7,
-      "count": 2014
+      "count": 2013
     },
     {
       "label": "02:00",
@@ -264,6 +264,11 @@
       "count": 22
     },
     {
+      "team": "RC Arbaa",
+      "rate": 95.24,
+      "count": 21
+    },
+    {
       "team": "52 Orduspor FK",
       "rate": 95.24,
       "count": 21
@@ -272,11 +277,6 @@
       "team": "Dominican Republic",
       "rate": 95.24,
       "count": 21
-    },
-    {
-      "team": "Club Atletico Penarol",
-      "rate": 95.0,
-      "count": 20
     }
   ],
   "top_leagues": [
@@ -536,10 +536,10 @@
     },
     {
       "name": "Total Goals 2-3",
-      "won": 336,
+      "won": 339,
       "lost": 64,
-      "rate": 84.0,
-      "count": 400
+      "rate": 84.12,
+      "count": 403
     },
     {
       "name": "Over 3.5 Goals",
@@ -549,18 +549,18 @@
       "count": 366
     },
     {
-      "name": "Match Result 1",
-      "won": 2967,
-      "lost": 603,
-      "rate": 83.11,
-      "count": 3570
+      "name": "Both Teams to Score - No",
+      "won": 1051,
+      "lost": 214,
+      "rate": 83.08,
+      "count": 1265
     },
     {
-      "name": "Both Teams to Score - No",
-      "won": 1050,
-      "lost": 214,
+      "name": "Match Result 1",
+      "won": 2968,
+      "lost": 605,
       "rate": 83.07,
-      "count": 1264
+      "count": 3573
     }
   ],
   "top_odds": [
@@ -580,6 +580,11 @@
       "count": 34
     },
     {
+      "odd": 1.66,
+      "rate": 88.12,
+      "count": 101
+    },
+    {
       "odd": 1.88,
       "rate": 87.88,
       "count": 66
@@ -588,11 +593,6 @@
       "odd": 1.76,
       "rate": 87.7,
       "count": 122
-    },
-    {
-      "odd": 1.66,
-      "rate": 87.25,
-      "count": 102
     },
     {
       "odd": 1.95,
@@ -621,28 +621,18 @@
     },
     {
       "odd": 1.72,
-      "rate": 85.16,
-      "count": 128
+      "rate": 85.04,
+      "count": 127
     },
     {
-      "odd": 1.86,
-      "rate": 84.95,
-      "count": 93
-    },
-    {
-      "odd": 1.85,
-      "rate": 84.93,
-      "count": 73
+      "odd": 1.59,
+      "rate": 84.92,
+      "count": 179
     },
     {
       "odd": 1.6,
       "rate": 84.57,
       "count": 162
-    },
-    {
-      "odd": 1.59,
-      "rate": 84.44,
-      "count": 180
     },
     {
       "odd": 1.9,
@@ -655,6 +645,11 @@
       "count": 314
     },
     {
+      "odd": 1.86,
+      "rate": 84.04,
+      "count": 94
+    },
+    {
       "odd": 1.64,
       "rate": 83.84,
       "count": 99
@@ -663,6 +658,11 @@
       "odd": 1.44,
       "rate": 83.8,
       "count": 568
+    },
+    {
+      "odd": 1.85,
+      "rate": 83.78,
+      "count": 74
     }
   ],
   "top_matches": [
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 170097,
-    "elite_pattern": 45853,
-    "scanner_pattern": 106299,
-    "elite_satir": 76851,
-    "scanner_satir": 125459,
-    "skorlanan": 2184,
+    "elite_pattern": 45881,
+    "scanner_pattern": 106377,
+    "elite_satir": 76835,
+    "scanner_satir": 125440,
+    "skorlanan": 2095,
     "min_ornek": 10,
-    "guncelleme": "2026-12-05T17:55:52"
+    "guncelleme": "2026-12-05T18:04:47"
   }
 }
