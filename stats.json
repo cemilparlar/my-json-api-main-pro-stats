@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 100343,
-    "lost": 23751,
+    "won": 100369,
+    "lost": 23764,
     "rate": 80.9,
-    "total": 124094,
+    "total": 124133,
     "last_24h": {
-      "won": 604,
-      "lost": 146,
-      "rate": 80.5,
-      "total": 750
+      "won": 627,
+      "lost": 158,
+      "rate": 79.9,
+      "total": 785
     },
     "all": {
-      "won": 111254,
-      "lost": 57408,
-      "total": 168662,
+      "won": 111266,
+      "lost": 57414,
+      "total": 168680,
       "rate": 66.0,
-      "excluded": 44568
+      "excluded": 44547
     }
   },
   "by_day": [
@@ -27,12 +27,12 @@
     {
       "label": "Tuesday",
       "rate": 80.9,
-      "count": 10146
+      "count": 10148
     },
     {
       "label": "Wednesday",
       "rate": 81.7,
-      "count": 9445
+      "count": 9446
     },
     {
       "label": "Sunday",
@@ -47,12 +47,12 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 18576
+      "count": 18573
     },
     {
       "label": "Saturday",
-      "rate": 80.8,
-      "count": 41430
+      "rate": 80.7,
+      "count": 41469
     }
   ],
   "by_hour": [
@@ -69,22 +69,22 @@
     {
       "label": "12:00",
       "rate": 81.1,
-      "count": 8769
+      "count": 8773
     },
     {
       "label": "13:00",
       "rate": 81.2,
-      "count": 9957
+      "count": 9956
     },
     {
       "label": "14:00",
       "rate": 80.8,
-      "count": 13371
+      "count": 13374
     },
     {
       "label": "15:00",
       "rate": 81.1,
-      "count": 12654
+      "count": 12660
     },
     {
       "label": "16:00",
@@ -93,8 +93,8 @@
     },
     {
       "label": "17:00",
-      "rate": 80.7,
-      "count": 11195
+      "rate": 80.6,
+      "count": 11222
     },
     {
       "label": "18:00",
@@ -466,10 +466,10 @@
     },
     {
       "name": "Handicap (1:0) 2",
-      "won": 81,
+      "won": 82,
       "lost": 10,
-      "rate": 89.01,
-      "count": 91
+      "rate": 89.13,
+      "count": 92
     },
     {
       "name": "HT/FT 2/2",
@@ -501,10 +501,10 @@
     },
     {
       "name": "1st Half Result 1",
-      "won": 413,
+      "won": 414,
       "lost": 68,
-      "rate": 85.86,
-      "count": 481
+      "rate": 85.89,
+      "count": 482
     },
     {
       "name": "Over 0.5 Goals",
@@ -515,17 +515,17 @@
     },
     {
       "name": "Match Result 2",
-      "won": 1136,
+      "won": 1138,
       "lost": 191,
-      "rate": 85.61,
-      "count": 1327
+      "rate": 85.63,
+      "count": 1329
     },
     {
       "name": "Handicap (0:1) 2",
-      "won": 2000,
+      "won": 2001,
       "lost": 361,
-      "rate": 84.71,
-      "count": 2361
+      "rate": 84.72,
+      "count": 2362
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -557,10 +557,10 @@
     },
     {
       "name": "Match Result 1",
-      "won": 2968,
-      "lost": 607,
-      "rate": 83.02,
-      "count": 3575
+      "won": 2970,
+      "lost": 608,
+      "rate": 83.01,
+      "count": 3578
     }
   ],
   "top_odds": [
@@ -595,6 +595,11 @@
       "count": 46
     },
     {
+      "odd": 1.9,
+      "rate": 86.96,
+      "count": 46
+    },
+    {
       "odd": 2.03,
       "rate": 86.84,
       "count": 38
@@ -603,11 +608,6 @@
       "odd": 1.71,
       "rate": 86.81,
       "count": 91
-    },
-    {
-      "odd": 1.9,
-      "rate": 86.67,
-      "count": 45
     },
     {
       "odd": 1.94,
@@ -636,8 +636,8 @@
     },
     {
       "odd": 1.6,
-      "rate": 85.09,
-      "count": 161
+      "rate": 84.57,
+      "count": 162
     },
     {
       "odd": 1.59,
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 170263,
-    "elite_pattern": 45927,
-    "scanner_pattern": 106654,
-    "elite_satir": 76806,
-    "scanner_satir": 125494,
-    "skorlanan": 1627,
+    "gecmis_satir": 170260,
+    "elite_pattern": 45934,
+    "scanner_pattern": 106665,
+    "elite_satir": 76795,
+    "scanner_satir": 125503,
+    "skorlanan": 1590,
     "min_ornek": 10,
-    "guncelleme": "2026-12-05T22:45:03"
+    "guncelleme": "2026-12-05T22:57:30"
   }
 }
