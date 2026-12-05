@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 100217,
-    "lost": 23729,
+    "won": 100235,
+    "lost": 23730,
     "rate": 80.9,
-    "total": 123946,
+    "total": 123965,
     "last_24h": {
-      "won": 472,
-      "lost": 111,
-      "rate": 81.0,
-      "total": 583
+      "won": 495,
+      "lost": 120,
+      "rate": 80.5,
+      "total": 615
     },
     "all": {
-      "won": 111090,
-      "lost": 57326,
-      "total": 168416,
+      "won": 111115,
+      "lost": 57343,
+      "total": 168458,
       "rate": 66.0,
-      "excluded": 44470
+      "excluded": 44493
     }
   },
   "by_day": [
@@ -32,12 +32,12 @@
     {
       "label": "Wednesday",
       "rate": 81.7,
-      "count": 9449
+      "count": 9448
     },
     {
       "label": "Sunday",
       "rate": 80.7,
-      "count": 28631
+      "count": 28630
     },
     {
       "label": "Thursday",
@@ -47,12 +47,12 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 18585
+      "count": 18583
     },
     {
       "label": "Saturday",
       "rate": 80.8,
-      "count": 41265
+      "count": 41288
     }
   ],
   "by_hour": [
@@ -68,38 +68,38 @@
     },
     {
       "label": "12:00",
-      "rate": 81.1,
-      "count": 8774
+      "rate": 81.2,
+      "count": 8769
     },
     {
       "label": "13:00",
       "rate": 81.2,
-      "count": 9961
+      "count": 9960
     },
     {
       "label": "14:00",
-      "rate": 80.8,
-      "count": 13368
+      "rate": 80.9,
+      "count": 13367
     },
     {
       "label": "15:00",
       "rate": 81.1,
-      "count": 12616
+      "count": 12647
     },
     {
       "label": "16:00",
-      "rate": 80.5,
-      "count": 10085
+      "rate": 80.6,
+      "count": 10083
     },
     {
       "label": "17:00",
       "rate": 80.7,
-      "count": 11138
+      "count": 11135
     },
     {
       "label": "18:00",
       "rate": 80.5,
-      "count": 13146
+      "count": 13147
     },
     {
       "label": "19:00",
@@ -114,7 +114,7 @@
     {
       "label": "11:00",
       "rate": 80.8,
-      "count": 6994
+      "count": 6993
     },
     {
       "label": "05:00",
@@ -515,10 +515,10 @@
     },
     {
       "name": "Match Result 2",
-      "won": 1132,
-      "lost": 190,
-      "rate": 85.63,
-      "count": 1322
+      "won": 1136,
+      "lost": 192,
+      "rate": 85.54,
+      "count": 1328
     },
     {
       "name": "Handicap (0:1) 2",
@@ -544,9 +544,9 @@
     {
       "name": "Over 3.5 Goals",
       "won": 306,
-      "lost": 59,
-      "rate": 83.84,
-      "count": 365
+      "lost": 60,
+      "rate": 83.61,
+      "count": 366
     },
     {
       "name": "Both Teams to Score - No",
@@ -558,9 +558,9 @@
     {
       "name": "Match Result 1",
       "won": 2967,
-      "lost": 604,
-      "rate": 83.09,
-      "count": 3571
+      "lost": 605,
+      "rate": 83.06,
+      "count": 3572
     }
   ],
   "top_odds": [
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 170175,
-    "elite_pattern": 45921,
-    "scanner_pattern": 106589,
-    "elite_satir": 76811,
-    "scanner_satir": 125451,
-    "skorlanan": 1759,
+    "gecmis_satir": 170162,
+    "elite_pattern": 45897,
+    "scanner_pattern": 106576,
+    "elite_satir": 76767,
+    "scanner_satir": 125430,
+    "skorlanan": 1725,
     "min_ornek": 10,
-    "guncelleme": "2026-12-05T20:26:45"
+    "guncelleme": "2026-12-05T20:48:20"
   }
 }
