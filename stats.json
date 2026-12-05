@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 100381,
-    "lost": 23772,
+    "won": 100383,
+    "lost": 23773,
     "rate": 80.9,
-    "total": 124153,
+    "total": 124156,
     "last_24h": {
-      "won": 638,
-      "lost": 163,
-      "rate": 79.7,
-      "total": 801
+      "won": 640,
+      "lost": 162,
+      "rate": 79.8,
+      "total": 802
     },
     "all": {
-      "won": 111278,
+      "won": 111280,
       "lost": 57420,
-      "total": 168698,
+      "total": 168700,
       "rate": 66.0,
-      "excluded": 44545
+      "excluded": 44544
     }
   },
   "by_day": [
@@ -32,27 +32,27 @@
     {
       "label": "Wednesday",
       "rate": 81.7,
-      "count": 9448
+      "count": 9447
     },
     {
       "label": "Sunday",
       "rate": 80.7,
-      "count": 28629
+      "count": 28630
     },
     {
       "label": "Thursday",
       "rate": 81.6,
-      "count": 7379
+      "count": 7377
     },
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 18573
+      "count": 18574
     },
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 41486
+      "count": 41490
     }
   ],
   "by_hour": [
@@ -74,12 +74,12 @@
     {
       "label": "13:00",
       "rate": 81.2,
-      "count": 9956
+      "count": 9957
     },
     {
       "label": "14:00",
       "rate": 80.8,
-      "count": 13375
+      "count": 13374
     },
     {
       "label": "15:00",
@@ -94,17 +94,17 @@
     {
       "label": "17:00",
       "rate": 80.6,
-      "count": 11226
+      "count": 11228
     },
     {
       "label": "18:00",
       "rate": 80.5,
-      "count": 13156
+      "count": 13157
     },
     {
       "label": "19:00",
-      "rate": 80.7,
-      "count": 11889
+      "rate": 80.8,
+      "count": 11888
     },
     {
       "label": "20:00",
@@ -114,7 +114,7 @@
     {
       "label": "11:00",
       "rate": 80.8,
-      "count": 6992
+      "count": 6993
     },
     {
       "label": "05:00",
@@ -187,11 +187,6 @@
       "team": "Hungary",
       "rate": 97.78,
       "count": 45
-    },
-    {
-      "team": "Juventud Torre",
-      "rate": 96.97,
-      "count": 33
     },
     {
       "team": "Serbia",
@@ -277,6 +272,11 @@
       "team": "Dominican Republic",
       "rate": 95.24,
       "count": 21
+    },
+    {
+      "team": "Club Atletico Penarol",
+      "rate": 95.0,
+      "count": 20
     }
   ],
   "top_leagues": [
@@ -515,10 +515,10 @@
     },
     {
       "name": "Match Result 2",
-      "won": 1139,
-      "lost": 195,
-      "rate": 85.38,
-      "count": 1334
+      "won": 1138,
+      "lost": 193,
+      "rate": 85.5,
+      "count": 1331
     },
     {
       "name": "Handicap (0:1) 2",
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 170260,
-    "elite_pattern": 45931,
-    "scanner_pattern": 106668,
-    "elite_satir": 76786,
-    "scanner_satir": 125505,
-    "skorlanan": 1581,
+    "gecmis_satir": 170262,
+    "elite_pattern": 45937,
+    "scanner_pattern": 106673,
+    "elite_satir": 76781,
+    "scanner_satir": 125507,
+    "skorlanan": 1565,
     "min_ornek": 10,
-    "guncelleme": "2026-12-05T23:06:20"
+    "guncelleme": "2026-12-05T23:17:37"
   }
 }
