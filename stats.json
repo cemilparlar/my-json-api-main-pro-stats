@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 100452,
-    "lost": 23784,
+    "won": 100457,
+    "lost": 23782,
     "rate": 80.9,
-    "total": 124236,
+    "total": 124239,
     "last_24h": {
-      "won": 728,
+      "won": 725,
       "lost": 195,
-      "rate": 78.9,
-      "total": 923
+      "rate": 78.8,
+      "total": 920
     },
     "all": {
-      "won": 111379,
-      "lost": 57478,
-      "total": 168857,
+      "won": 111382,
+      "lost": 57479,
+      "total": 168861,
       "rate": 66.0,
-      "excluded": 44621
+      "excluded": 44622
     }
   },
   "by_day": [
@@ -37,22 +37,22 @@
     {
       "label": "Sunday",
       "rate": 80.7,
-      "count": 28630
+      "count": 28626
     },
     {
       "label": "Thursday",
       "rate": 81.6,
-      "count": 7373
+      "count": 7374
     },
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 18570
+      "count": 18568
     },
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 41595
+      "count": 41603
     }
   ],
   "by_hour": [
@@ -84,7 +84,7 @@
     {
       "label": "15:00",
       "rate": 81.1,
-      "count": 12688
+      "count": 12687
     },
     {
       "label": "16:00",
@@ -158,13 +158,13 @@
     },
     {
       "label": "21:00",
-      "rate": 80.7,
-      "count": 2022
+      "rate": 80.6,
+      "count": 2025
     },
     {
       "label": "02:00",
       "rate": 82.1,
-      "count": 585
+      "count": 586
     },
     {
       "label": "03:00",
@@ -557,10 +557,10 @@
     },
     {
       "name": "Match Result 1",
-      "won": 2973,
+      "won": 2974,
       "lost": 610,
       "rate": 82.98,
-      "count": 3583
+      "count": 3584
     }
   ],
   "top_odds": [
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 170283,
-    "elite_pattern": 45951,
-    "scanner_pattern": 106698,
+    "elite_pattern": 45956,
+    "scanner_pattern": 106707,
     "elite_satir": 76761,
-    "scanner_satir": 125470,
-    "skorlanan": 1440,
+    "scanner_satir": 125468,
+    "skorlanan": 1423,
     "min_ornek": 10,
-    "guncelleme": "2026-12-06T03:55:51"
+    "guncelleme": "2026-12-06T04:04:32"
   }
 }
