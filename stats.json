@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 101172,
-    "lost": 23993,
+    "won": 101176,
+    "lost": 23996,
     "rate": 80.8,
-    "total": 125165,
+    "total": 125172,
     "last_24h": {
-      "won": 602,
+      "won": 606,
       "lost": 135,
-      "rate": 81.7,
-      "total": 737
+      "rate": 81.8,
+      "total": 741
     },
     "all": {
-      "won": 112141,
-      "lost": 57838,
-      "total": 169979,
+      "won": 112151,
+      "lost": 57845,
+      "total": 169996,
       "rate": 66.0,
-      "excluded": 44814
+      "excluded": 44824
     }
   },
   "by_day": [
@@ -37,7 +37,7 @@
     {
       "label": "Sunday",
       "rate": 80.7,
-      "count": 29390
+      "count": 29394
     },
     {
       "label": "Thursday",
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 41755
+      "count": 41758
     }
   ],
   "by_hour": [
@@ -89,12 +89,12 @@
     {
       "label": "16:00",
       "rate": 80.6,
-      "count": 10322
+      "count": 10323
     },
     {
       "label": "17:00",
       "rate": 80.7,
-      "count": 11288
+      "count": 11291
     },
     {
       "label": "18:00",
@@ -158,8 +158,8 @@
     },
     {
       "label": "21:00",
-      "rate": 80.8,
-      "count": 2021
+      "rate": 80.7,
+      "count": 2024
     },
     {
       "label": "02:00",
@@ -558,9 +558,9 @@
     {
       "name": "Handicap (1:0) 1",
       "won": 2924,
-      "lost": 610,
-      "rate": 82.74,
-      "count": 3534
+      "lost": 611,
+      "rate": 82.72,
+      "count": 3535
     }
   ],
   "top_odds": [
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 170529,
-    "elite_pattern": 46201,
-    "scanner_pattern": 107415,
-    "elite_satir": 76793,
-    "scanner_satir": 125616,
-    "skorlanan": 549,
+    "gecmis_satir": 170528,
+    "elite_pattern": 46209,
+    "scanner_pattern": 107426,
+    "elite_satir": 76794,
+    "scanner_satir": 125618,
+    "skorlanan": 551,
     "min_ornek": 10,
-    "guncelleme": "2026-12-06T22:49:41"
+    "guncelleme": "2026-12-06T23:00:35"
   }
 }
