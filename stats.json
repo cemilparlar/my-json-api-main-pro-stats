@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 100749,
-    "lost": 23891,
+    "won": 100765,
+    "lost": 23893,
     "rate": 80.8,
-    "total": 124640,
+    "total": 124658,
     "last_24h": {
-      "won": 282,
-      "lost": 83,
-      "rate": 77.3,
-      "total": 365
+      "won": 298,
+      "lost": 87,
+      "rate": 77.4,
+      "total": 385
     },
     "all": {
-      "won": 111687,
+      "won": 111689,
       "lost": 57628,
-      "total": 169315,
+      "total": 169317,
       "rate": 66.0,
-      "excluded": 44675
+      "excluded": 44659
     }
   },
   "by_day": [
@@ -37,7 +37,7 @@
     {
       "label": "Sunday",
       "rate": 80.7,
-      "count": 28883
+      "count": 28905
     },
     {
       "label": "Thursday",
@@ -47,12 +47,12 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 18580
+      "count": 18579
     },
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 41740
+      "count": 41737
     }
   ],
   "by_hour": [
@@ -64,12 +64,12 @@
     {
       "label": "10:00",
       "rate": 80.3,
-      "count": 4294
+      "count": 4295
     },
     {
       "label": "12:00",
       "rate": 81.1,
-      "count": 8813
+      "count": 8830
     },
     {
       "label": "13:00",
@@ -89,7 +89,7 @@
     {
       "label": "16:00",
       "rate": 80.6,
-      "count": 10167
+      "count": 10166
     },
     {
       "label": "17:00",
@@ -99,7 +99,7 @@
     {
       "label": "18:00",
       "rate": 80.5,
-      "count": 13178
+      "count": 13177
     },
     {
       "label": "19:00",
@@ -149,12 +149,12 @@
     {
       "label": "05:00",
       "rate": 80.9,
-      "count": 2700
+      "count": 2701
     },
     {
       "label": "00:00",
       "rate": 81.7,
-      "count": 1757
+      "count": 1758
     },
     {
       "label": "21:00",
@@ -557,10 +557,10 @@
     },
     {
       "name": "Handicap (1:0) 1",
-      "won": 2899,
+      "won": 2901,
       "lost": 604,
-      "rate": 82.76,
-      "count": 3503
+      "rate": 82.77,
+      "count": 3505
     }
   ],
   "top_odds": [
@@ -626,8 +626,8 @@
     },
     {
       "odd": 1.46,
-      "rate": 85.26,
-      "count": 312
+      "rate": 85.3,
+      "count": 313
     },
     {
       "odd": 1.72,
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 170439,
-    "elite_pattern": 46044,
-    "scanner_pattern": 106967,
-    "elite_satir": 76766,
-    "scanner_satir": 125577,
-    "skorlanan": 1150,
+    "elite_pattern": 46047,
+    "scanner_pattern": 106980,
+    "elite_satir": 76761,
+    "scanner_satir": 125574,
+    "skorlanan": 1125,
     "min_ornek": 10,
-    "guncelleme": "2026-12-06T17:28:58"
+    "guncelleme": "2026-12-06T17:37:18"
   }
 }
