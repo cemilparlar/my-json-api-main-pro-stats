@@ -1,28 +1,28 @@
 {
   "summary": {
-    "won": 100978,
-    "lost": 23952,
+    "won": 100958,
+    "lost": 23944,
     "rate": 80.8,
-    "total": 124930,
+    "total": 124902,
     "last_24h": {
-      "won": 423,
-      "lost": 105,
-      "rate": 80.1,
-      "total": 528
+      "won": 424,
+      "lost": 100,
+      "rate": 80.9,
+      "total": 524
     },
     "all": {
-      "won": 111936,
-      "lost": 57751,
-      "total": 169687,
+      "won": 111949,
+      "lost": 57757,
+      "total": 169706,
       "rate": 66.0,
-      "excluded": 44757
+      "excluded": 44804
     }
   },
   "by_day": [
     {
       "label": "Monday",
       "rate": 80.7,
-      "count": 8490
+      "count": 8488
     },
     {
       "label": "Tuesday",
@@ -32,12 +32,12 @@
     {
       "label": "Wednesday",
       "rate": 81.7,
-      "count": 9432
+      "count": 9430
     },
     {
       "label": "Sunday",
-      "rate": 80.6,
-      "count": 29167
+      "rate": 80.7,
+      "count": 29147
     },
     {
       "label": "Thursday",
@@ -47,12 +47,12 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 18577
+      "count": 18576
     },
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 41741
+      "count": 41738
     }
   ],
   "by_hour": [
@@ -64,32 +64,32 @@
     {
       "label": "10:00",
       "rate": 80.2,
-      "count": 4303
+      "count": 4304
     },
     {
       "label": "12:00",
       "rate": 81.1,
-      "count": 8850
+      "count": 8848
     },
     {
       "label": "13:00",
       "rate": 81.2,
-      "count": 10121
+      "count": 10120
     },
     {
       "label": "14:00",
       "rate": 80.8,
-      "count": 13472
+      "count": 13470
     },
     {
       "label": "15:00",
       "rate": 81.1,
-      "count": 12743
+      "count": 12726
     },
     {
       "label": "16:00",
       "rate": 80.6,
-      "count": 10167
+      "count": 10165
     },
     {
       "label": "17:00",
@@ -99,12 +99,12 @@
     {
       "label": "18:00",
       "rate": 80.5,
-      "count": 13176
+      "count": 13175
     },
     {
       "label": "19:00",
       "rate": 80.7,
-      "count": 11917
+      "count": 11915
     },
     {
       "label": "20:00",
@@ -133,8 +133,8 @@
     },
     {
       "label": "06:00",
-      "rate": 81.0,
-      "count": 683
+      "rate": 81.1,
+      "count": 681
     },
     {
       "label": "07:00",
@@ -465,18 +465,18 @@
       "count": 88
     },
     {
+      "name": "HT/FT 2/2",
+      "won": 35,
+      "lost": 4,
+      "rate": 89.74,
+      "count": 39
+    },
+    {
       "name": "Handicap (1:0) 2",
       "won": 82,
       "lost": 10,
       "rate": 89.13,
       "count": 92
-    },
-    {
-      "name": "HT/FT 2/2",
-      "won": 39,
-      "lost": 5,
-      "rate": 88.64,
-      "count": 44
     },
     {
       "name": "1st Half Under 0.5",
@@ -550,10 +550,10 @@
     },
     {
       "name": "Match Result 1",
-      "won": 2992,
+      "won": 2993,
       "lost": 615,
       "rate": 82.95,
-      "count": 3607
+      "count": 3608
     },
     {
       "name": "Handicap (1:0) 1",
@@ -615,6 +615,11 @@
       "count": 43
     },
     {
+      "odd": 1.72,
+      "rate": 85.95,
+      "count": 121
+    },
+    {
       "odd": 1.71,
       "rate": 85.87,
       "count": 92
@@ -626,13 +631,8 @@
     },
     {
       "odd": 1.46,
-      "rate": 85.3,
-      "count": 313
-    },
-    {
-      "odd": 1.72,
-      "rate": 85.16,
-      "count": 128
+      "rate": 85.26,
+      "count": 312
     },
     {
       "odd": 1.59,
@@ -655,14 +655,14 @@
       "count": 168
     },
     {
+      "odd": 1.85,
+      "rate": 83.78,
+      "count": 74
+    },
+    {
       "odd": 1.45,
       "rate": 83.73,
       "count": 332
-    },
-    {
-      "odd": 1.99,
-      "rate": 83.72,
-      "count": 43
     }
   ],
   "top_matches": [
@@ -721,14 +721,6 @@
       "odds": "12.80",
       "prediction": "HT/FT 1/X",
       "date": "10.01.2026 14:30"
-    },
-    {
-      "match": "FC Luzern vs FC Winterthur",
-      "ht": "1 - 2",
-      "ft": "1 - 2",
-      "odds": "11.80",
-      "prediction": "HT/FT 2/2",
-      "date": "15.03.2026 15:30"
     },
     {
       "match": "Ml Vitebsk vs Dnepr Mogilev",
@@ -1065,16 +1057,24 @@
       "odds": "5.30",
       "prediction": "HT/FT X/X",
       "date": "12.02.2026 20:00"
+    },
+    {
+      "match": "Oulu vs Seinajoen Jk",
+      "ht": "0 - 0",
+      "ft": "0 - 0",
+      "odds": "5.25",
+      "prediction": "HT/FT X/X",
+      "date": "31.08.2026 16:00"
     }
   ],
   "patterns": {
-    "gecmis_satir": 170502,
-    "elite_pattern": 46102,
-    "scanner_pattern": 107181,
-    "elite_satir": 76762,
-    "scanner_satir": 125607,
-    "skorlanan": 838,
+    "gecmis_satir": 170508,
+    "elite_pattern": 46103,
+    "scanner_pattern": 107170,
+    "elite_satir": 76756,
+    "scanner_satir": 125579,
+    "skorlanan": 830,
     "min_ornek": 10,
-    "guncelleme": "2026-12-06T20:17:19"
+    "guncelleme": "2026-12-06T20:31:36"
   }
 }
