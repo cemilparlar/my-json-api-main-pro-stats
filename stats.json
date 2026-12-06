@@ -1,28 +1,28 @@
 {
   "summary": {
-    "won": 100598,
-    "lost": 23839,
+    "won": 100603,
+    "lost": 23843,
     "rate": 80.8,
-    "total": 124437,
+    "total": 124446,
     "last_24h": {
-      "won": 696,
-      "lost": 187,
+      "won": 690,
+      "lost": 186,
       "rate": 78.8,
-      "total": 883
+      "total": 876
     },
     "all": {
-      "won": 111523,
+      "won": 111525,
       "lost": 57540,
-      "total": 169063,
+      "total": 169065,
       "rate": 66.0,
-      "excluded": 44626
+      "excluded": 44619
     }
   },
   "by_day": [
     {
       "label": "Monday",
       "rate": 80.7,
-      "count": 8489
+      "count": 8490
     },
     {
       "label": "Tuesday",
@@ -37,7 +37,7 @@
     {
       "label": "Sunday",
       "rate": 80.7,
-      "count": 28723
+      "count": 28725
     },
     {
       "label": "Thursday",
@@ -47,12 +47,12 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 18574
+      "count": 18577
     },
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 41700
+      "count": 41703
     }
   ],
   "by_hour": [
@@ -64,7 +64,7 @@
     {
       "label": "10:00",
       "rate": 80.3,
-      "count": 4269
+      "count": 4271
     },
     {
       "label": "12:00",
@@ -84,7 +84,7 @@
     {
       "label": "15:00",
       "rate": 81.1,
-      "count": 12701
+      "count": 12702
     },
     {
       "label": "16:00",
@@ -114,7 +114,7 @@
     {
       "label": "11:00",
       "rate": 80.8,
-      "count": 7000
+      "count": 7006
     },
     {
       "label": "09:00",
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 170421,
-    "elite_pattern": 45983,
-    "scanner_pattern": 106818,
+    "gecmis_satir": 170427,
+    "elite_pattern": 45987,
+    "scanner_pattern": 106835,
     "elite_satir": 76765,
-    "scanner_satir": 125557,
-    "skorlanan": 1363,
+    "scanner_satir": 125564,
+    "skorlanan": 1373,
     "min_ornek": 10,
-    "guncelleme": "2026-12-06T12:26:07"
+    "guncelleme": "2026-12-06T12:41:36"
   }
 }
