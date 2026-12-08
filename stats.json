@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 101402,
-    "lost": 24065,
+    "won": 101408,
+    "lost": 24070,
     "rate": 80.8,
-    "total": 125467,
+    "total": 125478,
     "last_24h": {
-      "won": 63,
-      "lost": 14,
-      "rate": 81.8,
-      "total": 77
+      "won": 70,
+      "lost": 17,
+      "rate": 80.5,
+      "total": 87
     },
     "all": {
-      "won": 112383,
-      "lost": 57977,
-      "total": 170360,
+      "won": 112387,
+      "lost": 57978,
+      "total": 170365,
       "rate": 66.0,
-      "excluded": 44893
+      "excluded": 44887
     }
   },
   "by_day": [
@@ -27,7 +27,7 @@
     {
       "label": "Tuesday",
       "rate": 80.8,
-      "count": 10152
+      "count": 10161
     },
     {
       "label": "Wednesday",
@@ -46,13 +46,13 @@
     },
     {
       "label": "Friday",
-      "rate": 80.7,
-      "count": 18581
+      "rate": 80.6,
+      "count": 18582
     },
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 41787
+      "count": 41788
     }
   ],
   "by_hour": [
@@ -114,7 +114,7 @@
     {
       "label": "11:00",
       "rate": 80.7,
-      "count": 7124
+      "count": 7135
     },
     {
       "label": "09:00",
@@ -400,13 +400,6 @@
       "count": 15
     },
     {
-      "name": "ALU19",
-      "won": 54,
-      "lost": 4,
-      "rate": 93.1,
-      "count": 58
-    },
-    {
       "name": "ROK",
       "won": 13,
       "lost": 1,
@@ -415,6 +408,13 @@
     },
     {
       "name": "LIBER20",
+      "won": 13,
+      "lost": 1,
+      "rate": 92.86,
+      "count": 14
+    },
+    {
+      "name": " CONCACAF U20",
       "won": 13,
       "lost": 1,
       "rate": 92.86,
@@ -508,10 +508,10 @@
     },
     {
       "name": "Match Result 2",
-      "won": 1143,
+      "won": 1144,
       "lost": 194,
-      "rate": 85.49,
-      "count": 1337
+      "rate": 85.5,
+      "count": 1338
     },
     {
       "name": "Handicap (0:1) 2",
@@ -543,10 +543,10 @@
     },
     {
       "name": "Both Teams to Score - No",
-      "won": 1061,
+      "won": 1059,
       "lost": 218,
-      "rate": 82.96,
-      "count": 1279
+      "rate": 82.93,
+      "count": 1277
     },
     {
       "name": "Match Result 1",
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 170714,
-    "elite_pattern": 46270,
-    "scanner_pattern": 107597,
-    "elite_satir": 76873,
-    "scanner_satir": 125751,
-    "skorlanan": 325,
+    "elite_pattern": 46266,
+    "scanner_pattern": 107594,
+    "elite_satir": 76850,
+    "scanner_satir": 125750,
+    "skorlanan": 293,
     "min_ornek": 10,
-    "guncelleme": "2026-12-08T16:00:30"
+    "guncelleme": "2026-12-08T16:10:55"
   }
 }
