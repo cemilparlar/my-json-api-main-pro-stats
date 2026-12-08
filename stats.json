@@ -1,9 +1,9 @@
 {
   "summary": {
-    "won": 101373,
-    "lost": 24061,
+    "won": 101371,
+    "lost": 24059,
     "rate": 80.8,
-    "total": 125434,
+    "total": 125430,
     "last_24h": {
       "won": 85,
       "lost": 23,
@@ -11,11 +11,11 @@
       "total": 108
     },
     "all": {
-      "won": 112344,
-      "lost": 57963,
-      "total": 170307,
+      "won": 112347,
+      "lost": 57964,
+      "total": 170311,
       "rate": 66.0,
-      "excluded": 44873
+      "excluded": 44881
     }
   },
   "by_day": [
@@ -37,17 +37,17 @@
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 29506
+      "count": 29504
     },
     {
       "label": "Thursday",
       "rate": 81.6,
-      "count": 7377
+      "count": 7376
     },
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 18582
+      "count": 18581
     },
     {
       "label": "Saturday",
@@ -99,7 +99,7 @@
     {
       "label": "18:00",
       "rate": 80.5,
-      "count": 13232
+      "count": 13228
     },
     {
       "label": "19:00",
@@ -190,8 +190,8 @@
     },
     {
       "team": "Serbia",
-      "rate": 96.88,
-      "count": 32
+      "rate": 96.77,
+      "count": 31
     },
     {
       "team": "Gulf United",
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 170596,
+    "gecmis_satir": 170623,
     "elite_pattern": 46261,
-    "scanner_pattern": 107579,
-    "elite_satir": 76808,
-    "scanner_satir": 125670,
-    "skorlanan": 278,
+    "scanner_pattern": 107577,
+    "elite_satir": 76822,
+    "scanner_satir": 125681,
+    "skorlanan": 306,
     "min_ornek": 10,
-    "guncelleme": "2026-12-08T11:31:47"
+    "guncelleme": "2026-12-08T11:42:43"
   }
 }
