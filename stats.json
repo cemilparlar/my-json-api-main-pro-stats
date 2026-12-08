@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 101374,
-    "lost": 24060,
+    "won": 101381,
+    "lost": 24061,
     "rate": 80.8,
-    "total": 125434,
+    "total": 125442,
     "last_24h": {
-      "won": 85,
-      "lost": 23,
-      "rate": 78.7,
-      "total": 108
+      "won": 84,
+      "lost": 19,
+      "rate": 81.6,
+      "total": 103
     },
     "all": {
-      "won": 112352,
-      "lost": 57964,
-      "total": 170316,
+      "won": 112353,
+      "lost": 57965,
+      "total": 170318,
       "rate": 66.0,
-      "excluded": 44882
+      "excluded": 44876
     }
   },
   "by_day": [
@@ -37,7 +37,7 @@
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 29508
+      "count": 29516
     },
     {
       "label": "Thursday",
@@ -69,7 +69,7 @@
     {
       "label": "12:00",
       "rate": 81.0,
-      "count": 8857
+      "count": 8865
     },
     {
       "label": "13:00",
@@ -557,10 +557,10 @@
     },
     {
       "name": "Handicap (1:0) 1",
-      "won": 2928,
+      "won": 2929,
       "lost": 611,
       "rate": 82.74,
-      "count": 3539
+      "count": 3540
     }
   ],
   "top_odds": [
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 170623,
-    "elite_pattern": 46259,
-    "scanner_pattern": 107576,
-    "elite_satir": 76815,
-    "scanner_satir": 125681,
-    "skorlanan": 294,
+    "elite_pattern": 46265,
+    "scanner_pattern": 107583,
+    "elite_satir": 76819,
+    "scanner_satir": 125687,
+    "skorlanan": 289,
     "min_ornek": 10,
-    "guncelleme": "2026-12-08T11:51:03"
+    "guncelleme": "2026-12-08T11:59:34"
   }
 }
