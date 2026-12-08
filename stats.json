@@ -1,28 +1,28 @@
 {
   "summary": {
-    "won": 101306,
-    "lost": 24043,
+    "won": 101312,
+    "lost": 24045,
     "rate": 80.8,
-    "total": 125349,
+    "total": 125357,
     "last_24h": {
-      "won": 88,
-      "lost": 24,
+      "won": 92,
+      "lost": 25,
       "rate": 78.6,
-      "total": 112
+      "total": 117
     },
     "all": {
       "won": 112286,
       "lost": 57921,
       "total": 170207,
       "rate": 66.0,
-      "excluded": 44858
+      "excluded": 44850
     }
   },
   "by_day": [
     {
       "label": "Monday",
       "rate": 80.6,
-      "count": 8622
+      "count": 8626
     },
     {
       "label": "Tuesday",
@@ -37,7 +37,7 @@
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 29427
+      "count": 29430
     },
     {
       "label": "Thursday",
@@ -47,7 +47,7 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 18580
+      "count": 18581
     },
     {
       "label": "Saturday",
@@ -89,7 +89,7 @@
     {
       "label": "16:00",
       "rate": 80.5,
-      "count": 10337
+      "count": 10338
     },
     {
       "label": "17:00",
@@ -109,7 +109,7 @@
     {
       "label": "20:00",
       "rate": 80.8,
-      "count": 3732
+      "count": 3739
     },
     {
       "label": "11:00",
@@ -557,10 +557,10 @@
     },
     {
       "name": "Handicap (1:0) 1",
-      "won": 2928,
-      "lost": 612,
-      "rate": 82.71,
-      "count": 3540
+      "won": 2927,
+      "lost": 610,
+      "rate": 82.75,
+      "count": 3537
     }
   ],
   "top_odds": [
@@ -636,13 +636,13 @@
     },
     {
       "odd": 1.46,
-      "rate": 84.76,
-      "count": 315
+      "rate": 84.49,
+      "count": 316
     },
     {
       "odd": 1.44,
-      "rate": 84.08,
-      "count": 559
+      "rate": 84.11,
+      "count": 560
     },
     {
       "odd": 1.6,
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 170530,
-    "elite_pattern": 46245,
-    "scanner_pattern": 107539,
-    "elite_satir": 76769,
-    "scanner_satir": 125608,
-    "skorlanan": 313,
+    "elite_pattern": 46247,
+    "scanner_pattern": 107544,
+    "elite_satir": 76771,
+    "scanner_satir": 125611,
+    "skorlanan": 307,
     "min_ornek": 10,
-    "guncelleme": "2026-12-08T07:54:05"
+    "guncelleme": "2026-12-08T08:04:29"
   }
 }
