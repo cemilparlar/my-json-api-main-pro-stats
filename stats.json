@@ -1,53 +1,53 @@
 {
   "summary": {
-    "won": 101472,
-    "lost": 24076,
+    "won": 101487,
+    "lost": 24081,
     "rate": 80.8,
-    "total": 125548,
+    "total": 125568,
     "last_24h": {
-      "won": 62,
-      "lost": 17,
-      "rate": 78.5,
-      "total": 79
+      "won": 73,
+      "lost": 18,
+      "rate": 80.2,
+      "total": 91
     },
     "all": {
-      "won": 112481,
+      "won": 112482,
       "lost": 58029,
-      "total": 170510,
+      "total": 170511,
       "rate": 66.0,
-      "excluded": 44962
+      "excluded": 44943
     }
   },
   "by_day": [
     {
       "label": "Monday",
       "rate": 80.6,
-      "count": 8623
+      "count": 8624
     },
     {
       "label": "Tuesday",
       "rate": 80.8,
-      "count": 10218
+      "count": 10236
     },
     {
       "label": "Wednesday",
       "rate": 81.7,
-      "count": 9430
+      "count": 9431
     },
     {
       "label": "Sunday",
       "rate": 80.7,
-      "count": 29515
+      "count": 29517
     },
     {
       "label": "Thursday",
       "rate": 81.6,
-      "count": 7375
+      "count": 7372
     },
     {
       "label": "Friday",
       "rate": 80.6,
-      "count": 18582
+      "count": 18583
     },
     {
       "label": "Saturday",
@@ -64,7 +64,7 @@
     {
       "label": "10:00",
       "rate": 80.2,
-      "count": 4307
+      "count": 4308
     },
     {
       "label": "12:00",
@@ -84,7 +84,7 @@
     {
       "label": "15:00",
       "rate": 81.1,
-      "count": 12786
+      "count": 12804
     },
     {
       "label": "16:00",
@@ -99,7 +99,7 @@
     {
       "label": "18:00",
       "rate": 80.5,
-      "count": 13225
+      "count": 13226
     },
     {
       "label": "19:00",
@@ -303,10 +303,10 @@
     },
     {
       "name": " MISLK",
-      "won": 13,
+      "won": 10,
       "lost": 0,
       "rate": 100.0,
-      "count": 13
+      "count": 10
     },
     {
       "name": " BELP",
@@ -459,10 +459,10 @@
     },
     {
       "name": "Match Result X",
-      "won": 79,
+      "won": 80,
       "lost": 9,
-      "rate": 89.77,
-      "count": 88
+      "rate": 89.89,
+      "count": 89
     },
     {
       "name": "HT/FT 2/2",
@@ -494,10 +494,10 @@
     },
     {
       "name": "1st Half Result 1",
-      "won": 424,
-      "lost": 68,
-      "rate": 86.18,
-      "count": 492
+      "won": 425,
+      "lost": 69,
+      "rate": 86.03,
+      "count": 494
     },
     {
       "name": "Over 0.5 Goals",
@@ -516,9 +516,9 @@
     {
       "name": "Handicap (0:1) 2",
       "won": 2023,
-      "lost": 349,
-      "rate": 85.29,
-      "count": 2372
+      "lost": 350,
+      "rate": 85.25,
+      "count": 2373
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -536,17 +536,17 @@
     },
     {
       "name": "Over 3.5 Goals",
-      "won": 308,
+      "won": 309,
       "lost": 62,
-      "rate": 83.24,
-      "count": 370
+      "rate": 83.29,
+      "count": 371
     },
     {
       "name": "Both Teams to Score - No",
       "won": 1059,
-      "lost": 217,
-      "rate": 82.99,
-      "count": 1276
+      "lost": 216,
+      "rate": 83.06,
+      "count": 1275
     },
     {
       "name": "Match Result 1",
@@ -557,10 +557,10 @@
     },
     {
       "name": "Handicap (1:0) 1",
-      "won": 2931,
+      "won": 2932,
       "lost": 611,
       "rate": 82.75,
-      "count": 3542
+      "count": 3543
     }
   ],
   "top_odds": [
@@ -571,8 +571,8 @@
     },
     {
       "odd": 1.76,
-      "rate": 88.03,
-      "count": 117
+      "rate": 88.14,
+      "count": 118
     },
     {
       "odd": 1.88,
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 170981,
-    "elite_pattern": 46279,
-    "scanner_pattern": 107638,
-    "elite_satir": 76976,
-    "scanner_satir": 125948,
-    "skorlanan": 395,
+    "gecmis_satir": 170992,
+    "elite_pattern": 46280,
+    "scanner_pattern": 107648,
+    "elite_satir": 76983,
+    "scanner_satir": 125962,
+    "skorlanan": 391,
     "min_ornek": 10,
-    "guncelleme": "2026-12-08T20:00:44"
+    "guncelleme": "2026-12-08T20:13:42"
   }
 }
