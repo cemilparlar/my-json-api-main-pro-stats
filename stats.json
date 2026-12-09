@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 101822,
-    "lost": 24144,
+    "won": 101825,
+    "lost": 24145,
     "rate": 80.8,
-    "total": 125966,
+    "total": 125970,
     "last_24h": {
-      "won": 108,
-      "lost": 29,
-      "rate": 78.8,
-      "total": 137
+      "won": 112,
+      "lost": 33,
+      "rate": 77.2,
+      "total": 145
     },
     "all": {
-      "won": 112867,
-      "lost": 58223,
-      "total": 171090,
+      "won": 112879,
+      "lost": 58224,
+      "total": 171103,
       "rate": 66.0,
-      "excluded": 45124
+      "excluded": 45133
     }
   },
   "by_day": [
@@ -32,7 +32,7 @@
     {
       "label": "Wednesday",
       "rate": 81.8,
-      "count": 9541
+      "count": 9545
     },
     {
       "label": "Sunday",
@@ -79,7 +79,7 @@
     {
       "label": "14:00",
       "rate": 80.8,
-      "count": 13528
+      "count": 13527
     },
     {
       "label": "15:00",
@@ -89,22 +89,22 @@
     {
       "label": "16:00",
       "rate": 80.5,
-      "count": 10366
+      "count": 10364
     },
     {
       "label": "17:00",
       "rate": 80.7,
-      "count": 11329
+      "count": 11339
     },
     {
       "label": "18:00",
       "rate": 80.5,
-      "count": 13249
+      "count": 13247
     },
     {
       "label": "19:00",
       "rate": 80.7,
-      "count": 12103
+      "count": 12102
     },
     {
       "label": "20:00",
@@ -550,10 +550,10 @@
     },
     {
       "name": "Match Result 1",
-      "won": 3032,
+      "won": 3033,
       "lost": 625,
       "rate": 82.91,
-      "count": 3657
+      "count": 3658
     },
     {
       "name": "Handicap (1:0) 1",
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 171276,
-    "elite_pattern": 46376,
-    "scanner_pattern": 107954,
-    "elite_satir": 77137,
-    "scanner_satir": 126128,
-    "skorlanan": 193,
+    "gecmis_satir": 171279,
+    "elite_pattern": 46372,
+    "scanner_pattern": 107956,
+    "elite_satir": 77129,
+    "scanner_satir": 126127,
+    "skorlanan": 187,
     "min_ornek": 10,
-    "guncelleme": "2026-12-09T22:45:40"
+    "guncelleme": "2026-12-09T23:00:00"
   }
 }
