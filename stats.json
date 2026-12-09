@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 101800,
+    "won": 101801,
     "lost": 24140,
     "rate": 80.8,
-    "total": 125940,
+    "total": 125941,
     "last_24h": {
-      "won": 95,
-      "lost": 23,
-      "rate": 80.5,
-      "total": 118
+      "won": 76,
+      "lost": 20,
+      "rate": 79.2,
+      "total": 96
     },
     "all": {
-      "won": 112825,
-      "lost": 58193,
-      "total": 171018,
+      "won": 112829,
+      "lost": 58195,
+      "total": 171024,
       "rate": 66.0,
-      "excluded": 45078
+      "excluded": 45083
     }
   },
   "by_day": [
@@ -32,7 +32,7 @@
     {
       "label": "Wednesday",
       "rate": 81.8,
-      "count": 9516
+      "count": 9517
     },
     {
       "label": "Sunday",
@@ -69,7 +69,7 @@
     {
       "label": "12:00",
       "rate": 81.1,
-      "count": 8902
+      "count": 8901
     },
     {
       "label": "13:00",
@@ -84,7 +84,7 @@
     {
       "label": "15:00",
       "rate": 81.1,
-      "count": 12836
+      "count": 12838
     },
     {
       "label": "16:00",
@@ -224,12 +224,12 @@
       "count": 25
     },
     {
-      "team": "Emirates Club",
-      "rate": 95.65,
-      "count": 23
+      "team": "Enugu Rangers",
+      "rate": 95.83,
+      "count": 24
     },
     {
-      "team": "Enugu Rangers",
+      "team": "Emirates Club",
       "rate": 95.65,
       "count": 23
     },
@@ -621,8 +621,8 @@
     },
     {
       "odd": 1.71,
-      "rate": 85.71,
-      "count": 91
+      "rate": 85.56,
+      "count": 90
     },
     {
       "odd": 1.72,
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 171273,
-    "elite_pattern": 46383,
-    "scanner_pattern": 107954,
-    "elite_satir": 77148,
-    "scanner_satir": 126151,
-    "skorlanan": 259,
+    "elite_pattern": 46382,
+    "scanner_pattern": 107956,
+    "elite_satir": 77144,
+    "scanner_satir": 126149,
+    "skorlanan": 247,
     "min_ornek": 10,
-    "guncelleme": "2026-12-09T19:55:03"
+    "guncelleme": "2026-12-09T20:04:25"
   }
 }
