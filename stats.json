@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 101812,
-    "lost": 24146,
+    "won": 101822,
+    "lost": 24148,
     "rate": 80.8,
-    "total": 125958,
+    "total": 125970,
     "last_24h": {
-      "won": 91,
-      "lost": 27,
-      "rate": 77.1,
-      "total": 118
+      "won": 102,
+      "lost": 28,
+      "rate": 78.5,
+      "total": 130
     },
     "all": {
       "won": 112858,
       "lost": 58215,
       "total": 171073,
       "rate": 66.0,
-      "excluded": 45115
+      "excluded": 45103
     }
   },
   "by_day": [
@@ -32,7 +32,7 @@
     {
       "label": "Wednesday",
       "rate": 81.8,
-      "count": 9530
+      "count": 9541
     },
     {
       "label": "Sunday",
@@ -47,7 +47,7 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 18594
+      "count": 18595
     },
     {
       "label": "Saturday",
@@ -89,12 +89,12 @@
     {
       "label": "16:00",
       "rate": 80.5,
-      "count": 10365
+      "count": 10366
     },
     {
       "label": "17:00",
       "rate": 80.7,
-      "count": 11320
+      "count": 11332
     },
     {
       "label": "18:00",
@@ -104,7 +104,7 @@
     {
       "label": "19:00",
       "rate": 80.7,
-      "count": 12104
+      "count": 12103
     },
     {
       "label": "20:00",
@@ -351,13 +351,6 @@
       "count": 6
     },
     {
-      "name": "BOTS",
-      "won": 18,
-      "lost": 0,
-      "rate": 100.0,
-      "count": 18
-    },
-    {
       "name": "İZKL1",
       "won": 8,
       "lost": 0,
@@ -380,6 +373,13 @@
     },
     {
       "name": "KAPL",
+      "won": 20,
+      "lost": 1,
+      "rate": 95.24,
+      "count": 21
+    },
+    {
+      "name": "BOTS",
       "won": 20,
       "lost": 1,
       "rate": 95.24,
@@ -509,9 +509,9 @@
     {
       "name": "Match Result 2",
       "won": 1146,
-      "lost": 193,
-      "rate": 85.59,
-      "count": 1339
+      "lost": 192,
+      "rate": 85.65,
+      "count": 1338
     },
     {
       "name": "Handicap (0:1) 2",
@@ -557,10 +557,10 @@
     },
     {
       "name": "Handicap (1:0) 1",
-      "won": 2946,
+      "won": 2947,
       "lost": 614,
-      "rate": 82.75,
-      "count": 3560
+      "rate": 82.76,
+      "count": 3561
     }
   ],
   "top_odds": [
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 171276,
-    "elite_pattern": 46376,
-    "scanner_pattern": 107951,
-    "elite_satir": 77136,
-    "scanner_satir": 126142,
-    "skorlanan": 215,
+    "elite_pattern": 46379,
+    "scanner_pattern": 107966,
+    "elite_satir": 77139,
+    "scanner_satir": 126143,
+    "skorlanan": 203,
     "min_ornek": 10,
-    "guncelleme": "2026-12-09T21:55:35"
+    "guncelleme": "2026-12-09T22:04:26"
   }
 }
