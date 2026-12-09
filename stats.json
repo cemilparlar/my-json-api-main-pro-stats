@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 101711,
+    "won": 101713,
     "lost": 24131,
     "rate": 80.8,
-    "total": 125842,
+    "total": 125844,
     "last_24h": {
-      "won": 204,
-      "lost": 48,
-      "rate": 81.0,
-      "total": 252
+      "won": 190,
+      "lost": 45,
+      "rate": 80.9,
+      "total": 235
     },
     "all": {
-      "won": 112738,
-      "lost": 58158,
-      "total": 170896,
+      "won": 112749,
+      "lost": 58164,
+      "total": 170913,
       "rate": 66.0,
-      "excluded": 45054
+      "excluded": 45069
     }
   },
   "by_day": [
@@ -32,12 +32,12 @@
     {
       "label": "Wednesday",
       "rate": 81.8,
-      "count": 9436
+      "count": 9440
     },
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 29525
+      "count": 29524
     },
     {
       "label": "Thursday",
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 41857
+      "count": 41856
     }
   ],
   "by_hour": [
@@ -118,8 +118,8 @@
     },
     {
       "label": "09:00",
-      "rate": 80.9,
-      "count": 1526
+      "rate": 81.0,
+      "count": 1528
     },
     {
       "label": "22:00",
@@ -543,17 +543,17 @@
     },
     {
       "name": "Both Teams to Score - No",
-      "won": 1060,
+      "won": 1059,
       "lost": 217,
-      "rate": 83.01,
-      "count": 1277
+      "rate": 82.99,
+      "count": 1276
     },
     {
       "name": "Match Result 1",
-      "won": 3028,
+      "won": 3029,
       "lost": 624,
-      "rate": 82.91,
-      "count": 3652
+      "rate": 82.92,
+      "count": 3653
     },
     {
       "name": "Handicap (1:0) 1",
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 171197,
-    "elite_pattern": 46370,
-    "scanner_pattern": 107891,
+    "gecmis_satir": 171200,
+    "elite_pattern": 46372,
+    "scanner_pattern": 107894,
     "elite_satir": 77092,
-    "scanner_satir": 126086,
-    "skorlanan": 258,
+    "scanner_satir": 126084,
+    "skorlanan": 254,
     "min_ornek": 10,
-    "guncelleme": "2026-12-09T14:52:19"
+    "guncelleme": "2026-12-09T15:01:26"
   }
 }
