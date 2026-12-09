@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 101795,
-    "lost": 24142,
+    "won": 101800,
+    "lost": 24145,
     "rate": 80.8,
-    "total": 125937,
+    "total": 125945,
     "last_24h": {
-      "won": 172,
-      "lost": 42,
-      "rate": 80.4,
-      "total": 214
+      "won": 176,
+      "lost": 45,
+      "rate": 79.6,
+      "total": 221
     },
     "all": {
       "won": 112822,
-      "lost": 58191,
-      "total": 171013,
+      "lost": 58193,
+      "total": 171015,
       "rate": 66.0,
-      "excluded": 45076
+      "excluded": 45070
     }
   },
   "by_day": [
@@ -27,12 +27,12 @@
     {
       "label": "Tuesday",
       "rate": 80.9,
-      "count": 10432
+      "count": 10433
     },
     {
       "label": "Wednesday",
       "rate": 81.8,
-      "count": 9515
+      "count": 9522
     },
     {
       "label": "Sunday",
@@ -73,13 +73,13 @@
     },
     {
       "label": "13:00",
-      "rate": 81.3,
-      "count": 10192
+      "rate": 81.2,
+      "count": 10194
     },
     {
       "label": "14:00",
       "rate": 80.8,
-      "count": 13519
+      "count": 13524
     },
     {
       "label": "15:00",
@@ -94,7 +94,7 @@
     {
       "label": "17:00",
       "rate": 80.7,
-      "count": 11320
+      "count": 11321
     },
     {
       "label": "18:00",
@@ -352,10 +352,10 @@
     },
     {
       "name": "BOTS",
-      "won": 16,
+      "won": 18,
       "lost": 0,
       "rate": 100.0,
-      "count": 16
+      "count": 18
     },
     {
       "name": "İZKL1",
@@ -529,10 +529,10 @@
     },
     {
       "name": "Total Goals 2-3",
-      "won": 339,
+      "won": 340,
       "lost": 64,
-      "rate": 84.12,
-      "count": 403
+      "rate": 84.16,
+      "count": 404
     },
     {
       "name": "Over 3.5 Goals",
@@ -551,9 +551,9 @@
     {
       "name": "Match Result 1",
       "won": 3031,
-      "lost": 624,
-      "rate": 82.93,
-      "count": 3655
+      "lost": 625,
+      "rate": 82.9,
+      "count": 3656
     },
     {
       "name": "Handicap (1:0) 1",
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 171287,
-    "elite_pattern": 46382,
-    "scanner_pattern": 107953,
-    "elite_satir": 77147,
-    "scanner_satir": 126166,
-    "skorlanan": 271,
+    "gecmis_satir": 171295,
+    "elite_pattern": 46384,
+    "scanner_pattern": 107958,
+    "elite_satir": 77150,
+    "scanner_satir": 126169,
+    "skorlanan": 278,
     "min_ornek": 10,
-    "guncelleme": "2026-12-09T18:57:56"
+    "guncelleme": "2026-12-09T19:09:01"
   }
 }
