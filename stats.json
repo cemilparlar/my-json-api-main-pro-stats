@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 101761,
-    "lost": 24143,
+    "won": 101764,
+    "lost": 24138,
     "rate": 80.8,
-    "total": 125904,
+    "total": 125902,
     "last_24h": {
-      "won": 210,
-      "lost": 51,
-      "rate": 80.5,
-      "total": 261
+      "won": 211,
+      "lost": 52,
+      "rate": 80.2,
+      "total": 263
     },
     "all": {
-      "won": 112787,
-      "lost": 58178,
-      "total": 170965,
+      "won": 112791,
+      "lost": 58181,
+      "total": 170972,
       "rate": 66.0,
-      "excluded": 45061
+      "excluded": 45070
     }
   },
   "by_day": [
@@ -27,12 +27,12 @@
     {
       "label": "Tuesday",
       "rate": 80.9,
-      "count": 10441
+      "count": 10440
     },
     {
       "label": "Wednesday",
-      "rate": 81.7,
-      "count": 9489
+      "rate": 81.8,
+      "count": 9488
     },
     {
       "label": "Sunday",
@@ -84,7 +84,7 @@
     {
       "label": "15:00",
       "rate": 81.1,
-      "count": 12837
+      "count": 12836
     },
     {
       "label": "16:00",
@@ -109,12 +109,12 @@
     {
       "label": "20:00",
       "rate": 81.1,
-      "count": 3792
+      "count": 3791
     },
     {
       "label": "11:00",
       "rate": 80.7,
-      "count": 7167
+      "count": 7169
     },
     {
       "label": "09:00",
@@ -124,7 +124,7 @@
     {
       "label": "22:00",
       "rate": 80.9,
-      "count": 2107
+      "count": 2106
     },
     {
       "label": "01:00",
@@ -148,8 +148,8 @@
     },
     {
       "label": "05:00",
-      "rate": 80.9,
-      "count": 2695
+      "rate": 81.0,
+      "count": 2694
     },
     {
       "label": "00:00",
@@ -386,13 +386,6 @@
       "count": 21
     },
     {
-      "name": "SUUD2",
-      "won": 18,
-      "lost": 1,
-      "rate": 94.74,
-      "count": 19
-    },
-    {
       "name": " MAKE1",
       "won": 15,
       "lost": 1,
@@ -415,6 +408,13 @@
     },
     {
       "name": " CONCACAF U20",
+      "won": 13,
+      "lost": 1,
+      "rate": 92.86,
+      "count": 14
+    },
+    {
+      "name": "MOZ",
       "won": 13,
       "lost": 1,
       "rate": 92.86,
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 171277,
-    "elite_pattern": 46375,
+    "gecmis_satir": 171290,
+    "elite_pattern": 46376,
     "scanner_pattern": 107920,
-    "elite_satir": 77144,
-    "scanner_satir": 126152,
-    "skorlanan": 298,
+    "elite_satir": 77158,
+    "scanner_satir": 126165,
+    "skorlanan": 304,
     "min_ornek": 10,
-    "guncelleme": "2026-12-09T17:14:51"
+    "guncelleme": "2026-12-09T17:27:48"
   }
 }
