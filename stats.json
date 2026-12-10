@@ -1,13 +1,13 @@
 {
   "summary": {
-    "won": 101953,
-    "lost": 24174,
+    "won": 101955,
+    "lost": 24171,
     "rate": 80.8,
-    "total": 126127,
+    "total": 126126,
     "last_24h": {
-      "won": 54,
-      "lost": 13,
-      "rate": 80.6,
+      "won": 55,
+      "lost": 12,
+      "rate": 82.1,
       "total": 67
     },
     "all": {
@@ -15,7 +15,7 @@
       "lost": 58304,
       "total": 171310,
       "rate": 66.0,
-      "excluded": 45183
+      "excluded": 45184
     }
   },
   "by_day": [
@@ -41,8 +41,8 @@
     },
     {
       "label": "Thursday",
-      "rate": 81.6,
-      "count": 7433
+      "rate": 81.7,
+      "count": 7432
     },
     {
       "label": "Friday",
@@ -114,7 +114,7 @@
     {
       "label": "11:00",
       "rate": 80.7,
-      "count": 7184
+      "count": 7183
     },
     {
       "label": "09:00",
@@ -303,10 +303,10 @@
     },
     {
       "name": " MISLK",
-      "won": 10,
+      "won": 11,
       "lost": 0,
       "rate": 100.0,
-      "count": 10
+      "count": 11
     },
     {
       "name": " BELP",
@@ -515,10 +515,10 @@
     },
     {
       "name": "Handicap (0:1) 2",
-      "won": 2034,
+      "won": 2035,
       "lost": 360,
-      "rate": 84.96,
-      "count": 2394
+      "rate": 84.97,
+      "count": 2395
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 172274,
-    "elite_pattern": 46403,
-    "scanner_pattern": 108028,
-    "elite_satir": 77633,
-    "scanner_satir": 126914,
-    "skorlanan": 983,
+    "elite_pattern": 46406,
+    "scanner_pattern": 108031,
+    "elite_satir": 77639,
+    "scanner_satir": 126913,
+    "skorlanan": 964,
     "min_ornek": 10,
-    "guncelleme": "2026-12-10T20:32:34"
+    "guncelleme": "2026-12-10T20:42:28"
   }
 }
