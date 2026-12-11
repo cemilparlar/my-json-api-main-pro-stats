@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 102112,
-    "lost": 24204,
+    "won": 102115,
+    "lost": 24205,
     "rate": 80.8,
-    "total": 126316,
+    "total": 126320,
     "last_24h": {
-      "won": 142,
+      "won": 138,
       "lost": 35,
-      "rate": 80.2,
-      "total": 177
+      "rate": 79.8,
+      "total": 173
     },
     "all": {
       "won": 113182,
       "lost": 58406,
       "total": 171588,
       "rate": 66.0,
-      "excluded": 45272
+      "excluded": 45268
     }
   },
   "by_day": [
@@ -47,7 +47,7 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 18626
+      "count": 18630
     },
     {
       "label": "Saturday",
@@ -63,13 +63,13 @@
     },
     {
       "label": "10:00",
-      "rate": 80.3,
-      "count": 4323
+      "rate": 80.2,
+      "count": 4324
     },
     {
       "label": "12:00",
       "rate": 81.1,
-      "count": 8920
+      "count": 8922
     },
     {
       "label": "13:00",
@@ -114,7 +114,7 @@
     {
       "label": "11:00",
       "rate": 80.7,
-      "count": 7191
+      "count": 7192
     },
     {
       "label": "09:00",
@@ -550,10 +550,10 @@
     },
     {
       "name": "Match Result 1",
-      "won": 3039,
+      "won": 3040,
       "lost": 627,
       "rate": 82.9,
-      "count": 3666
+      "count": 3667
     },
     {
       "name": "Handicap (1:0) 1",
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 173842,
-    "elite_pattern": 46460,
-    "scanner_pattern": 108146,
-    "elite_satir": 78374,
-    "scanner_satir": 128212,
-    "skorlanan": 2258,
+    "elite_pattern": 46462,
+    "scanner_pattern": 108149,
+    "elite_satir": 78377,
+    "scanner_satir": 128213,
+    "skorlanan": 2254,
     "min_ornek": 10,
-    "guncelleme": "2026-12-11T16:49:48"
+    "guncelleme": "2026-12-11T16:58:52"
   }
 }
