@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 102150,
-    "lost": 24213,
+    "won": 102165,
+    "lost": 24217,
     "rate": 80.8,
-    "total": 126363,
+    "total": 126382,
     "last_24h": {
-      "won": 74,
+      "won": 88,
       "lost": 25,
-      "rate": 74.7,
-      "total": 99
+      "rate": 77.9,
+      "total": 113
     },
     "all": {
-      "won": 113237,
-      "lost": 58449,
-      "total": 171686,
+      "won": 113251,
+      "lost": 58450,
+      "total": 171701,
       "rate": 66.0,
-      "excluded": 45323
+      "excluded": 45319
     }
   },
   "by_day": [
@@ -37,7 +37,7 @@
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 29523
+      "count": 29525
     },
     {
       "label": "Thursday",
@@ -47,7 +47,7 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 18681
+      "count": 18698
     },
     {
       "label": "Saturday",
@@ -89,17 +89,17 @@
     {
       "label": "16:00",
       "rate": 80.4,
-      "count": 10379
+      "count": 10381
     },
     {
       "label": "17:00",
       "rate": 80.7,
-      "count": 11404
+      "count": 11419
     },
     {
       "label": "18:00",
       "rate": 80.5,
-      "count": 13271
+      "count": 13273
     },
     {
       "label": "19:00",
@@ -515,10 +515,10 @@
     },
     {
       "name": "Handicap (0:1) 2",
-      "won": 2041,
+      "won": 2042,
       "lost": 365,
-      "rate": 84.83,
-      "count": 2406
+      "rate": 84.84,
+      "count": 2407
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 173978,
-    "elite_pattern": 46463,
-    "scanner_pattern": 108165,
-    "elite_satir": 78424,
-    "scanner_satir": 128275,
-    "skorlanan": 2297,
+    "gecmis_satir": 173980,
+    "elite_pattern": 46474,
+    "scanner_pattern": 108196,
+    "elite_satir": 78425,
+    "scanner_satir": 128281,
+    "skorlanan": 2279,
     "min_ornek": 10,
-    "guncelleme": "2026-12-11T21:54:11"
+    "guncelleme": "2026-12-11T22:03:56"
   }
 }
