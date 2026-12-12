@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 102365,
-    "lost": 24271,
+    "won": 102373,
+    "lost": 24275,
     "rate": 80.8,
-    "total": 126636,
+    "total": 126648,
     "last_24h": {
-      "won": 248,
-      "lost": 68,
-      "rate": 78.5,
-      "total": 316
+      "won": 254,
+      "lost": 69,
+      "rate": 78.6,
+      "total": 323
     },
     "all": {
       "won": 113523,
       "lost": 58608,
       "total": 172131,
       "rate": 66.0,
-      "excluded": 45495
+      "excluded": 45483
     }
   },
   "by_day": [
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 41981
+      "count": 41993
     }
   ],
   "by_hour": [
@@ -69,7 +69,7 @@
     {
       "label": "12:00",
       "rate": 81.1,
-      "count": 8913
+      "count": 8914
     },
     {
       "label": "13:00",
@@ -79,7 +79,7 @@
     {
       "label": "14:00",
       "rate": 80.8,
-      "count": 13555
+      "count": 13556
     },
     {
       "label": "15:00",
@@ -114,7 +114,7 @@
     {
       "label": "11:00",
       "rate": 80.7,
-      "count": 7203
+      "count": 7212
     },
     {
       "label": "09:00",
@@ -148,8 +148,8 @@
     },
     {
       "label": "05:00",
-      "rate": 80.9,
-      "count": 2716
+      "rate": 80.8,
+      "count": 2717
     },
     {
       "label": "00:00",
@@ -543,10 +543,10 @@
     },
     {
       "name": "Match Result 1",
-      "won": 3041,
+      "won": 3042,
       "lost": 624,
-      "rate": 82.97,
-      "count": 3665
+      "rate": 82.98,
+      "count": 3666
     },
     {
       "name": "Both Teams to Score - No",
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 174171,
-    "elite_pattern": 46538,
-    "scanner_pattern": 108420,
-    "elite_satir": 78448,
-    "scanner_satir": 128333,
-    "skorlanan": 2045,
+    "elite_pattern": 46543,
+    "scanner_pattern": 108434,
+    "elite_satir": 78450,
+    "scanner_satir": 128338,
+    "skorlanan": 2037,
     "min_ornek": 10,
-    "guncelleme": "2026-12-12T16:26:16"
+    "guncelleme": "2026-12-12T16:36:30"
   }
 }
