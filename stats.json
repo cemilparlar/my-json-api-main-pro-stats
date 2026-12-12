@@ -1,28 +1,28 @@
 {
   "summary": {
-    "won": 102825,
-    "lost": 24378,
+    "won": 102839,
+    "lost": 24383,
     "rate": 80.8,
-    "total": 127203,
+    "total": 127222,
     "last_24h": {
-      "won": 553,
-      "lost": 147,
-      "rate": 79.0,
-      "total": 700
+      "won": 566,
+      "lost": 151,
+      "rate": 78.9,
+      "total": 717
     },
     "all": {
-      "won": 114036,
-      "lost": 58848,
-      "total": 172884,
+      "won": 114053,
+      "lost": 58851,
+      "total": 172904,
       "rate": 66.0,
-      "excluded": 45681
+      "excluded": 45682
     }
   },
   "by_day": [
     {
       "label": "Monday",
       "rate": 80.7,
-      "count": 8612
+      "count": 8613
     },
     {
       "label": "Tuesday",
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 42549
+      "count": 42567
     }
   ],
   "by_hour": [
@@ -74,22 +74,22 @@
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 10330
+      "count": 10329
     },
     {
       "label": "14:00",
       "rate": 80.8,
-      "count": 13634
+      "count": 13633
     },
     {
       "label": "15:00",
       "rate": 81.0,
-      "count": 13144
+      "count": 13165
     },
     {
       "label": "16:00",
       "rate": 80.4,
-      "count": 10378
+      "count": 10377
     },
     {
       "label": "17:00",
@@ -114,7 +114,7 @@
     {
       "label": "11:00",
       "rate": 80.6,
-      "count": 7229
+      "count": 7230
     },
     {
       "label": "09:00",
@@ -219,6 +219,11 @@
       "count": 25
     },
     {
+      "team": "Weymouth",
+      "rate": 95.83,
+      "count": 24
+    },
+    {
       "team": "Enugu Rangers",
       "rate": 95.83,
       "count": 24
@@ -232,11 +237,6 @@
       "team": "RC Arbaa",
       "rate": 95.65,
       "count": 23
-    },
-    {
-      "team": "Weymouth",
-      "rate": 95.45,
-      "count": 22
     },
     {
       "team": "United Of Manch",
@@ -269,12 +269,12 @@
       "count": 21
     },
     {
-      "team": "US Kairouan",
-      "rate": 95.0,
-      "count": 20
+      "team": "Avro",
+      "rate": 95.24,
+      "count": 21
     },
     {
-      "team": "Esteghlal Khuze",
+      "team": "US Kairouan",
       "rate": 95.0,
       "count": 20
     }
@@ -508,10 +508,10 @@
     },
     {
       "name": "Match Result 2",
-      "won": 1163,
+      "won": 1164,
       "lost": 195,
-      "rate": 85.64,
-      "count": 1358
+      "rate": 85.65,
+      "count": 1359
     },
     {
       "name": "Handicap (0:1) 2",
@@ -543,10 +543,10 @@
     },
     {
       "name": "Match Result 1",
-      "won": 3064,
+      "won": 3066,
       "lost": 630,
       "rate": 82.95,
-      "count": 3694
+      "count": 3696
     },
     {
       "name": "Both Teams to Score - No",
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 174220,
-    "elite_pattern": 46660,
-    "scanner_pattern": 108777,
-    "elite_satir": 78384,
-    "scanner_satir": 128337,
-    "skorlanan": 1359,
+    "gecmis_satir": 174225,
+    "elite_pattern": 46668,
+    "scanner_pattern": 108788,
+    "elite_satir": 78381,
+    "scanner_satir": 128338,
+    "skorlanan": 1342,
     "min_ornek": 10,
-    "guncelleme": "2026-12-12T20:44:07"
+    "guncelleme": "2026-12-12T20:54:57"
   }
 }
