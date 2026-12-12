@@ -1,28 +1,28 @@
 {
   "summary": {
-    "won": 102886,
+    "won": 102902,
     "lost": 24397,
     "rate": 80.8,
-    "total": 127283,
+    "total": 127299,
     "last_24h": {
-      "won": 605,
-      "lost": 158,
-      "rate": 79.3,
-      "total": 763
+      "won": 622,
+      "lost": 164,
+      "rate": 79.1,
+      "total": 786
     },
     "all": {
-      "won": 114090,
-      "lost": 58869,
-      "total": 172959,
+      "won": 114092,
+      "lost": 58872,
+      "total": 172964,
       "rate": 66.0,
-      "excluded": 45676
+      "excluded": 45665
     }
   },
   "by_day": [
     {
       "label": "Monday",
       "rate": 80.7,
-      "count": 8613
+      "count": 8612
     },
     {
       "label": "Tuesday",
@@ -42,7 +42,7 @@
     {
       "label": "Thursday",
       "rate": 81.7,
-      "count": 7576
+      "count": 7575
     },
     {
       "label": "Friday",
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 42626
+      "count": 42644
     }
   ],
   "by_hour": [
@@ -73,23 +73,23 @@
     },
     {
       "label": "13:00",
-      "rate": 81.3,
-      "count": 10329
+      "rate": 81.4,
+      "count": 10328
     },
     {
       "label": "14:00",
       "rate": 80.8,
-      "count": 13633
+      "count": 13634
     },
     {
       "label": "15:00",
       "rate": 81.0,
-      "count": 13164
+      "count": 13163
     },
     {
       "label": "16:00",
       "rate": 80.4,
-      "count": 10428
+      "count": 10449
     },
     {
       "label": "17:00",
@@ -103,13 +103,13 @@
     },
     {
       "label": "19:00",
-      "rate": 80.5,
-      "count": 12272
+      "rate": 80.6,
+      "count": 12269
     },
     {
       "label": "20:00",
       "rate": 81.3,
-      "count": 3884
+      "count": 3883
     },
     {
       "label": "11:00",
@@ -549,18 +549,18 @@
       "count": 3699
     },
     {
-      "name": "Both Teams to Score - No",
-      "won": 1074,
-      "lost": 224,
-      "rate": 82.74,
-      "count": 1298
-    },
-    {
       "name": "Handicap (1:0) 1",
       "won": 2975,
-      "lost": 621,
+      "lost": 620,
+      "rate": 82.75,
+      "count": 3595
+    },
+    {
+      "name": "Both Teams to Score - No",
+      "won": 1073,
+      "lost": 224,
       "rate": 82.73,
-      "count": 3596
+      "count": 1297
     }
   ],
   "top_odds": [
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 174238,
-    "elite_pattern": 46677,
-    "scanner_pattern": 108846,
-    "elite_satir": 78371,
-    "scanner_satir": 128369,
-    "skorlanan": 1305,
+    "gecmis_satir": 174257,
+    "elite_pattern": 46681,
+    "scanner_pattern": 108841,
+    "elite_satir": 78372,
+    "scanner_satir": 128383,
+    "skorlanan": 1297,
     "min_ornek": 10,
-    "guncelleme": "2026-12-12T21:32:50"
+    "guncelleme": "2026-12-12T21:50:39"
   }
 }
