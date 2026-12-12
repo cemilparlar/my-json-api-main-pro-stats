@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 102298,
-    "lost": 24256,
+    "won": 102299,
+    "lost": 24259,
     "rate": 80.8,
-    "total": 126554,
+    "total": 126558,
     "last_24h": {
-      "won": 217,
-      "lost": 61,
-      "rate": 78.1,
-      "total": 278
+      "won": 218,
+      "lost": 64,
+      "rate": 77.3,
+      "total": 282
     },
     "all": {
-      "won": 113405,
-      "lost": 58541,
-      "total": 171946,
+      "won": 113410,
+      "lost": 58549,
+      "total": 171959,
       "rate": 66.0,
-      "excluded": 45392
+      "excluded": 45401
     }
   },
   "by_day": [
@@ -47,7 +47,7 @@
     {
       "label": "Friday",
       "rate": 80.6,
-      "count": 18880
+      "count": 18884
     },
     {
       "label": "Saturday",
@@ -104,7 +104,7 @@
     {
       "label": "19:00",
       "rate": 80.6,
-      "count": 12268
+      "count": 12269
     },
     {
       "label": "20:00",
@@ -123,8 +123,8 @@
     },
     {
       "label": "22:00",
-      "rate": 80.9,
-      "count": 2108
+      "rate": 80.8,
+      "count": 2111
     },
     {
       "label": "01:00",
@@ -542,18 +542,18 @@
       "count": 374
     },
     {
-      "name": "Both Teams to Score - No",
-      "won": 1067,
-      "lost": 219,
-      "rate": 82.97,
-      "count": 1286
-    },
-    {
       "name": "Match Result 1",
       "won": 3042,
       "lost": 625,
       "rate": 82.96,
       "count": 3667
+    },
+    {
+      "name": "Both Teams to Score - No",
+      "won": 1067,
+      "lost": 220,
+      "rate": 82.91,
+      "count": 1287
     },
     {
       "name": "Handicap (1:0) 1",
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 173982,
-    "elite_pattern": 46508,
-    "scanner_pattern": 108337,
-    "elite_satir": 78411,
+    "elite_pattern": 46503,
+    "scanner_pattern": 108334,
+    "elite_satir": 78397,
     "scanner_satir": 128255,
-    "skorlanan": 2036,
+    "skorlanan": 2032,
     "min_ornek": 10,
-    "guncelleme": "2026-12-12T03:22:29"
+    "guncelleme": "2026-12-12T03:34:48"
   }
 }
