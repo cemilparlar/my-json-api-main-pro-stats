@@ -1,21 +1,21 @@
 {
   "summary": {
     "won": 103057,
-    "lost": 24428,
+    "lost": 24432,
     "rate": 80.8,
-    "total": 127485,
+    "total": 127489,
     "last_24h": {
       "won": 769,
-      "lost": 194,
-      "rate": 79.9,
-      "total": 963
+      "lost": 198,
+      "rate": 79.5,
+      "total": 967
     },
     "all": {
-      "won": 114261,
-      "lost": 58957,
-      "total": 173218,
+      "won": 114262,
+      "lost": 58961,
+      "total": 173223,
       "rate": 66.0,
-      "excluded": 45733
+      "excluded": 45734
     }
   },
   "by_day": [
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 42827
+      "count": 42831
     }
   ],
   "by_hour": [
@@ -99,7 +99,7 @@
     {
       "label": "18:00",
       "rate": 80.5,
-      "count": 13319
+      "count": 13323
     },
     {
       "label": "19:00",
@@ -530,9 +530,9 @@
     {
       "name": "Total Goals 2-3",
       "won": 342,
-      "lost": 65,
-      "rate": 84.03,
-      "count": 407
+      "lost": 66,
+      "rate": 83.82,
+      "count": 408
     },
     {
       "name": "Over 3.5 Goals",
@@ -650,14 +650,14 @@
       "count": 87
     },
     {
-      "odd": 1.44,
-      "rate": 83.86,
-      "count": 570
-    },
-    {
       "odd": 1.47,
       "rate": 83.81,
       "count": 383
+    },
+    {
+      "odd": 1.44,
+      "rate": 83.71,
+      "count": 571
     },
     {
       "odd": 1.86,
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 174379,
+    "gecmis_satir": 174380,
     "elite_pattern": 46755,
     "scanner_pattern": 109007,
     "elite_satir": 78420,
-    "scanner_satir": 128437,
-    "skorlanan": 1158,
+    "scanner_satir": 128438,
+    "skorlanan": 1163,
     "min_ornek": 10,
-    "guncelleme": "2026-12-13T01:06:30"
+    "guncelleme": "2026-12-13T01:17:35"
   }
 }
