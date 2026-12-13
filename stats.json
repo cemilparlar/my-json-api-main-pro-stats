@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 103114,
-    "lost": 24433,
+    "won": 103127,
+    "lost": 24440,
     "rate": 80.8,
-    "total": 127547,
+    "total": 127567,
     "last_24h": {
-      "won": 783,
-      "lost": 202,
-      "rate": 79.5,
-      "total": 985
+      "won": 778,
+      "lost": 204,
+      "rate": 79.2,
+      "total": 982
     },
     "all": {
-      "won": 114352,
-      "lost": 59009,
-      "total": 173361,
+      "won": 114366,
+      "lost": 59016,
+      "total": 173382,
       "rate": 66.0,
-      "excluded": 45814
+      "excluded": 45815
     }
   },
   "by_day": [
@@ -37,7 +37,7 @@
     {
       "label": "Sunday",
       "rate": 80.7,
-      "count": 29551
+      "count": 29571
     },
     {
       "label": "Thursday",
@@ -133,8 +133,8 @@
     },
     {
       "label": "06:00",
-      "rate": 81.2,
-      "count": 688
+      "rate": 80.8,
+      "count": 708
     },
     {
       "label": "07:00",
@@ -508,10 +508,10 @@
     },
     {
       "name": "Match Result 2",
-      "won": 1166,
+      "won": 1167,
       "lost": 197,
-      "rate": 85.55,
-      "count": 1363
+      "rate": 85.56,
+      "count": 1364
     },
     {
       "name": "Handicap (0:1) 2",
@@ -544,9 +544,9 @@
     {
       "name": "Match Result 1",
       "won": 3081,
-      "lost": 631,
-      "rate": 83.0,
-      "count": 3712
+      "lost": 632,
+      "rate": 82.98,
+      "count": 3713
     },
     {
       "name": "Handicap (1:0) 1",
@@ -615,14 +615,14 @@
       "count": 113
     },
     {
+      "odd": 1.72,
+      "rate": 85.16,
+      "count": 128
+    },
+    {
       "odd": 1.6,
       "rate": 85.09,
       "count": 161
-    },
-    {
-      "odd": 1.72,
-      "rate": 85.04,
-      "count": 127
     },
     {
       "odd": 1.97,
@@ -650,14 +650,14 @@
       "count": 382
     },
     {
-      "odd": 1.44,
-      "rate": 84.01,
-      "count": 569
-    },
-    {
       "odd": 1.71,
       "rate": 83.91,
       "count": 87
+    },
+    {
+      "odd": 1.44,
+      "rate": 83.86,
+      "count": 570
     },
     {
       "odd": 1.86,
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 174457,
+    "gecmis_satir": 174469,
     "elite_pattern": 46776,
     "scanner_pattern": 109071,
-    "elite_satir": 78392,
-    "scanner_satir": 128418,
-    "skorlanan": 1096,
+    "elite_satir": 78393,
+    "scanner_satir": 128430,
+    "skorlanan": 1100,
     "min_ornek": 10,
-    "guncelleme": "2026-12-13T10:51:23"
+    "guncelleme": "2026-12-13T11:07:52"
   }
 }
