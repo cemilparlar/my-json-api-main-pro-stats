@@ -1,28 +1,28 @@
 {
   "summary": {
-    "won": 103450,
-    "lost": 24516,
+    "won": 103475,
+    "lost": 24524,
     "rate": 80.8,
-    "total": 127966,
+    "total": 127999,
     "last_24h": {
-      "won": 390,
-      "lost": 103,
-      "rate": 79.1,
-      "total": 493
+      "won": 416,
+      "lost": 111,
+      "rate": 78.9,
+      "total": 527
     },
     "all": {
-      "won": 114732,
-      "lost": 59201,
-      "total": 173933,
+      "won": 114762,
+      "lost": 59226,
+      "total": 173988,
       "rate": 66.0,
-      "excluded": 45967
+      "excluded": 45989
     }
   },
   "by_day": [
     {
       "label": "Monday",
       "rate": 80.7,
-      "count": 8608
+      "count": 8607
     },
     {
       "label": "Tuesday",
@@ -37,17 +37,17 @@
     {
       "label": "Sunday",
       "rate": 80.7,
-      "count": 29927
+      "count": 29964
     },
     {
       "label": "Thursday",
       "rate": 81.7,
-      "count": 7573
+      "count": 7571
     },
     {
       "label": "Friday",
       "rate": 80.6,
-      "count": 18896
+      "count": 18895
     },
     {
       "label": "Saturday",
@@ -64,7 +64,7 @@
     {
       "label": "10:00",
       "rate": 80.3,
-      "count": 4362
+      "count": 4361
     },
     {
       "label": "12:00",
@@ -74,7 +74,7 @@
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 10422
+      "count": 10421
     },
     {
       "label": "14:00",
@@ -84,7 +84,7 @@
     {
       "label": "15:00",
       "rate": 81.1,
-      "count": 13231
+      "count": 13267
     },
     {
       "label": "16:00",
@@ -94,17 +94,17 @@
     {
       "label": "17:00",
       "rate": 80.8,
-      "count": 11509
+      "count": 11508
     },
     {
       "label": "18:00",
       "rate": 80.5,
-      "count": 13319
+      "count": 13317
     },
     {
       "label": "19:00",
       "rate": 80.6,
-      "count": 12330
+      "count": 12331
     },
     {
       "label": "20:00",
@@ -173,8 +173,8 @@
     },
     {
       "label": "04:00",
-      "rate": 82.4,
-      "count": 455
+      "rate": 82.2,
+      "count": 456
     }
   ],
   "top_teams": [
@@ -509,16 +509,16 @@
     {
       "name": "Match Result 2",
       "won": 1173,
-      "lost": 199,
-      "rate": 85.5,
-      "count": 1372
+      "lost": 198,
+      "rate": 85.56,
+      "count": 1371
     },
     {
       "name": "Handicap (0:1) 2",
-      "won": 2064,
+      "won": 2065,
       "lost": 368,
       "rate": 84.87,
-      "count": 2432
+      "count": 2433
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -549,18 +549,18 @@
       "count": 3721
     },
     {
-      "name": "Handicap (1:0) 1",
-      "won": 3005,
-      "lost": 633,
-      "rate": 82.6,
-      "count": 3638
-    },
-    {
       "name": "Both Teams to Score - No",
       "won": 1086,
       "lost": 229,
       "rate": 82.59,
       "count": 1315
+    },
+    {
+      "name": "Handicap (1:0) 1",
+      "won": 3007,
+      "lost": 634,
+      "rate": 82.59,
+      "count": 3641
     }
   ],
   "top_odds": [
@@ -625,19 +625,14 @@
       "count": 40
     },
     {
-      "odd": 1.59,
-      "rate": 84.66,
-      "count": 189
-    },
-    {
       "odd": 1.46,
       "rate": 84.36,
       "count": 326
     },
     {
-      "odd": 1.47,
-      "rate": 84.11,
-      "count": 384
+      "odd": 1.59,
+      "rate": 84.21,
+      "count": 190
     },
     {
       "odd": 1.99,
@@ -658,6 +653,11 @@
       "odd": 1.44,
       "rate": 83.92,
       "count": 572
+    },
+    {
+      "odd": 1.47,
+      "rate": 83.9,
+      "count": 385
     },
     {
       "odd": 1.42,
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 174577,
-    "elite_pattern": 46923,
-    "scanner_pattern": 109371,
-    "elite_satir": 78432,
-    "scanner_satir": 128479,
-    "skorlanan": 644,
+    "gecmis_satir": 174592,
+    "elite_pattern": 46924,
+    "scanner_pattern": 109361,
+    "elite_satir": 78417,
+    "scanner_satir": 128481,
+    "skorlanan": 614,
     "min_ornek": 10,
-    "guncelleme": "2026-12-13T20:28:27"
+    "guncelleme": "2026-12-13T20:46:17"
   }
 }
