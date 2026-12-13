@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 103534,
-    "lost": 24545,
+    "won": 103541,
+    "lost": 24551,
     "rate": 80.8,
-    "total": 128079,
+    "total": 128092,
     "last_24h": {
-      "won": 487,
-      "lost": 128,
-      "rate": 79.2,
-      "total": 615
+      "won": 496,
+      "lost": 132,
+      "rate": 79.0,
+      "total": 628
     },
     "all": {
       "won": 114862,
       "lost": 59283,
       "total": 174145,
       "rate": 66.0,
-      "excluded": 46066
+      "excluded": 46053
     }
   },
   "by_day": [
@@ -37,12 +37,12 @@
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 30056
+      "count": 30070
     },
     {
       "label": "Thursday",
       "rate": 81.7,
-      "count": 7572
+      "count": 7571
     },
     {
       "label": "Friday",
@@ -69,12 +69,12 @@
     {
       "label": "12:00",
       "rate": 81.2,
-      "count": 9063
+      "count": 9064
     },
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 10417
+      "count": 10418
     },
     {
       "label": "14:00",
@@ -94,7 +94,7 @@
     {
       "label": "17:00",
       "rate": 80.8,
-      "count": 11511
+      "count": 11525
     },
     {
       "label": "18:00",
@@ -114,7 +114,7 @@
     {
       "label": "11:00",
       "rate": 80.6,
-      "count": 7315
+      "count": 7313
     },
     {
       "label": "09:00",
@@ -163,8 +163,8 @@
     },
     {
       "label": "02:00",
-      "rate": 81.6,
-      "count": 619
+      "rate": 81.7,
+      "count": 618
     },
     {
       "label": "03:00",
@@ -543,10 +543,10 @@
     },
     {
       "name": "Match Result 1",
-      "won": 3097,
-      "lost": 635,
-      "rate": 82.98,
-      "count": 3732
+      "won": 3095,
+      "lost": 636,
+      "rate": 82.95,
+      "count": 3731
     },
     {
       "name": "Both Teams to Score - No",
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 174612,
-    "elite_pattern": 46954,
-    "scanner_pattern": 109429,
+    "elite_pattern": 46963,
+    "scanner_pattern": 109437,
     "elite_satir": 78394,
-    "scanner_satir": 128457,
-    "skorlanan": 482,
+    "scanner_satir": 128456,
+    "skorlanan": 467,
     "min_ornek": 10,
-    "guncelleme": "2026-12-13T22:11:42"
+    "guncelleme": "2026-12-13T22:20:39"
   }
 }
