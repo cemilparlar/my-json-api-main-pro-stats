@@ -1,19 +1,19 @@
 {
   "summary": {
-    "won": 103266,
-    "lost": 24465,
+    "won": 103288,
+    "lost": 24473,
     "rate": 80.8,
-    "total": 127731,
+    "total": 127761,
     "last_24h": {
-      "won": 328,
-      "lost": 76,
-      "rate": 81.2,
-      "total": 404
+      "won": 318,
+      "lost": 82,
+      "rate": 79.5,
+      "total": 400
     },
     "all": {
-      "won": 114518,
-      "lost": 59077,
-      "total": 173595,
+      "won": 114538,
+      "lost": 59087,
+      "total": 173625,
       "rate": 66.0,
       "excluded": 45864
     }
@@ -37,12 +37,12 @@
     {
       "label": "Sunday",
       "rate": 80.7,
-      "count": 29700
+      "count": 29728
     },
     {
       "label": "Thursday",
       "rate": 81.7,
-      "count": 7571
+      "count": 7572
     },
     {
       "label": "Friday",
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 42899
+      "count": 42900
     }
   ],
   "by_hour": [
@@ -69,12 +69,12 @@
     {
       "label": "12:00",
       "rate": 81.1,
-      "count": 9034
+      "count": 9062
     },
     {
       "label": "13:00",
       "rate": 81.4,
-      "count": 10328
+      "count": 10329
     },
     {
       "label": "14:00",
@@ -89,7 +89,7 @@
     {
       "label": "16:00",
       "rate": 80.4,
-      "count": 10457
+      "count": 10458
     },
     {
       "label": "17:00",
@@ -194,6 +194,11 @@
       "count": 29
     },
     {
+      "team": "Club Africain",
+      "rate": 96.43,
+      "count": 28
+    },
+    {
       "team": "Schwaben Augsbu",
       "rate": 96.3,
       "count": 27
@@ -272,11 +277,6 @@
       "team": "Avro",
       "rate": 95.24,
       "count": 21
-    },
-    {
-      "team": "US Kairouan",
-      "rate": 95.0,
-      "count": 20
     }
   ],
   "top_leagues": [
@@ -494,10 +494,10 @@
     },
     {
       "name": "1st Half Result 1",
-      "won": 432,
+      "won": 433,
       "lost": 68,
-      "rate": 86.4,
-      "count": 500
+      "rate": 86.43,
+      "count": 501
     },
     {
       "name": "Over 0.5 Goals",
@@ -515,10 +515,10 @@
     },
     {
       "name": "Handicap (0:1) 2",
-      "won": 2060,
+      "won": 2061,
       "lost": 367,
       "rate": 84.88,
-      "count": 2427
+      "count": 2428
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -557,10 +557,10 @@
     },
     {
       "name": "Handicap (1:0) 1",
-      "won": 2994,
+      "won": 2996,
       "lost": 628,
-      "rate": 82.66,
-      "count": 3622
+      "rate": 82.67,
+      "count": 3624
     }
   ],
   "top_odds": [
@@ -616,8 +616,8 @@
     },
     {
       "odd": 1.6,
-      "rate": 85.09,
-      "count": 161
+      "rate": 85.19,
+      "count": 162
     },
     {
       "odd": 1.97,
@@ -640,14 +640,14 @@
       "count": 325
     },
     {
+      "odd": 1.47,
+      "rate": 84.11,
+      "count": 384
+    },
+    {
       "odd": 1.99,
       "rate": 84.09,
       "count": 44
-    },
-    {
-      "odd": 1.47,
-      "rate": 84.07,
-      "count": 383
     },
     {
       "odd": 1.44,
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 174538,
-    "elite_pattern": 46859,
-    "scanner_pattern": 109231,
-    "elite_satir": 78471,
-    "scanner_satir": 128494,
-    "skorlanan": 974,
+    "gecmis_satir": 174532,
+    "elite_pattern": 46875,
+    "scanner_pattern": 109257,
+    "elite_satir": 78474,
+    "scanner_satir": 128496,
+    "skorlanan": 943,
     "min_ornek": 10,
-    "guncelleme": "2026-12-13T17:19:27"
+    "guncelleme": "2026-12-13T17:30:50"
   }
 }
