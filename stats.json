@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 103625,
-    "lost": 24583,
+    "won": 103631,
+    "lost": 24584,
     "rate": 80.8,
-    "total": 128208,
+    "total": 128215,
     "last_24h": {
-      "won": 571,
-      "lost": 151,
-      "rate": 79.1,
-      "total": 722
+      "won": 579,
+      "lost": 152,
+      "rate": 79.2,
+      "total": 731
     },
     "all": {
-      "won": 114960,
+      "won": 114962,
       "lost": 59329,
-      "total": 174289,
+      "total": 174291,
       "rate": 66.0,
-      "excluded": 46081
+      "excluded": 46076
     }
   },
   "by_day": [
@@ -27,17 +27,17 @@
     {
       "label": "Tuesday",
       "rate": 80.9,
-      "count": 10439
+      "count": 10440
     },
     {
       "label": "Wednesday",
       "rate": 81.9,
-      "count": 9619
+      "count": 9618
     },
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 30174
+      "count": 30183
     },
     {
       "label": "Thursday",
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 42901
+      "count": 42899
     }
   ],
   "by_hour": [
@@ -79,7 +79,7 @@
     {
       "label": "14:00",
       "rate": 80.8,
-      "count": 13681
+      "count": 13680
     },
     {
       "label": "15:00",
@@ -89,7 +89,7 @@
     {
       "label": "16:00",
       "rate": 80.4,
-      "count": 10557
+      "count": 10556
     },
     {
       "label": "17:00",
@@ -104,7 +104,7 @@
     {
       "label": "19:00",
       "rate": 80.6,
-      "count": 12345
+      "count": 12352
     },
     {
       "label": "20:00",
@@ -114,7 +114,7 @@
     {
       "label": "11:00",
       "rate": 80.6,
-      "count": 7330
+      "count": 7332
     },
     {
       "label": "09:00",
@@ -620,14 +620,14 @@
       "count": 40
     },
     {
-      "odd": 1.6,
-      "rate": 84.94,
-      "count": 166
-    },
-    {
       "odd": 1.46,
       "rate": 84.88,
       "count": 324
+    },
+    {
+      "odd": 1.6,
+      "rate": 84.43,
+      "count": 167
     },
     {
       "odd": 1.59,
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 174621,
-    "elite_pattern": 46987,
-    "scanner_pattern": 109526,
-    "elite_satir": 78407,
-    "scanner_satir": 128468,
-    "skorlanan": 340,
+    "elite_pattern": 46998,
+    "scanner_pattern": 109550,
+    "elite_satir": 78408,
+    "scanner_satir": 128466,
+    "skorlanan": 331,
     "min_ornek": 10,
-    "guncelleme": "2026-12-14T00:37:09"
+    "guncelleme": "2026-12-14T00:49:02"
   }
 }
