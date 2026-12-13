@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 103136,
-    "lost": 24438,
+    "won": 103144,
+    "lost": 24439,
     "rate": 80.8,
-    "total": 127574,
+    "total": 127583,
     "last_24h": {
-      "won": 643,
-      "lost": 169,
-      "rate": 79.2,
-      "total": 812
+      "won": 612,
+      "lost": 164,
+      "rate": 78.9,
+      "total": 776
     },
     "all": {
-      "won": 114378,
+      "won": 114385,
       "lost": 59020,
-      "total": 173398,
+      "total": 173405,
       "rate": 66.0,
-      "excluded": 45824
+      "excluded": 45822
     }
   },
   "by_day": [
@@ -47,12 +47,12 @@
     {
       "label": "Friday",
       "rate": 80.6,
-      "count": 18888
+      "count": 18891
     },
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 42872
+      "count": 42878
     }
   ],
   "by_hour": [
@@ -69,7 +69,7 @@
     {
       "label": "12:00",
       "rate": 81.2,
-      "count": 8998
+      "count": 9005
     },
     {
       "label": "13:00",
@@ -104,7 +104,7 @@
     {
       "label": "19:00",
       "rate": 80.6,
-      "count": 12329
+      "count": 12330
     },
     {
       "label": "20:00",
@@ -134,7 +134,7 @@
     {
       "label": "06:00",
       "rate": 81.4,
-      "count": 703
+      "count": 704
     },
     {
       "label": "07:00",
@@ -199,6 +199,11 @@
       "count": 27
     },
     {
+      "team": "North Geelong FC",
+      "rate": 96.15,
+      "count": 26
+    },
+    {
       "team": "Albania",
       "rate": 96.15,
       "count": 26
@@ -210,11 +215,6 @@
     },
     {
       "team": "Jeunesse Sporti",
-      "rate": 96.0,
-      "count": 25
-    },
-    {
-      "team": "North Geelong FC",
       "rate": 96.0,
       "count": 25
     },
@@ -550,10 +550,10 @@
     },
     {
       "name": "Handicap (1:0) 1",
-      "won": 2982,
-      "lost": 623,
-      "rate": 82.72,
-      "count": 3605
+      "won": 2985,
+      "lost": 624,
+      "rate": 82.71,
+      "count": 3609
     },
     {
       "name": "Both Teams to Score - No",
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 174506,
-    "elite_pattern": 46781,
-    "scanner_pattern": 109086,
-    "elite_satir": 78427,
-    "scanner_satir": 128475,
-    "skorlanan": 1112,
+    "gecmis_satir": 174523,
+    "elite_pattern": 46789,
+    "scanner_pattern": 109105,
+    "elite_satir": 78437,
+    "scanner_satir": 128493,
+    "skorlanan": 1136,
     "min_ornek": 10,
-    "guncelleme": "2026-12-13T13:15:24"
+    "guncelleme": "2026-12-13T13:28:50"
   }
 }
