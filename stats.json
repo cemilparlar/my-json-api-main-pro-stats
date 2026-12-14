@@ -1,19 +1,19 @@
 {
   "summary": {
-    "won": 103694,
+    "won": 103695,
     "lost": 24606,
     "rate": 80.8,
-    "total": 128300,
+    "total": 128301,
     "last_24h": {
-      "won": 571,
-      "lost": 137,
-      "rate": 80.6,
-      "total": 708
+      "won": 568,
+      "lost": 136,
+      "rate": 80.7,
+      "total": 704
     },
     "all": {
-      "won": 115022,
+      "won": 115023,
       "lost": 59351,
-      "total": 174373,
+      "total": 174374,
       "rate": 66.0,
       "excluded": 46073
     }
@@ -37,7 +37,7 @@
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 30245
+      "count": 30246
     },
     {
       "label": "Thursday",
@@ -64,7 +64,7 @@
     {
       "label": "10:00",
       "rate": 80.3,
-      "count": 4359
+      "count": 4360
     },
     {
       "label": "12:00",
@@ -179,6 +179,11 @@
   ],
   "top_teams": [
     {
+      "team": "Colonia Moscard",
+      "rate": 100.0,
+      "count": 20
+    },
+    {
       "team": "Nb Abbas",
       "rate": 100.0,
       "count": 20
@@ -272,11 +277,6 @@
       "team": "Avro",
       "rate": 95.24,
       "count": 21
-    },
-    {
-      "team": "US Kairouan",
-      "rate": 95.0,
-      "count": 20
     }
   ],
   "top_leagues": [
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 174624,
+    "gecmis_satir": 174625,
     "elite_pattern": 47030,
     "scanner_pattern": 109645,
     "elite_satir": 78414,
     "scanner_satir": 128497,
-    "skorlanan": 251,
+    "skorlanan": 254,
     "min_ornek": 10,
-    "guncelleme": "2026-12-14T09:12:50"
+    "guncelleme": "2026-12-14T09:31:43"
   }
 }
