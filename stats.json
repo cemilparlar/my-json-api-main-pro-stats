@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 103878,
-    "lost": 24651,
+    "won": 103884,
+    "lost": 24653,
     "rate": 80.8,
-    "total": 128529,
+    "total": 128537,
     "last_24h": {
-      "won": 94,
+      "won": 98,
       "lost": 20,
-      "rate": 82.5,
-      "total": 114
+      "rate": 83.1,
+      "total": 118
     },
     "all": {
-      "won": 115273,
+      "won": 115277,
       "lost": 59472,
-      "total": 174745,
+      "total": 174749,
       "rate": 66.0,
-      "excluded": 46216
+      "excluded": 46212
     }
   },
   "by_day": [
@@ -27,7 +27,7 @@
     {
       "label": "Tuesday",
       "rate": 81.0,
-      "count": 10531
+      "count": 10539
     },
     {
       "label": "Wednesday",
@@ -84,7 +84,7 @@
     {
       "label": "15:00",
       "rate": 81.1,
-      "count": 13288
+      "count": 13289
     },
     {
       "label": "16:00",
@@ -104,7 +104,7 @@
     {
       "label": "19:00",
       "rate": 80.5,
-      "count": 12409
+      "count": 12416
     },
     {
       "label": "20:00",
@@ -394,10 +394,10 @@
     },
     {
       "name": "KİRLK",
-      "won": 47,
+      "won": 51,
       "lost": 3,
-      "rate": 94.0,
-      "count": 50
+      "rate": 94.44,
+      "count": 54
     },
     {
       "name": " MAKE1",
@@ -557,10 +557,10 @@
     },
     {
       "name": "Both Teams to Score - No",
-      "won": 1083,
+      "won": 1084,
       "lost": 227,
-      "rate": 82.67,
-      "count": 1310
+      "rate": 82.68,
+      "count": 1311
     }
   ],
   "top_odds": [
@@ -645,14 +645,14 @@
       "count": 125
     },
     {
+      "odd": 1.71,
+      "rate": 83.91,
+      "count": 87
+    },
+    {
       "odd": 1.44,
       "rate": 83.83,
       "count": 575
-    },
-    {
-      "odd": 1.71,
-      "rate": 83.72,
-      "count": 86
     },
     {
       "odd": 1.99,
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 174980,
-    "elite_pattern": 47095,
-    "scanner_pattern": 109770,
-    "elite_satir": 78548,
-    "scanner_satir": 128714,
-    "skorlanan": 239,
+    "gecmis_satir": 174979,
+    "elite_pattern": 47100,
+    "scanner_pattern": 109780,
+    "elite_satir": 78550,
+    "scanner_satir": 128717,
+    "skorlanan": 234,
     "min_ornek": 10,
-    "guncelleme": "2026-12-16T01:51:34"
+    "guncelleme": "2026-12-16T01:59:40"
   }
 }
