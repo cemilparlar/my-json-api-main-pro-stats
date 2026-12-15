@@ -1,19 +1,19 @@
 {
   "summary": {
-    "won": 103808,
-    "lost": 24641,
+    "won": 103809,
+    "lost": 24642,
     "rate": 80.8,
-    "total": 128449,
+    "total": 128451,
     "last_24h": {
-      "won": 52,
-      "lost": 16,
-      "rate": 76.5,
-      "total": 68
+      "won": 53,
+      "lost": 17,
+      "rate": 75.7,
+      "total": 70
     },
     "all": {
-      "won": 115154,
-      "lost": 59422,
-      "total": 174576,
+      "won": 115155,
+      "lost": 59423,
+      "total": 174578,
       "rate": 66.0,
       "excluded": 46127
     }
@@ -27,7 +27,7 @@
     {
       "label": "Tuesday",
       "rate": 80.9,
-      "count": 10435
+      "count": 10437
     },
     {
       "label": "Wednesday",
@@ -69,7 +69,7 @@
     {
       "label": "12:00",
       "rate": 81.2,
-      "count": 9075
+      "count": 9077
     },
     {
       "label": "13:00",
@@ -249,17 +249,17 @@
       "count": 22
     },
     {
+      "team": "Reyady Abaseya",
+      "rate": 95.45,
+      "count": 22
+    },
+    {
       "team": "Paraguay",
       "rate": 95.45,
       "count": 22
     },
     {
       "team": "52 Orduspor FK",
-      "rate": 95.24,
-      "count": 21
-    },
-    {
-      "team": "Reyady Abaseya",
       "rate": 95.24,
       "count": 21
     },
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 174910,
+    "gecmis_satir": 174937,
     "elite_pattern": 47055,
     "scanner_pattern": 109716,
-    "elite_satir": 78502,
-    "scanner_satir": 128699,
-    "skorlanan": 335,
+    "elite_satir": 78515,
+    "scanner_satir": 128717,
+    "skorlanan": 365,
     "min_ornek": 10,
-    "guncelleme": "2026-12-15T17:05:09"
+    "guncelleme": "2026-12-15T17:16:02"
   }
 }
