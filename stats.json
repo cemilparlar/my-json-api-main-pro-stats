@@ -1,19 +1,19 @@
 {
   "summary": {
-    "won": 103812,
-    "lost": 24637,
+    "won": 103823,
+    "lost": 24639,
     "rate": 80.8,
-    "total": 128449,
+    "total": 128462,
     "last_24h": {
-      "won": 51,
-      "lost": 19,
-      "rate": 72.9,
-      "total": 70
+      "won": 48,
+      "lost": 18,
+      "rate": 72.7,
+      "total": 66
     },
     "all": {
-      "won": 115161,
-      "lost": 59425,
-      "total": 174586,
+      "won": 115169,
+      "lost": 59430,
+      "total": 174599,
       "rate": 66.0,
       "excluded": 46137
     }
@@ -26,13 +26,13 @@
     },
     {
       "label": "Tuesday",
-      "rate": 80.9,
-      "count": 10439
+      "rate": 81.0,
+      "count": 10449
     },
     {
       "label": "Wednesday",
       "rate": 81.8,
-      "count": 9622
+      "count": 9623
     },
     {
       "label": "Sunday",
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 42911
+      "count": 42913
     }
   ],
   "by_hour": [
@@ -69,12 +69,12 @@
     {
       "label": "12:00",
       "rate": 81.2,
-      "count": 9078
+      "count": 9079
     },
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 10430
+      "count": 10442
     },
     {
       "label": "14:00",
@@ -508,10 +508,10 @@
     },
     {
       "name": "Match Result 2",
-      "won": 1175,
-      "lost": 198,
-      "rate": 85.58,
-      "count": 1373
+      "won": 1179,
+      "lost": 199,
+      "rate": 85.56,
+      "count": 1378
     },
     {
       "name": "Handicap (0:1) 2",
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 174956,
-    "elite_pattern": 47056,
-    "scanner_pattern": 109704,
-    "elite_satir": 78516,
-    "scanner_satir": 128713,
-    "skorlanan": 370,
+    "gecmis_satir": 174968,
+    "elite_pattern": 47058,
+    "scanner_pattern": 109710,
+    "elite_satir": 78523,
+    "scanner_satir": 128731,
+    "skorlanan": 376,
     "min_ornek": 10,
-    "guncelleme": "2026-12-15T17:50:52"
+    "guncelleme": "2026-12-15T17:59:55"
   }
 }
