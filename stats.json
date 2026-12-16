@@ -1,21 +1,21 @@
 {
   "summary": {
     "won": 103976,
-    "lost": 24672,
+    "lost": 24670,
     "rate": 80.8,
-    "total": 128648,
+    "total": 128646,
     "last_24h": {
-      "won": 90,
+      "won": 93,
       "lost": 20,
-      "rate": 81.8,
-      "total": 110
+      "rate": 82.3,
+      "total": 113
     },
     "all": {
-      "won": 115382,
-      "lost": 59524,
-      "total": 174906,
+      "won": 115395,
+      "lost": 59538,
+      "total": 174933,
       "rate": 66.0,
-      "excluded": 46258
+      "excluded": 46287
     }
   },
   "by_day": [
@@ -32,12 +32,12 @@
     {
       "label": "Wednesday",
       "rate": 81.8,
-      "count": 9741
+      "count": 9740
     },
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 30274
+      "count": 30273
     },
     {
       "label": "Thursday",
@@ -69,7 +69,7 @@
     {
       "label": "12:00",
       "rate": 81.3,
-      "count": 9088
+      "count": 9087
     },
     {
       "label": "13:00",
@@ -79,12 +79,12 @@
     {
       "label": "14:00",
       "rate": 80.8,
-      "count": 13706
+      "count": 13705
     },
     {
       "label": "15:00",
       "rate": 81.1,
-      "count": 13299
+      "count": 13298
     },
     {
       "label": "16:00",
@@ -99,7 +99,7 @@
     {
       "label": "18:00",
       "rate": 80.5,
-      "count": 13351
+      "count": 13352
     },
     {
       "label": "19:00",
@@ -636,8 +636,8 @@
     },
     {
       "odd": 1.59,
-      "rate": 84.21,
-      "count": 190
+      "rate": 84.57,
+      "count": 188
     },
     {
       "odd": 1.47,
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 175174,
-    "elite_pattern": 47126,
-    "scanner_pattern": 109859,
-    "elite_satir": 78618,
-    "scanner_satir": 128842,
-    "skorlanan": 272,
+    "elite_pattern": 47127,
+    "scanner_pattern": 109858,
+    "elite_satir": 78616,
+    "scanner_satir": 128836,
+    "skorlanan": 268,
     "min_ornek": 10,
-    "guncelleme": "2026-12-16T22:55:22"
+    "guncelleme": "2026-12-16T23:04:57"
   }
 }
