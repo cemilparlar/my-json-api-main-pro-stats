@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 103951,
-    "lost": 24659,
+    "won": 103949,
+    "lost": 24661,
     "rate": 80.8,
     "total": 128610,
     "last_24h": {
-      "won": 60,
-      "lost": 11,
-      "rate": 84.5,
-      "total": 71
+      "won": 64,
+      "lost": 13,
+      "rate": 83.1,
+      "total": 77
     },
     "all": {
-      "won": 115351,
+      "won": 115354,
       "lost": 59514,
-      "total": 174865,
+      "total": 174868,
       "rate": 66.0,
-      "excluded": 46255
+      "excluded": 46258
     }
   },
   "by_day": [
@@ -32,27 +32,27 @@
     {
       "label": "Wednesday",
       "rate": 81.8,
-      "count": 9695
+      "count": 9701
     },
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 30275
+      "count": 30274
     },
     {
       "label": "Thursday",
       "rate": 81.7,
-      "count": 7567
+      "count": 7566
     },
     {
       "label": "Friday",
       "rate": 80.6,
-      "count": 18891
+      "count": 18890
     },
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 42903
+      "count": 42900
     }
   ],
   "by_hour": [
@@ -79,17 +79,17 @@
     {
       "label": "14:00",
       "rate": 80.8,
-      "count": 13704
+      "count": 13707
     },
     {
       "label": "15:00",
       "rate": 81.1,
-      "count": 13290
+      "count": 13292
     },
     {
       "label": "16:00",
       "rate": 80.4,
-      "count": 10591
+      "count": 10589
     },
     {
       "label": "17:00",
@@ -99,12 +99,12 @@
     {
       "label": "18:00",
       "rate": 80.5,
-      "count": 13353
+      "count": 13351
     },
     {
       "label": "19:00",
       "rate": 80.5,
-      "count": 12418
+      "count": 12417
     },
     {
       "label": "20:00",
@@ -480,10 +480,10 @@
     },
     {
       "name": "Handicap (1:0) 2",
-      "won": 84,
+      "won": 83,
       "lost": 12,
-      "rate": 87.5,
-      "count": 96
+      "rate": 87.37,
+      "count": 95
     },
     {
       "name": "Away Team 1st Half Under 0.5",
@@ -515,10 +515,10 @@
     },
     {
       "name": "Handicap (0:1) 2",
-      "won": 2073,
-      "lost": 362,
-      "rate": 85.13,
-      "count": 2435
+      "won": 2069,
+      "lost": 363,
+      "rate": 85.07,
+      "count": 2432
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -615,6 +615,11 @@
       "count": 112
     },
     {
+      "odd": 1.99,
+      "rate": 85.71,
+      "count": 42
+    },
+    {
       "odd": 1.6,
       "rate": 85.19,
       "count": 162
@@ -636,8 +641,8 @@
     },
     {
       "odd": 1.47,
-      "rate": 84.07,
-      "count": 383
+      "rate": 84.11,
+      "count": 384
     },
     {
       "odd": 1.72,
@@ -653,11 +658,6 @@
       "odd": 1.44,
       "rate": 83.85,
       "count": 576
-    },
-    {
-      "odd": 1.99,
-      "rate": 83.72,
-      "count": 43
     },
     {
       "odd": 1.86,
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 175155,
-    "elite_pattern": 47126,
-    "scanner_pattern": 109846,
-    "elite_satir": 78618,
-    "scanner_satir": 128823,
-    "skorlanan": 297,
+    "gecmis_satir": 175162,
+    "elite_pattern": 47121,
+    "scanner_pattern": 109844,
+    "elite_satir": 78614,
+    "scanner_satir": 128826,
+    "skorlanan": 299,
     "min_ornek": 10,
-    "guncelleme": "2026-12-16T20:20:52"
+    "guncelleme": "2026-12-16T20:30:01"
   }
 }
