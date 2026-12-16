@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 103994,
+    "won": 104013,
     "lost": 24685,
     "rate": 80.8,
-    "total": 128679,
+    "total": 128698,
     "last_24h": {
-      "won": 120,
-      "lost": 26,
-      "rate": 82.2,
-      "total": 146
+      "won": 136,
+      "lost": 27,
+      "rate": 83.4,
+      "total": 163
     },
     "all": {
-      "won": 115435,
-      "lost": 59547,
-      "total": 174982,
+      "won": 115441,
+      "lost": 59551,
+      "total": 174992,
       "rate": 66.0,
-      "excluded": 46303
+      "excluded": 46294
     }
   },
   "by_day": [
@@ -27,17 +27,17 @@
     {
       "label": "Tuesday",
       "rate": 80.9,
-      "count": 10548
+      "count": 10549
     },
     {
       "label": "Wednesday",
       "rate": 81.8,
-      "count": 9776
+      "count": 9793
     },
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 30272
+      "count": 30273
     },
     {
       "label": "Thursday",
@@ -84,7 +84,7 @@
     {
       "label": "15:00",
       "rate": 81.1,
-      "count": 13295
+      "count": 13296
     },
     {
       "label": "16:00",
@@ -104,12 +104,12 @@
     {
       "label": "19:00",
       "rate": 80.5,
-      "count": 12436
+      "count": 12439
     },
     {
       "label": "20:00",
-      "rate": 81.4,
-      "count": 3937
+      "rate": 81.5,
+      "count": 3952
     },
     {
       "label": "11:00",
@@ -317,10 +317,10 @@
     },
     {
       "name": " EKVK",
-      "won": 11,
+      "won": 12,
       "lost": 0,
       "rate": 100.0,
-      "count": 11
+      "count": 12
     },
     {
       "name": " GURCSK",
@@ -394,10 +394,10 @@
     },
     {
       "name": "KİRLK",
-      "won": 51,
+      "won": 54,
       "lost": 3,
-      "rate": 94.44,
-      "count": 54
+      "rate": 94.74,
+      "count": 57
     },
     {
       "name": " MAKE1",
@@ -508,10 +508,10 @@
     },
     {
       "name": "Match Result 2",
-      "won": 1185,
+      "won": 1186,
       "lost": 201,
-      "rate": 85.5,
-      "count": 1386
+      "rate": 85.51,
+      "count": 1387
     },
     {
       "name": "Handicap (0:1) 2",
@@ -529,10 +529,10 @@
     },
     {
       "name": "Over 3.5 Goals",
-      "won": 324,
+      "won": 325,
       "lost": 61,
-      "rate": 84.16,
-      "count": 385
+      "rate": 84.2,
+      "count": 386
     },
     {
       "name": "Total Goals 2-3",
@@ -543,10 +543,10 @@
     },
     {
       "name": "Match Result 1",
-      "won": 3112,
+      "won": 3114,
       "lost": 638,
-      "rate": 82.99,
-      "count": 3750
+      "rate": 83.0,
+      "count": 3752
     },
     {
       "name": "Handicap (0:1) 1",
@@ -645,14 +645,14 @@
       "count": 384
     },
     {
+      "odd": 1.71,
+      "rate": 84.09,
+      "count": 88
+    },
+    {
       "odd": 1.72,
       "rate": 84.0,
       "count": 125
-    },
-    {
-      "odd": 1.71,
-      "rate": 83.91,
-      "count": 87
     },
     {
       "odd": 1.44,
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 175175,
-    "elite_pattern": 47137,
-    "scanner_pattern": 109887,
-    "elite_satir": 78616,
-    "scanner_satir": 128835,
-    "skorlanan": 216,
+    "elite_pattern": 47148,
+    "scanner_pattern": 109909,
+    "elite_satir": 78630,
+    "scanner_satir": 128836,
+    "skorlanan": 193,
     "min_ornek": 10,
-    "guncelleme": "2026-12-17T00:58:10"
+    "guncelleme": "2026-12-17T01:06:02"
   }
 }
