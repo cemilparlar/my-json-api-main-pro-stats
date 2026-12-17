@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 104036,
+    "won": 104033,
     "lost": 24689,
     "rate": 80.8,
-    "total": 128725,
+    "total": 128722,
     "last_24h": {
-      "won": 74,
+      "won": 73,
       "lost": 14,
-      "rate": 84.1,
-      "total": 88
+      "rate": 83.9,
+      "total": 87
     },
     "all": {
-      "won": 115464,
-      "lost": 59561,
-      "total": 175025,
+      "won": 115465,
+      "lost": 59563,
+      "total": 175028,
       "rate": 66.0,
-      "excluded": 46300
+      "excluded": 46306
     }
   },
   "by_day": [
@@ -27,7 +27,7 @@
     {
       "label": "Tuesday",
       "rate": 80.9,
-      "count": 10550
+      "count": 10549
     },
     {
       "label": "Wednesday",
@@ -37,12 +37,12 @@
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 30273
+      "count": 30270
     },
     {
       "label": "Thursday",
       "rate": 81.7,
-      "count": 7586
+      "count": 7587
     },
     {
       "label": "Friday",
@@ -69,7 +69,7 @@
     {
       "label": "12:00",
       "rate": 81.3,
-      "count": 9093
+      "count": 9090
     },
     {
       "label": "13:00",
@@ -494,10 +494,10 @@
     },
     {
       "name": "1st Half Result 1",
-      "won": 435,
+      "won": 434,
       "lost": 68,
-      "rate": 86.48,
-      "count": 503
+      "rate": 86.45,
+      "count": 502
     },
     {
       "name": "Over 0.5 Goals",
@@ -550,10 +550,10 @@
     },
     {
       "name": "Match Result 1",
-      "won": 3114,
+      "won": 3115,
       "lost": 639,
-      "rate": 82.97,
-      "count": 3753
+      "rate": 82.98,
+      "count": 3754
     },
     {
       "name": "Both Teams to Score - No",
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 176326,
+    "gecmis_satir": 176424,
     "elite_pattern": 47158,
-    "scanner_pattern": 109928,
-    "elite_satir": 79239,
-    "scanner_satir": 129797,
-    "skorlanan": 1316,
+    "scanner_pattern": 109926,
+    "elite_satir": 79291,
+    "scanner_satir": 129874,
+    "skorlanan": 1389,
     "min_ornek": 10,
-    "guncelleme": "2026-12-17T17:15:07"
+    "guncelleme": "2026-12-17T17:27:32"
   }
 }
