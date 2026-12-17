@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 104029,
-    "lost": 24685,
+    "won": 104031,
+    "lost": 24687,
     "rate": 80.8,
-    "total": 128714,
+    "total": 128718,
     "last_24h": {
-      "won": 75,
+      "won": 77,
       "lost": 19,
-      "rate": 79.8,
-      "total": 94
+      "rate": 80.2,
+      "total": 96
     },
     "all": {
       "won": 115459,
       "lost": 59560,
       "total": 175019,
       "rate": 66.0,
-      "excluded": 46305
+      "excluded": 46301
     }
   },
   "by_day": [
@@ -42,7 +42,7 @@
     {
       "label": "Thursday",
       "rate": 81.7,
-      "count": 7578
+      "count": 7581
     },
     {
       "label": "Friday",
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 42891
+      "count": 42892
     }
   ],
   "by_hour": [
@@ -104,7 +104,7 @@
     {
       "label": "19:00",
       "rate": 80.5,
-      "count": 12439
+      "count": 12440
     },
     {
       "label": "20:00",
@@ -114,7 +114,7 @@
     {
       "label": "11:00",
       "rate": 80.5,
-      "count": 7370
+      "count": 7373
     },
     {
       "label": "09:00",
@@ -414,11 +414,11 @@
       "count": 16
     },
     {
-      "name": "ALU19",
-      "won": 53,
-      "lost": 4,
-      "rate": 92.98,
-      "count": 57
+      "name": "LIBER20",
+      "won": 13,
+      "lost": 1,
+      "rate": 92.86,
+      "count": 14
     }
   ],
   "top_predictions": [
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 176182,
-    "elite_pattern": 47159,
-    "scanner_pattern": 109926,
-    "elite_satir": 79147,
-    "scanner_satir": 129663,
-    "skorlanan": 1169,
+    "gecmis_satir": 176223,
+    "elite_pattern": 47157,
+    "scanner_pattern": 109925,
+    "elite_satir": 79175,
+    "scanner_satir": 129705,
+    "skorlanan": 1219,
     "min_ornek": 10,
-    "guncelleme": "2026-12-17T16:40:40"
+    "guncelleme": "2026-12-17T16:52:07"
   }
 }
