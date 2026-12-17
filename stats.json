@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 104075,
-    "lost": 24707,
+    "won": 104093,
+    "lost": 24709,
     "rate": 80.8,
-    "total": 128782,
+    "total": 128802,
     "last_24h": {
-      "won": 56,
-      "lost": 9,
-      "rate": 86.2,
-      "total": 65
+      "won": 70,
+      "lost": 14,
+      "rate": 83.3,
+      "total": 84
     },
     "all": {
-      "won": 115514,
-      "lost": 59594,
-      "total": 175108,
+      "won": 115571,
+      "lost": 59635,
+      "total": 175206,
       "rate": 66.0,
-      "excluded": 46326
+      "excluded": 46404
     }
   },
   "by_day": [
@@ -42,7 +42,7 @@
     {
       "label": "Thursday",
       "rate": 81.7,
-      "count": 7638
+      "count": 7658
     },
     {
       "label": "Friday",
@@ -109,7 +109,7 @@
     {
       "label": "20:00",
       "rate": 81.5,
-      "count": 3962
+      "count": 3983
     },
     {
       "label": "11:00",
@@ -168,8 +168,8 @@
     },
     {
       "label": "03:00",
-      "rate": 82.3,
-      "count": 310
+      "rate": 82.5,
+      "count": 309
     },
     {
       "label": "04:00",
@@ -445,10 +445,10 @@
     },
     {
       "name": "HT/FT 1/1",
-      "won": 94,
+      "won": 95,
       "lost": 9,
-      "rate": 91.26,
-      "count": 103
+      "rate": 91.35,
+      "count": 104
     },
     {
       "name": "Match Result X",
@@ -494,10 +494,10 @@
     },
     {
       "name": "1st Half Result 1",
-      "won": 434,
+      "won": 435,
       "lost": 68,
-      "rate": 86.45,
-      "count": 502
+      "rate": 86.48,
+      "count": 503
     },
     {
       "name": "Over 0.5 Goals",
@@ -508,17 +508,17 @@
     },
     {
       "name": "Match Result 2",
-      "won": 1188,
+      "won": 1189,
       "lost": 201,
-      "rate": 85.53,
-      "count": 1389
+      "rate": 85.54,
+      "count": 1390
     },
     {
       "name": "Handicap (0:1) 2",
-      "won": 2076,
+      "won": 2077,
       "lost": 366,
-      "rate": 85.01,
-      "count": 2442
+      "rate": 85.02,
+      "count": 2443
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 176986,
-    "elite_pattern": 47191,
-    "scanner_pattern": 109967,
-    "elite_satir": 79568,
-    "scanner_satir": 130352,
-    "skorlanan": 1878,
+    "elite_pattern": 47198,
+    "scanner_pattern": 109968,
+    "elite_satir": 79580,
+    "scanner_satir": 130354,
+    "skorlanan": 1849,
     "min_ornek": 10,
-    "guncelleme": "2026-12-18T00:59:46"
+    "guncelleme": "2026-12-18T01:07:53"
   }
 }
