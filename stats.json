@@ -1,28 +1,28 @@
 {
   "summary": {
-    "won": 104150,
-    "lost": 24735,
+    "won": 104157,
+    "lost": 24736,
     "rate": 80.8,
-    "total": 128885,
+    "total": 128893,
     "last_24h": {
-      "won": 79,
+      "won": 83,
       "lost": 27,
-      "rate": 74.5,
-      "total": 106
+      "rate": 75.5,
+      "total": 110
     },
     "all": {
-      "won": 115605,
-      "lost": 59669,
-      "total": 175274,
+      "won": 115612,
+      "lost": 59673,
+      "total": 175285,
       "rate": 66.0,
-      "excluded": 46389
+      "excluded": 46392
     }
   },
   "by_day": [
     {
       "label": "Monday",
       "rate": 80.6,
-      "count": 8730
+      "count": 8732
     },
     {
       "label": "Tuesday",
@@ -47,7 +47,7 @@
     {
       "label": "Friday",
       "rate": 80.6,
-      "count": 18907
+      "count": 18913
     },
     {
       "label": "Saturday",
@@ -79,7 +79,7 @@
     {
       "label": "14:00",
       "rate": 80.8,
-      "count": 13715
+      "count": 13723
     },
     {
       "label": "15:00",
@@ -550,17 +550,17 @@
     },
     {
       "name": "Match Result 1",
-      "won": 3118,
+      "won": 3121,
       "lost": 641,
-      "rate": 82.95,
-      "count": 3759
+      "rate": 82.96,
+      "count": 3762
     },
     {
       "name": "Both Teams to Score - No",
-      "won": 1091,
+      "won": 1092,
       "lost": 229,
-      "rate": 82.65,
-      "count": 1320
+      "rate": 82.66,
+      "count": 1321
     }
   ],
   "top_odds": [
@@ -651,8 +651,8 @@
     },
     {
       "odd": 1.47,
-      "rate": 83.9,
-      "count": 385
+      "rate": 83.68,
+      "count": 386
     },
     {
       "odd": 1.59,
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 177226,
-    "elite_pattern": 47196,
-    "scanner_pattern": 109992,
-    "elite_satir": 79631,
-    "scanner_satir": 130516,
-    "skorlanan": 1962,
+    "elite_pattern": 47203,
+    "scanner_pattern": 110003,
+    "elite_satir": 79636,
+    "scanner_satir": 130520,
+    "skorlanan": 1951,
     "min_ornek": 10,
-    "guncelleme": "2026-12-18T18:59:31"
+    "guncelleme": "2026-12-18T19:08:33"
   }
 }
