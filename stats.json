@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 104157,
-    "lost": 24736,
+    "won": 104168,
+    "lost": 24739,
     "rate": 80.8,
-    "total": 128893,
+    "total": 128907,
     "last_24h": {
-      "won": 83,
-      "lost": 27,
-      "rate": 75.5,
-      "total": 110
+      "won": 92,
+      "lost": 28,
+      "rate": 76.7,
+      "total": 120
     },
     "all": {
-      "won": 115612,
+      "won": 115616,
       "lost": 59673,
-      "total": 175285,
+      "total": 175289,
       "rate": 66.0,
-      "excluded": 46392
+      "excluded": 46382
     }
   },
   "by_day": [
@@ -27,7 +27,7 @@
     {
       "label": "Tuesday",
       "rate": 80.9,
-      "count": 10547
+      "count": 10549
     },
     {
       "label": "Wednesday",
@@ -37,7 +37,7 @@
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 30276
+      "count": 30277
     },
     {
       "label": "Thursday",
@@ -47,7 +47,7 @@
     {
       "label": "Friday",
       "rate": 80.6,
-      "count": 18913
+      "count": 18924
     },
     {
       "label": "Saturday",
@@ -74,12 +74,12 @@
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 10478
+      "count": 10480
     },
     {
       "label": "14:00",
       "rate": 80.8,
-      "count": 13723
+      "count": 13735
     },
     {
       "label": "15:00",
@@ -452,10 +452,10 @@
     },
     {
       "name": "Match Result X",
-      "won": 80,
+      "won": 81,
       "lost": 8,
-      "rate": 90.91,
-      "count": 88
+      "rate": 91.01,
+      "count": 89
     },
     {
       "name": "Under 1.5 Goals",
@@ -515,10 +515,10 @@
     },
     {
       "name": "Handicap (0:1) 2",
-      "won": 2078,
+      "won": 2079,
       "lost": 365,
-      "rate": 85.06,
-      "count": 2443
+      "rate": 85.07,
+      "count": 2444
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -558,21 +558,21 @@
     {
       "name": "Both Teams to Score - No",
       "won": 1092,
-      "lost": 229,
-      "rate": 82.66,
-      "count": 1321
+      "lost": 230,
+      "rate": 82.6,
+      "count": 1322
     }
   ],
   "top_odds": [
     {
-      "odd": 1.79,
-      "rate": 90.0,
-      "count": 100
-    },
-    {
       "odd": 1.95,
       "rate": 89.58,
       "count": 48
+    },
+    {
+      "odd": 1.79,
+      "rate": 89.11,
+      "count": 101
     },
     {
       "odd": 1.76,
@@ -616,8 +616,8 @@
     },
     {
       "odd": 1.77,
-      "rate": 85.09,
-      "count": 114
+      "rate": 85.22,
+      "count": 115
     },
     {
       "odd": 1.97,
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 177226,
-    "elite_pattern": 47203,
-    "scanner_pattern": 110003,
-    "elite_satir": 79636,
-    "scanner_satir": 130520,
-    "skorlanan": 1951,
+    "gecmis_satir": 177229,
+    "elite_pattern": 47214,
+    "scanner_pattern": 110026,
+    "elite_satir": 79651,
+    "scanner_satir": 130535,
+    "skorlanan": 1942,
     "min_ornek": 10,
-    "guncelleme": "2026-12-18T19:08:33"
+    "guncelleme": "2026-12-18T19:17:05"
   }
 }
