@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 104153,
-    "lost": 24746,
+    "won": 104149,
+    "lost": 24737,
     "rate": 80.8,
-    "total": 128899,
+    "total": 128886,
     "last_24h": {
       "won": 83,
-      "lost": 33,
-      "rate": 71.6,
-      "total": 116
+      "lost": 27,
+      "rate": 75.5,
+      "total": 110
     },
     "all": {
       "won": 115599,
       "lost": 59666,
       "total": 175265,
       "rate": 66.0,
-      "excluded": 46366
+      "excluded": 46379
     }
   },
   "by_day": [
@@ -32,7 +32,7 @@
     {
       "label": "Wednesday",
       "rate": 81.8,
-      "count": 9812
+      "count": 9811
     },
     {
       "label": "Sunday",
@@ -47,7 +47,7 @@
     {
       "label": "Friday",
       "rate": 80.6,
-      "count": 18919
+      "count": 18907
     },
     {
       "label": "Saturday",
@@ -69,7 +69,7 @@
     {
       "label": "12:00",
       "rate": 81.2,
-      "count": 9127
+      "count": 9116
     },
     {
       "label": "13:00",
@@ -94,12 +94,12 @@
     {
       "label": "17:00",
       "rate": 80.6,
-      "count": 11627
+      "count": 11626
     },
     {
       "label": "18:00",
       "rate": 80.5,
-      "count": 13369
+      "count": 13368
     },
     {
       "label": "19:00",
@@ -495,9 +495,9 @@
     {
       "name": "1st Half Result 1",
       "won": 435,
-      "lost": 69,
-      "rate": 86.31,
-      "count": 504
+      "lost": 68,
+      "rate": 86.48,
+      "count": 503
     },
     {
       "name": "Over 0.5 Goals",
@@ -516,9 +516,9 @@
     {
       "name": "Handicap (0:1) 2",
       "won": 2078,
-      "lost": 366,
-      "rate": 85.02,
-      "count": 2444
+      "lost": 365,
+      "rate": 85.06,
+      "count": 2443
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -530,9 +530,9 @@
     {
       "name": "Over 3.5 Goals",
       "won": 326,
-      "lost": 62,
-      "rate": 84.02,
-      "count": 388
+      "lost": 61,
+      "rate": 84.24,
+      "count": 387
     },
     {
       "name": "Total Goals 2-3",
@@ -543,17 +543,17 @@
     },
     {
       "name": "Handicap (0:1) 1",
-      "won": 182,
-      "lost": 37,
-      "rate": 83.11,
-      "count": 219
+      "won": 178,
+      "lost": 36,
+      "rate": 83.18,
+      "count": 214
     },
     {
       "name": "Match Result 1",
       "won": 3118,
-      "lost": 642,
-      "rate": 82.93,
-      "count": 3760
+      "lost": 641,
+      "rate": 82.95,
+      "count": 3759
     },
     {
       "name": "Both Teams to Score - No",
@@ -616,8 +616,8 @@
     },
     {
       "odd": 1.77,
-      "rate": 85.22,
-      "count": 115
+      "rate": 85.09,
+      "count": 114
     },
     {
       "odd": 1.97,
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 177224,
-    "elite_pattern": 47212,
-    "scanner_pattern": 110010,
-    "elite_satir": 79657,
-    "scanner_satir": 130526,
-    "skorlanan": 1971,
+    "elite_pattern": 47196,
+    "scanner_pattern": 109995,
+    "elite_satir": 79621,
+    "scanner_satir": 130513,
+    "skorlanan": 1959,
     "min_ornek": 10,
-    "guncelleme": "2026-12-18T18:17:03"
+    "guncelleme": "2026-12-18T18:24:59"
   }
 }
