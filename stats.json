@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 104677,
-    "lost": 24855,
+    "won": 104702,
+    "lost": 24861,
     "rate": 80.8,
-    "total": 129532,
+    "total": 129563,
     "last_24h": {
-      "won": 357,
-      "lost": 93,
-      "rate": 79.3,
-      "total": 450
+      "won": 342,
+      "lost": 92,
+      "rate": 78.8,
+      "total": 434
     },
     "all": {
-      "won": 116145,
-      "lost": 59903,
-      "total": 176048,
+      "won": 116174,
+      "lost": 59915,
+      "total": 176089,
       "rate": 66.0,
-      "excluded": 46516
+      "excluded": 46526
     }
   },
   "by_day": [
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 43242
+      "count": 43273
     }
   ],
   "by_hour": [
@@ -79,7 +79,7 @@
     {
       "label": "14:00",
       "rate": 80.8,
-      "count": 13802
+      "count": 13833
     },
     {
       "label": "15:00",
@@ -529,17 +529,17 @@
     },
     {
       "name": "Over 3.5 Goals",
-      "won": 326,
+      "won": 328,
       "lost": 61,
-      "rate": 84.24,
-      "count": 387
+      "rate": 84.32,
+      "count": 389
     },
     {
       "name": "Total Goals 2-3",
       "won": 342,
-      "lost": 68,
-      "rate": 83.41,
-      "count": 410
+      "lost": 69,
+      "rate": 83.21,
+      "count": 411
     },
     {
       "name": "Handicap (0:1) 1",
@@ -550,10 +550,10 @@
     },
     {
       "name": "Match Result 1",
-      "won": 3137,
+      "won": 3138,
       "lost": 645,
       "rate": 82.95,
-      "count": 3782
+      "count": 3783
     },
     {
       "name": "Both Teams to Score - No",
@@ -595,11 +595,6 @@
       "count": 65
     },
     {
-      "odd": 1.94,
-      "rate": 87.5,
-      "count": 40
-    },
-    {
       "odd": 2.03,
       "rate": 86.49,
       "count": 37
@@ -613,6 +608,11 @@
       "odd": 1.66,
       "rate": 85.71,
       "count": 112
+    },
+    {
+      "odd": 1.94,
+      "rate": 85.37,
+      "count": 41
     },
     {
       "odd": 1.77,
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 177720,
+    "gecmis_satir": 177732,
     "elite_pattern": 47358,
     "scanner_pattern": 110429,
-    "elite_satir": 79855,
-    "scanner_satir": 130938,
-    "skorlanan": 1672,
+    "elite_satir": 79856,
+    "scanner_satir": 130942,
+    "skorlanan": 1694,
     "min_ornek": 10,
-    "guncelleme": "2026-12-19T19:21:21"
+    "guncelleme": "2026-12-19T19:30:26"
   }
 }
