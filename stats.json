@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 104703,
-    "lost": 24860,
+    "won": 104707,
+    "lost": 24862,
     "rate": 80.8,
-    "total": 129563,
+    "total": 129569,
     "last_24h": {
-      "won": 342,
-      "lost": 88,
-      "rate": 79.5,
-      "total": 430
+      "won": 296,
+      "lost": 77,
+      "rate": 79.4,
+      "total": 373
     },
     "all": {
-      "won": 116174,
-      "lost": 59915,
-      "total": 176089,
+      "won": 116181,
+      "lost": 59918,
+      "total": 176099,
       "rate": 66.0,
-      "excluded": 46526
+      "excluded": 46530
     }
   },
   "by_day": [
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 43271
+      "count": 43277
     }
   ],
   "by_hour": [
@@ -79,12 +79,12 @@
     {
       "label": "14:00",
       "rate": 80.8,
-      "count": 13832
+      "count": 13842
     },
     {
       "label": "15:00",
       "rate": 81.1,
-      "count": 13308
+      "count": 13306
     },
     {
       "label": "16:00",
@@ -99,7 +99,7 @@
     {
       "label": "18:00",
       "rate": 80.5,
-      "count": 13396
+      "count": 13395
     },
     {
       "label": "19:00",
@@ -114,7 +114,7 @@
     {
       "label": "11:00",
       "rate": 80.5,
-      "count": 7399
+      "count": 7398
     },
     {
       "label": "09:00",
@@ -178,11 +178,6 @@
     }
   ],
   "top_teams": [
-    {
-      "team": "Colonia Moscard",
-      "rate": 100.0,
-      "count": 20
-    },
     {
       "team": "Nb Abbas",
       "rate": 100.0,
@@ -277,6 +272,11 @@
       "team": "US Kairouan",
       "rate": 95.0,
       "count": 20
+    },
+    {
+      "team": "AFC Leopards",
+      "rate": 95.0,
+      "count": 40
     }
   ],
   "top_leagues": [
@@ -501,10 +501,10 @@
     },
     {
       "name": "Match Result 2",
-      "won": 1196,
-      "lost": 199,
-      "rate": 85.73,
-      "count": 1395
+      "won": 1193,
+      "lost": 198,
+      "rate": 85.77,
+      "count": 1391
     },
     {
       "name": "Over 0.5 Goals",
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 177734,
-    "elite_pattern": 47370,
-    "scanner_pattern": 110449,
-    "elite_satir": 79854,
-    "scanner_satir": 130947,
-    "skorlanan": 1654,
+    "elite_pattern": 47371,
+    "scanner_pattern": 110447,
+    "elite_satir": 79856,
+    "scanner_satir": 130944,
+    "skorlanan": 1635,
     "min_ornek": 10,
-    "guncelleme": "2026-12-19T19:40:10"
+    "guncelleme": "2026-12-19T19:51:45"
   }
 }
