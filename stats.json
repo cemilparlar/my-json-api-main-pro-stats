@@ -1,33 +1,33 @@
 {
   "summary": {
-    "won": 104849,
-    "lost": 24901,
+    "won": 104865,
+    "lost": 24906,
     "rate": 80.8,
-    "total": 129750,
+    "total": 129771,
     "last_24h": {
-      "won": 431,
-      "lost": 113,
-      "rate": 79.2,
-      "total": 544
+      "won": 447,
+      "lost": 120,
+      "rate": 78.8,
+      "total": 567
     },
     "all": {
-      "won": 116343,
-      "lost": 60003,
-      "total": 176346,
+      "won": 116359,
+      "lost": 60013,
+      "total": 176372,
       "rate": 66.0,
-      "excluded": 46596
+      "excluded": 46601
     }
   },
   "by_day": [
     {
       "label": "Monday",
-      "rate": 80.6,
-      "count": 8728
+      "rate": 80.7,
+      "count": 8729
     },
     {
       "label": "Tuesday",
-      "rate": 80.9,
-      "count": 10559
+      "rate": 81.0,
+      "count": 10557
     },
     {
       "label": "Wednesday",
@@ -37,7 +37,7 @@
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 30287
+      "count": 30284
     },
     {
       "label": "Thursday",
@@ -52,44 +52,44 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 43463
+      "count": 43488
     }
   ],
   "by_hour": [
     {
       "label": "08:00",
-      "rate": 82.2,
-      "count": 1164
+      "rate": 82.3,
+      "count": 1163
     },
     {
       "label": "10:00",
       "rate": 80.3,
-      "count": 4392
+      "count": 4393
     },
     {
       "label": "12:00",
       "rate": 81.2,
-      "count": 9189
+      "count": 9188
     },
     {
       "label": "13:00",
       "rate": 81.2,
-      "count": 10618
+      "count": 10623
     },
     {
       "label": "14:00",
       "rate": 80.8,
-      "count": 13844
+      "count": 13845
     },
     {
       "label": "15:00",
       "rate": 81.0,
-      "count": 13451
+      "count": 13450
     },
     {
       "label": "16:00",
       "rate": 80.3,
-      "count": 10673
+      "count": 10692
     },
     {
       "label": "17:00",
@@ -104,7 +104,7 @@
     {
       "label": "19:00",
       "rate": 80.6,
-      "count": 12606
+      "count": 12605
     },
     {
       "label": "20:00",
@@ -114,7 +114,7 @@
     {
       "label": "11:00",
       "rate": 80.4,
-      "count": 7402
+      "count": 7401
     },
     {
       "label": "09:00",
@@ -139,12 +139,12 @@
     {
       "label": "07:00",
       "rate": 81.4,
-      "count": 1396
+      "count": 1395
     },
     {
       "label": "23:00",
       "rate": 80.5,
-      "count": 2351
+      "count": 2352
     },
     {
       "label": "05:00",
@@ -234,6 +234,11 @@
       "count": 24
     },
     {
+      "team": "Viktoria Zizkov",
+      "rate": 95.83,
+      "count": 24
+    },
+    {
       "team": "United Of Manch",
       "rate": 95.45,
       "count": 22
@@ -272,11 +277,6 @@
       "team": "AFC Leopards",
       "rate": 95.0,
       "count": 40
-    },
-    {
-      "team": "Esteghlal Khuze",
-      "rate": 95.0,
-      "count": 20
     }
   ],
   "top_leagues": [
@@ -656,8 +656,8 @@
     },
     {
       "odd": 1.4,
-      "rate": 83.43,
-      "count": 658
+      "rate": 83.41,
+      "count": 657
     },
     {
       "odd": 1.59,
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 177721,
-    "elite_pattern": 47428,
-    "scanner_pattern": 110573,
-    "elite_satir": 79839,
-    "scanner_satir": 130915,
-    "skorlanan": 1375,
+    "elite_pattern": 47440,
+    "scanner_pattern": 110578,
+    "elite_satir": 79850,
+    "scanner_satir": 130909,
+    "skorlanan": 1349,
     "min_ornek": 10,
-    "guncelleme": "2026-12-19T21:33:48"
+    "guncelleme": "2026-12-19T21:41:47"
   }
 }
