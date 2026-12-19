@@ -1,33 +1,33 @@
 {
   "summary": {
-    "won": 104609,
-    "lost": 24831,
+    "won": 104621,
+    "lost": 24832,
     "rate": 80.8,
-    "total": 129440,
+    "total": 129453,
     "last_24h": {
-      "won": 345,
-      "lost": 80,
-      "rate": 81.2,
-      "total": 425
+      "won": 346,
+      "lost": 82,
+      "rate": 80.8,
+      "total": 428
     },
     "all": {
-      "won": 116088,
-      "lost": 59877,
-      "total": 175965,
+      "won": 116091,
+      "lost": 59878,
+      "total": 175969,
       "rate": 66.0,
-      "excluded": 46525
+      "excluded": 46516
     }
   },
   "by_day": [
     {
       "label": "Monday",
       "rate": 80.6,
-      "count": 8729
+      "count": 8730
     },
     {
       "label": "Tuesday",
       "rate": 80.9,
-      "count": 10555
+      "count": 10557
     },
     {
       "label": "Wednesday",
@@ -47,12 +47,12 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 19194
+      "count": 19193
     },
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 43150
+      "count": 43161
     }
   ],
   "by_hour": [
@@ -69,12 +69,12 @@
     {
       "label": "12:00",
       "rate": 81.2,
-      "count": 9196
+      "count": 9195
     },
     {
       "label": "13:00",
       "rate": 81.2,
-      "count": 10565
+      "count": 10578
     },
     {
       "label": "14:00",
@@ -99,7 +99,7 @@
     {
       "label": "18:00",
       "rate": 80.5,
-      "count": 13394
+      "count": 13395
     },
     {
       "label": "19:00",
@@ -195,8 +195,8 @@
     },
     {
       "team": "Club Africain",
-      "rate": 96.55,
-      "count": 29
+      "rate": 96.67,
+      "count": 30
     },
     {
       "team": "North Geelong FC",
@@ -466,10 +466,10 @@
     },
     {
       "name": "Under 1.5 Goals",
-      "won": 85,
+      "won": 86,
       "lost": 9,
-      "rate": 90.43,
-      "count": 94
+      "rate": 90.53,
+      "count": 95
     },
     {
       "name": "1st Half Under 0.5",
@@ -515,10 +515,10 @@
     },
     {
       "name": "Handicap (0:1) 2",
-      "won": 2089,
+      "won": 2090,
       "lost": 362,
-      "rate": 85.23,
-      "count": 2451
+      "rate": 85.24,
+      "count": 2452
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -551,16 +551,16 @@
     {
       "name": "Match Result 1",
       "won": 3137,
-      "lost": 644,
-      "rate": 82.97,
-      "count": 3781
+      "lost": 645,
+      "rate": 82.95,
+      "count": 3782
     },
     {
       "name": "Both Teams to Score - No",
-      "won": 1095,
+      "won": 1098,
       "lost": 231,
-      "rate": 82.58,
-      "count": 1326
+      "rate": 82.62,
+      "count": 1329
     }
   ],
   "top_odds": [
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 177714,
-    "elite_pattern": 47355,
-    "scanner_pattern": 110378,
-    "elite_satir": 79888,
-    "scanner_satir": 130917,
-    "skorlanan": 1765,
+    "elite_pattern": 47354,
+    "scanner_pattern": 110381,
+    "elite_satir": 79889,
+    "scanner_satir": 130921,
+    "skorlanan": 1746,
     "min_ornek": 10,
-    "guncelleme": "2026-12-19T18:18:30"
+    "guncelleme": "2026-12-19T18:27:17"
   }
 }
