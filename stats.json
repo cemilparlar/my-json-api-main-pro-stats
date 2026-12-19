@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 104851,
+    "won": 104849,
     "lost": 24901,
     "rate": 80.8,
-    "total": 129752,
+    "total": 129750,
     "last_24h": {
       "won": 431,
-      "lost": 114,
-      "rate": 79.1,
-      "total": 545
+      "lost": 113,
+      "rate": 79.2,
+      "total": 544
     },
     "all": {
       "won": 116343,
       "lost": 60003,
       "total": 176346,
       "rate": 66.0,
-      "excluded": 46594
+      "excluded": 46596
     }
   },
   "by_day": [
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 43465
+      "count": 43463
     }
   ],
   "by_hour": [
@@ -69,7 +69,7 @@
     {
       "label": "12:00",
       "rate": 81.2,
-      "count": 9188
+      "count": 9189
     },
     {
       "label": "13:00",
@@ -79,17 +79,17 @@
     {
       "label": "14:00",
       "rate": 80.8,
-      "count": 13843
+      "count": 13844
     },
     {
       "label": "15:00",
       "rate": 81.0,
-      "count": 13453
+      "count": 13451
     },
     {
       "label": "16:00",
       "rate": 80.3,
-      "count": 10674
+      "count": 10673
     },
     {
       "label": "17:00",
@@ -114,7 +114,7 @@
     {
       "label": "11:00",
       "rate": 80.4,
-      "count": 7403
+      "count": 7402
     },
     {
       "label": "09:00",
@@ -550,10 +550,10 @@
     },
     {
       "name": "Match Result 1",
-      "won": 3136,
-      "lost": 645,
-      "rate": 82.94,
-      "count": 3781
+      "won": 3134,
+      "lost": 643,
+      "rate": 82.98,
+      "count": 3777
     },
     {
       "name": "Both Teams to Score - No",
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 177721,
-    "elite_pattern": 47427,
-    "scanner_pattern": 110568,
+    "elite_pattern": 47428,
+    "scanner_pattern": 110573,
     "elite_satir": 79839,
-    "scanner_satir": 130917,
-    "skorlanan": 1395,
+    "scanner_satir": 130915,
+    "skorlanan": 1375,
     "min_ornek": 10,
-    "guncelleme": "2026-12-19T21:25:40"
+    "guncelleme": "2026-12-19T21:33:48"
   }
 }
