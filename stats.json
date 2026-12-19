@@ -1,28 +1,28 @@
 {
   "summary": {
-    "won": 104933,
-    "lost": 24902,
+    "won": 104936,
+    "lost": 24905,
     "rate": 80.8,
-    "total": 129835,
+    "total": 129841,
     "last_24h": {
-      "won": 518,
-      "lost": 135,
-      "rate": 79.3,
-      "total": 653
+      "won": 524,
+      "lost": 138,
+      "rate": 79.2,
+      "total": 662
     },
     "all": {
-      "won": 116445,
-      "lost": 60053,
-      "total": 176498,
+      "won": 116462,
+      "lost": 60055,
+      "total": 176517,
       "rate": 66.0,
-      "excluded": 46663
+      "excluded": 46676
     }
   },
   "by_day": [
     {
       "label": "Monday",
-      "rate": 80.6,
-      "count": 8730
+      "rate": 80.7,
+      "count": 8729
     },
     {
       "label": "Tuesday",
@@ -32,7 +32,7 @@
     {
       "label": "Wednesday",
       "rate": 81.8,
-      "count": 9801
+      "count": 9800
     },
     {
       "label": "Sunday",
@@ -47,12 +47,12 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 19191
+      "count": 19192
     },
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 43558
+      "count": 43565
     }
   ],
   "by_hour": [
@@ -89,22 +89,22 @@
     {
       "label": "16:00",
       "rate": 80.4,
-      "count": 10694
+      "count": 10693
     },
     {
       "label": "17:00",
       "rate": 80.7,
-      "count": 11741
+      "count": 11745
     },
     {
       "label": "18:00",
       "rate": 80.5,
-      "count": 13401
+      "count": 13403
     },
     {
       "label": "19:00",
       "rate": 80.6,
-      "count": 12604
+      "count": 12605
     },
     {
       "label": "20:00",
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 177734,
-    "elite_pattern": 47478,
-    "scanner_pattern": 110623,
-    "elite_satir": 79864,
-    "scanner_satir": 130888,
-    "skorlanan": 1244,
+    "elite_pattern": 47471,
+    "scanner_pattern": 110614,
+    "elite_satir": 79853,
+    "scanner_satir": 130885,
+    "skorlanan": 1234,
     "min_ornek": 10,
-    "guncelleme": "2026-12-19T22:56:52"
+    "guncelleme": "2026-12-19T23:05:04"
   }
 }
