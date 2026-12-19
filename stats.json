@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 104542,
-    "lost": 24811,
+    "won": 104544,
+    "lost": 24813,
     "rate": 80.8,
-    "total": 129353,
+    "total": 129357,
     "last_24h": {
-      "won": 294,
-      "lost": 66,
-      "rate": 81.7,
-      "total": 360
+      "won": 298,
+      "lost": 68,
+      "rate": 81.4,
+      "total": 366
     },
     "all": {
-      "won": 116012,
-      "lost": 59844,
-      "total": 175856,
+      "won": 116021,
+      "lost": 59849,
+      "total": 175870,
       "rate": 66.0,
-      "excluded": 46503
+      "excluded": 46513
     }
   },
   "by_day": [
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 43065
+      "count": 43069
     }
   ],
   "by_hour": [
@@ -69,7 +69,7 @@
     {
       "label": "12:00",
       "rate": 81.2,
-      "count": 9184
+      "count": 9193
     },
     {
       "label": "13:00",
@@ -94,7 +94,7 @@
     {
       "label": "17:00",
       "rate": 80.7,
-      "count": 11669
+      "count": 11667
     },
     {
       "label": "18:00",
@@ -114,7 +114,7 @@
     {
       "label": "11:00",
       "rate": 80.5,
-      "count": 7399
+      "count": 7397
     },
     {
       "label": "09:00",
@@ -148,8 +148,8 @@
     },
     {
       "label": "05:00",
-      "rate": 80.7,
-      "count": 2750
+      "rate": 80.8,
+      "count": 2749
     },
     {
       "label": "00:00",
@@ -501,10 +501,10 @@
     },
     {
       "name": "Match Result 2",
-      "won": 1195,
+      "won": 1196,
       "lost": 199,
-      "rate": 85.72,
-      "count": 1394
+      "rate": 85.73,
+      "count": 1395
     },
     {
       "name": "Over 0.5 Goals",
@@ -516,9 +516,9 @@
     {
       "name": "Handicap (0:1) 2",
       "won": 2088,
-      "lost": 362,
-      "rate": 85.22,
-      "count": 2450
+      "lost": 361,
+      "rate": 85.26,
+      "count": 2449
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -550,10 +550,10 @@
     },
     {
       "name": "Match Result 1",
-      "won": 3135,
+      "won": 3134,
       "lost": 643,
       "rate": 82.98,
-      "count": 3778
+      "count": 3777
     },
     {
       "name": "Both Teams to Score - No",
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 177712,
-    "elite_pattern": 47351,
-    "scanner_pattern": 110344,
-    "elite_satir": 79893,
-    "scanner_satir": 130907,
-    "skorlanan": 1869,
+    "elite_pattern": 47349,
+    "scanner_pattern": 110338,
+    "elite_satir": 79890,
+    "scanner_satir": 130904,
+    "skorlanan": 1842,
     "min_ornek": 10,
-    "guncelleme": "2026-12-19T17:40:08"
+    "guncelleme": "2026-12-19T17:49:31"
   }
 }
