@@ -1,38 +1,38 @@
 {
   "summary": {
-    "won": 104839,
-    "lost": 24902,
+    "won": 104834,
+    "lost": 24893,
     "rate": 80.8,
-    "total": 129741,
+    "total": 129727,
     "last_24h": {
-      "won": 414,
-      "lost": 111,
-      "rate": 78.9,
-      "total": 525
+      "won": 415,
+      "lost": 106,
+      "rate": 79.7,
+      "total": 521
     },
     "all": {
       "won": 116326,
       "lost": 59990,
       "total": 176316,
       "rate": 66.0,
-      "excluded": 46575
+      "excluded": 46589
     }
   },
   "by_day": [
     {
       "label": "Monday",
       "rate": 80.6,
-      "count": 8729
+      "count": 8728
     },
     {
       "label": "Tuesday",
       "rate": 80.9,
-      "count": 10563
+      "count": 10559
     },
     {
       "label": "Wednesday",
       "rate": 81.8,
-      "count": 9807
+      "count": 9806
     },
     {
       "label": "Sunday",
@@ -52,24 +52,24 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 43448
+      "count": 43440
     }
   ],
   "by_hour": [
     {
       "label": "08:00",
-      "rate": 82.1,
-      "count": 1165
+      "rate": 82.2,
+      "count": 1164
     },
     {
       "label": "10:00",
       "rate": 80.3,
-      "count": 4396
+      "count": 4394
     },
     {
       "label": "12:00",
       "rate": 81.2,
-      "count": 9187
+      "count": 9188
     },
     {
       "label": "13:00",
@@ -79,17 +79,17 @@
     {
       "label": "14:00",
       "rate": 80.8,
-      "count": 13845
+      "count": 13843
     },
     {
       "label": "15:00",
       "rate": 81.0,
-      "count": 13440
+      "count": 13441
     },
     {
       "label": "16:00",
       "rate": 80.3,
-      "count": 10674
+      "count": 10661
     },
     {
       "label": "17:00",
@@ -114,7 +114,7 @@
     {
       "label": "11:00",
       "rate": 80.4,
-      "count": 7400
+      "count": 7402
     },
     {
       "label": "09:00",
@@ -234,11 +234,6 @@
       "count": 24
     },
     {
-      "team": "Emirates Club",
-      "rate": 95.65,
-      "count": 23
-    },
-    {
       "team": "United Of Manch",
       "rate": 95.45,
       "count": 22
@@ -277,6 +272,11 @@
       "team": "AFC Leopards",
       "rate": 95.0,
       "count": 40
+    },
+    {
+      "team": "Esteghlal Khuze",
+      "rate": 95.0,
+      "count": 20
     }
   ],
   "top_leagues": [
@@ -495,9 +495,9 @@
     {
       "name": "1st Half Result 1",
       "won": 438,
-      "lost": 70,
-      "rate": 86.22,
-      "count": 508
+      "lost": 69,
+      "rate": 86.39,
+      "count": 507
     },
     {
       "name": "Match Result 2",
@@ -550,10 +550,10 @@
     },
     {
       "name": "Match Result 1",
-      "won": 3135,
-      "lost": 647,
-      "rate": 82.89,
-      "count": 3782
+      "won": 3134,
+      "lost": 644,
+      "rate": 82.95,
+      "count": 3778
     },
     {
       "name": "Both Teams to Score - No",
@@ -625,6 +625,11 @@
       "count": 40
     },
     {
+      "odd": 1.71,
+      "rate": 84.71,
+      "count": 85
+    },
+    {
       "odd": 1.72,
       "rate": 84.68,
       "count": 124
@@ -658,11 +663,6 @@
       "odd": 1.59,
       "rate": 83.25,
       "count": 191
-    },
-    {
-      "odd": 1.45,
-      "rate": 83.19,
-      "count": 351
     }
   ],
   "top_matches": [
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 177739,
-    "elite_pattern": 47412,
-    "scanner_pattern": 110544,
-    "elite_satir": 79857,
-    "scanner_satir": 130933,
-    "skorlanan": 1468,
+    "elite_pattern": 47430,
+    "scanner_pattern": 110555,
+    "elite_satir": 79856,
+    "scanner_satir": 130918,
+    "skorlanan": 1423,
     "min_ornek": 10,
-    "guncelleme": "2026-12-19T21:08:58"
+    "guncelleme": "2026-12-19T21:17:14"
   }
 }
