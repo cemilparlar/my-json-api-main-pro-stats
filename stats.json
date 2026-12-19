@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 105014,
-    "lost": 24918,
+    "won": 105015,
+    "lost": 24919,
     "rate": 80.8,
-    "total": 129932,
+    "total": 129934,
     "last_24h": {
-      "won": 600,
-      "lost": 160,
-      "rate": 78.9,
-      "total": 760
+      "won": 602,
+      "lost": 162,
+      "rate": 78.8,
+      "total": 764
     },
     "all": {
       "won": 116536,
       "lost": 60104,
       "total": 176640,
       "rate": 66.0,
-      "excluded": 46708
+      "excluded": 46706
     }
   },
   "by_day": [
@@ -27,7 +27,7 @@
     {
       "label": "Tuesday",
       "rate": 80.9,
-      "count": 10560
+      "count": 10559
     },
     {
       "label": "Wednesday",
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 43661
+      "count": 43664
     }
   ],
   "by_hour": [
@@ -84,7 +84,7 @@
     {
       "label": "15:00",
       "rate": 81.0,
-      "count": 13488
+      "count": 13491
     },
     {
       "label": "16:00",
@@ -104,7 +104,7 @@
     {
       "label": "19:00",
       "rate": 80.6,
-      "count": 12632
+      "count": 12631
     },
     {
       "label": "20:00",
@@ -234,11 +234,6 @@
       "count": 24
     },
     {
-      "team": "United Of Manch",
-      "rate": 95.45,
-      "count": 22
-    },
-    {
       "team": "Paraguay",
       "rate": 95.45,
       "count": 22
@@ -275,6 +270,11 @@
     },
     {
       "team": "Esteghlal Khuze",
+      "rate": 95.0,
+      "count": 20
+    },
+    {
+      "team": "Belconnen Unite",
       "rate": 95.0,
       "count": 20
     }
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 177746,
-    "elite_pattern": 47484,
-    "scanner_pattern": 110636,
-    "elite_satir": 79831,
-    "scanner_satir": 130874,
-    "skorlanan": 1113,
+    "elite_pattern": 47480,
+    "scanner_pattern": 110626,
+    "elite_satir": 79827,
+    "scanner_satir": 130870,
+    "skorlanan": 1106,
     "min_ornek": 10,
-    "guncelleme": "2026-12-20T01:57:02"
+    "guncelleme": "2026-12-20T02:05:06"
   }
 }
