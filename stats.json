@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 105471,
+    "won": 105470,
     "lost": 25031,
     "rate": 80.8,
-    "total": 130502,
+    "total": 130501,
     "last_24h": {
-      "won": 287,
-      "lost": 67,
-      "rate": 81.1,
-      "total": 354
+      "won": 289,
+      "lost": 69,
+      "rate": 80.7,
+      "total": 358
     },
     "all": {
-      "won": 117025,
-      "lost": 60336,
-      "total": 177361,
+      "won": 117027,
+      "lost": 60339,
+      "total": 177366,
       "rate": 66.0,
-      "excluded": 46859
+      "excluded": 46865
     }
   },
   "by_day": [
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 43900
+      "count": 43899
     }
   ],
   "by_hour": [
@@ -74,12 +74,12 @@
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 10697
+      "count": 10696
     },
     {
       "label": "14:00",
       "rate": 80.8,
-      "count": 13904
+      "count": 13905
     },
     {
       "label": "15:00",
@@ -89,7 +89,7 @@
     {
       "label": "16:00",
       "rate": 80.3,
-      "count": 10706
+      "count": 10704
     },
     {
       "label": "17:00",
@@ -114,7 +114,7 @@
     {
       "label": "11:00",
       "rate": 80.5,
-      "count": 7478
+      "count": 7479
     },
     {
       "label": "09:00",
@@ -234,6 +234,11 @@
       "count": 23
     },
     {
+      "team": "Budapest Honve",
+      "rate": 95.65,
+      "count": 23
+    },
+    {
       "team": "Paraguay",
       "rate": 95.45,
       "count": 22
@@ -270,11 +275,6 @@
     },
     {
       "team": "Esteghlal Khuze",
-      "rate": 95.0,
-      "count": 20
-    },
-    {
-      "team": "Belconnen Unite",
       "rate": 95.0,
       "count": 20
     }
@@ -631,8 +631,8 @@
     },
     {
       "odd": 1.6,
-      "rate": 84.85,
-      "count": 165
+      "rate": 84.76,
+      "count": 164
     },
     {
       "odd": 1.71,
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 177987,
-    "elite_pattern": 47610,
-    "scanner_pattern": 111036,
-    "elite_satir": 79854,
-    "scanner_satir": 131023,
-    "skorlanan": 626,
+    "elite_pattern": 47614,
+    "scanner_pattern": 111032,
+    "elite_satir": 79852,
+    "scanner_satir": 131017,
+    "skorlanan": 617,
     "min_ornek": 10,
-    "guncelleme": "2026-12-20T19:16:27"
+    "guncelleme": "2026-12-20T19:24:59"
   }
 }
