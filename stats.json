@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 105717,
-    "lost": 25111,
+    "won": 105715,
+    "lost": 25110,
     "rate": 80.8,
-    "total": 130828,
+    "total": 130825,
     "last_24h": {
-      "won": 521,
-      "lost": 122,
-      "rate": 81.0,
-      "total": 643
+      "won": 518,
+      "lost": 123,
+      "rate": 80.8,
+      "total": 641
     },
     "all": {
-      "won": 117302,
-      "lost": 60457,
-      "total": 177759,
+      "won": 117303,
+      "lost": 60458,
+      "total": 177761,
       "rate": 66.0,
-      "excluded": 46931
+      "excluded": 46936
     }
   },
   "by_day": [
@@ -37,7 +37,7 @@
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 30928
+      "count": 30926
     },
     {
       "label": "Thursday",
@@ -47,7 +47,7 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 19189
+      "count": 19188
     },
     {
       "label": "Saturday",
@@ -84,7 +84,7 @@
     {
       "label": "15:00",
       "rate": 80.9,
-      "count": 13758
+      "count": 13755
     },
     {
       "label": "16:00",
@@ -501,10 +501,10 @@
     },
     {
       "name": "Match Result 2",
-      "won": 1197,
-      "lost": 197,
-      "rate": 85.87,
-      "count": 1394
+      "won": 1195,
+      "lost": 196,
+      "rate": 85.91,
+      "count": 1391
     },
     {
       "name": "Over 0.5 Goals",
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 177992,
-    "elite_pattern": 47689,
-    "scanner_pattern": 111279,
-    "elite_satir": 79822,
-    "scanner_satir": 131016,
-    "skorlanan": 229,
+    "elite_pattern": 47688,
+    "scanner_pattern": 111275,
+    "elite_satir": 79819,
+    "scanner_satir": 131012,
+    "skorlanan": 228,
     "min_ornek": 10,
-    "guncelleme": "2026-12-20T23:52:21"
+    "guncelleme": "2026-12-21T00:00:33"
   }
 }
