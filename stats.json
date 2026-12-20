@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 105241,
-    "lost": 24989,
+    "won": 105247,
+    "lost": 24990,
     "rate": 80.8,
-    "total": 130230,
+    "total": 130237,
     "last_24h": {
-      "won": 225,
-      "lost": 55,
-      "rate": 80.4,
-      "total": 280
+      "won": 196,
+      "lost": 46,
+      "rate": 81.0,
+      "total": 242
     },
     "all": {
-      "won": 116768,
+      "won": 116773,
       "lost": 60215,
-      "total": 176983,
+      "total": 176988,
       "rate": 66.0,
-      "excluded": 46753
+      "excluded": 46751
     }
   },
   "by_day": [
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 43901
+      "count": 43908
     }
   ],
   "by_hour": [
@@ -69,7 +69,7 @@
     {
       "label": "12:00",
       "rate": 81.2,
-      "count": 9204
+      "count": 9211
     },
     {
       "label": "13:00",
@@ -459,10 +459,10 @@
     },
     {
       "name": "Match Result X",
-      "won": 81,
+      "won": 82,
       "lost": 8,
-      "rate": 91.01,
-      "count": 89
+      "rate": 91.11,
+      "count": 90
     },
     {
       "name": "Under 1.5 Goals",
@@ -515,10 +515,10 @@
     },
     {
       "name": "Handicap (0:1) 2",
-      "won": 2105,
+      "won": 2107,
       "lost": 370,
-      "rate": 85.05,
-      "count": 2475
+      "rate": 85.06,
+      "count": 2477
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -626,8 +626,8 @@
     },
     {
       "odd": 1.46,
-      "rate": 84.92,
-      "count": 325
+      "rate": 84.97,
+      "count": 326
     },
     {
       "odd": 1.6,
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 177941,
+    "gecmis_satir": 177953,
     "elite_pattern": 47524,
-    "scanner_pattern": 110759,
-    "elite_satir": 79842,
-    "scanner_satir": 130996,
-    "skorlanan": 969,
+    "scanner_pattern": 110765,
+    "elite_satir": 79844,
+    "scanner_satir": 131001,
+    "skorlanan": 974,
     "min_ornek": 10,
-    "guncelleme": "2026-12-20T15:50:27"
+    "guncelleme": "2026-12-20T16:02:42"
   }
 }
