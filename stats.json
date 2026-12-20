@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 105222,
+    "won": 105224,
     "lost": 24989,
     "rate": 80.8,
-    "total": 130211,
+    "total": 130213,
     "last_24h": {
-      "won": 489,
-      "lost": 132,
-      "rate": 78.7,
-      "total": 621
+      "won": 254,
+      "lost": 64,
+      "rate": 79.9,
+      "total": 318
     },
     "all": {
-      "won": 116751,
-      "lost": 60207,
-      "total": 176958,
+      "won": 116753,
+      "lost": 60213,
+      "total": 176966,
       "rate": 66.0,
-      "excluded": 46747
+      "excluded": 46753
     }
   },
   "by_day": [
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 43892
+      "count": 43894
     }
   ],
   "by_hour": [
@@ -74,12 +74,12 @@
     {
       "label": "13:00",
       "rate": 81.2,
-      "count": 10628
+      "count": 10629
     },
     {
       "label": "14:00",
       "rate": 80.8,
-      "count": 13855
+      "count": 13856
     },
     {
       "label": "15:00",
@@ -219,11 +219,6 @@
       "count": 24
     },
     {
-      "team": "RC Arbaa",
-      "rate": 95.83,
-      "count": 24
-    },
-    {
       "team": "Enugu Rangers",
       "rate": 95.83,
       "count": 24
@@ -232,6 +227,11 @@
       "team": "Viktoria Zizkov",
       "rate": 95.83,
       "count": 24
+    },
+    {
+      "team": "RC Arbaa",
+      "rate": 95.65,
+      "count": 23
     },
     {
       "team": "Paraguay",
@@ -655,14 +655,14 @@
       "count": 98
     },
     {
+      "odd": 1.45,
+      "rate": 83.19,
+      "count": 351
+    },
+    {
       "odd": 1.4,
       "rate": 83.16,
       "count": 659
-    },
-    {
-      "odd": 1.45,
-      "rate": 83.14,
-      "count": 350
     }
   ],
   "top_matches": [
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 177968,
+    "gecmis_satir": 177959,
     "elite_pattern": 47508,
     "scanner_pattern": 110732,
-    "elite_satir": 79845,
-    "scanner_satir": 131019,
-    "skorlanan": 1029,
+    "elite_satir": 79847,
+    "scanner_satir": 131002,
+    "skorlanan": 1015,
     "min_ornek": 10,
-    "guncelleme": "2026-12-20T14:54:20"
+    "guncelleme": "2026-12-20T15:10:07"
   }
 }
