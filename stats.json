@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 105048,
+    "won": 105050,
     "lost": 24939,
     "rate": 80.8,
-    "total": 129987,
+    "total": 129989,
     "last_24h": {
-      "won": 623,
+      "won": 625,
       "lost": 171,
       "rate": 78.5,
-      "total": 794
+      "total": 796
     },
     "all": {
       "won": 116574,
       "lost": 60122,
       "total": 176696,
       "rate": 66.0,
-      "excluded": 46709
+      "excluded": 46707
     }
   },
   "by_day": [
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 43715
+      "count": 43717
     }
   ],
   "by_hour": [
@@ -84,7 +84,7 @@
     {
       "label": "15:00",
       "rate": 80.9,
-      "count": 13535
+      "count": 13537
     },
     {
       "label": "16:00",
@@ -515,10 +515,10 @@
     },
     {
       "name": "Handicap (0:1) 2",
-      "won": 2102,
+      "won": 2103,
       "lost": 368,
-      "rate": 85.1,
-      "count": 2470
+      "rate": 85.11,
+      "count": 2471
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 177752,
+    "gecmis_satir": 177751,
     "elite_pattern": 47485,
-    "scanner_pattern": 110630,
-    "elite_satir": 79812,
-    "scanner_satir": 130883,
-    "skorlanan": 1058,
+    "scanner_pattern": 110633,
+    "elite_satir": 79813,
+    "scanner_satir": 130884,
+    "skorlanan": 1055,
     "min_ornek": 10,
-    "guncelleme": "2026-12-20T04:27:09"
+    "guncelleme": "2026-12-20T04:35:06"
   }
 }
