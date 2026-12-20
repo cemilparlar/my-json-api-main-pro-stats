@@ -1,9 +1,9 @@
 {
   "summary": {
-    "won": 105724,
-    "lost": 25110,
+    "won": 105726,
+    "lost": 25111,
     "rate": 80.8,
-    "total": 130834,
+    "total": 130837,
     "last_24h": {
       "won": 535,
       "lost": 128,
@@ -11,11 +11,11 @@
       "total": 663
     },
     "all": {
-      "won": 117322,
-      "lost": 60474,
-      "total": 177796,
+      "won": 117325,
+      "lost": 60475,
+      "total": 177800,
       "rate": 66.0,
-      "excluded": 46962
+      "excluded": 46963
     }
   },
   "by_day": [
@@ -37,7 +37,7 @@
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 30938
+      "count": 30940
     },
     {
       "label": "Thursday",
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 43897
+      "count": 43898
     }
   ],
   "by_hour": [
@@ -114,7 +114,7 @@
     {
       "label": "11:00",
       "rate": 80.4,
-      "count": 7490
+      "count": 7493
     },
     {
       "label": "09:00",
@@ -543,10 +543,10 @@
     },
     {
       "name": "Match Result 1",
-      "won": 3166,
-      "lost": 644,
-      "rate": 83.1,
-      "count": 3810
+      "won": 3168,
+      "lost": 645,
+      "rate": 83.08,
+      "count": 3813
     },
     {
       "name": "Both Teams to Score - No",
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 177996,
-    "elite_pattern": 47699,
-    "scanner_pattern": 111290,
-    "elite_satir": 79815,
-    "scanner_satir": 130997,
-    "skorlanan": 198,
+    "gecmis_satir": 177995,
+    "elite_pattern": 47701,
+    "scanner_pattern": 111293,
+    "elite_satir": 79813,
+    "scanner_satir": 130998,
+    "skorlanan": 197,
     "min_ornek": 10,
-    "guncelleme": "2026-12-21T01:22:38"
+    "guncelleme": "2026-12-21T01:30:57"
   }
 }
