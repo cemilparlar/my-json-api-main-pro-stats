@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 105060,
-    "lost": 24940,
+    "won": 105069,
+    "lost": 24945,
     "rate": 80.8,
-    "total": 130000,
+    "total": 130014,
     "last_24h": {
-      "won": 628,
-      "lost": 171,
-      "rate": 78.6,
-      "total": 799
+      "won": 632,
+      "lost": 174,
+      "rate": 78.4,
+      "total": 806
     },
     "all": {
-      "won": 116593,
+      "won": 116594,
       "lost": 60131,
-      "total": 176724,
+      "total": 176725,
       "rate": 66.0,
-      "excluded": 46724
+      "excluded": 46711
     }
   },
   "by_day": [
@@ -27,7 +27,7 @@
     {
       "label": "Tuesday",
       "rate": 80.9,
-      "count": 10561
+      "count": 10563
     },
     {
       "label": "Wednesday",
@@ -37,7 +37,7 @@
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 30280
+      "count": 30279
     },
     {
       "label": "Thursday",
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 43725
+      "count": 43738
     }
   ],
   "by_hour": [
@@ -68,8 +68,8 @@
     },
     {
       "label": "12:00",
-      "rate": 81.2,
-      "count": 9183
+      "rate": 81.3,
+      "count": 9182
     },
     {
       "label": "13:00",
@@ -84,7 +84,7 @@
     {
       "label": "15:00",
       "rate": 80.9,
-      "count": 13545
+      "count": 13557
     },
     {
       "label": "16:00",
@@ -104,17 +104,17 @@
     {
       "label": "19:00",
       "rate": 80.6,
-      "count": 12633
+      "count": 12634
     },
     {
       "label": "20:00",
       "rate": 81.5,
-      "count": 4047
+      "count": 4048
     },
     {
       "label": "11:00",
       "rate": 80.5,
-      "count": 7399
+      "count": 7400
     },
     {
       "label": "09:00",
@@ -558,9 +558,9 @@
     {
       "name": "Both Teams to Score - No",
       "won": 1098,
-      "lost": 232,
-      "rate": 82.56,
-      "count": 1330
+      "lost": 233,
+      "rate": 82.49,
+      "count": 1331
     }
   ],
   "top_odds": [
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 177750,
-    "elite_pattern": 47493,
-    "scanner_pattern": 110639,
-    "elite_satir": 79816,
-    "scanner_satir": 130887,
-    "skorlanan": 1037,
+    "elite_pattern": 47496,
+    "scanner_pattern": 110652,
+    "elite_satir": 79812,
+    "scanner_satir": 130890,
+    "skorlanan": 1026,
     "min_ornek": 10,
-    "guncelleme": "2026-12-20T05:24:30"
+    "guncelleme": "2026-12-20T05:32:28"
   }
 }
