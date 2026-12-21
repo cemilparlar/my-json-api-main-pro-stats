@@ -1,28 +1,28 @@
 {
   "summary": {
-    "won": 105778,
-    "lost": 25102,
+    "won": 105786,
+    "lost": 25104,
     "rate": 80.8,
-    "total": 130880,
+    "total": 130890,
     "last_24h": {
-      "won": 43,
+      "won": 46,
       "lost": 18,
-      "rate": 70.5,
-      "total": 61
+      "rate": 71.9,
+      "total": 64
     },
     "all": {
       "won": 117382,
       "lost": 60536,
       "total": 177918,
       "rate": 66.0,
-      "excluded": 47038
+      "excluded": 47028
     }
   },
   "by_day": [
     {
       "label": "Monday",
       "rate": 80.6,
-      "count": 8779
+      "count": 8786
     },
     {
       "label": "Tuesday",
@@ -37,7 +37,7 @@
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 30934
+      "count": 30936
     },
     {
       "label": "Thursday",
@@ -47,7 +47,7 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 19186
+      "count": 19187
     },
     {
       "label": "Saturday",
@@ -99,7 +99,7 @@
     {
       "label": "18:00",
       "rate": 80.6,
-      "count": 13446
+      "count": 13456
     },
     {
       "label": "19:00",
@@ -445,10 +445,10 @@
     },
     {
       "name": "HT/FT 2/2",
-      "won": 44,
+      "won": 45,
       "lost": 4,
-      "rate": 91.67,
-      "count": 48
+      "rate": 91.84,
+      "count": 49
     },
     {
       "name": "HT/FT 1/1",
@@ -494,10 +494,10 @@
     },
     {
       "name": "1st Half Result 1",
-      "won": 441,
+      "won": 443,
       "lost": 68,
-      "rate": 86.64,
-      "count": 509
+      "rate": 86.69,
+      "count": 511
     },
     {
       "name": "Match Result 2",
@@ -1070,11 +1070,11 @@
   "patterns": {
     "gecmis_satir": 178187,
     "elite_pattern": 47692,
-    "scanner_pattern": 111255,
+    "scanner_pattern": 111260,
     "elite_satir": 79900,
-    "scanner_satir": 131104,
-    "skorlanan": 272,
+    "scanner_satir": 131112,
+    "skorlanan": 269,
     "min_ornek": 10,
-    "guncelleme": "2026-12-21T23:00:19"
+    "guncelleme": "2026-12-21T23:08:16"
   }
 }
