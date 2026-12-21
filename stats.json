@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 105740,
-    "lost": 25107,
+    "won": 105738,
+    "lost": 25104,
     "rate": 80.8,
-    "total": 130847,
+    "total": 130842,
     "last_24h": {
-      "won": 531,
+      "won": 532,
       "lost": 130,
-      "rate": 80.3,
-      "total": 661
+      "rate": 80.4,
+      "total": 662
     },
     "all": {
       "won": 117335,
       "lost": 60480,
       "total": 177815,
       "rate": 66.0,
-      "excluded": 46968
+      "excluded": 46973
     }
   },
   "by_day": [
@@ -37,7 +37,7 @@
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 30943
+      "count": 30941
     },
     {
       "label": "Thursday",
@@ -47,7 +47,7 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 19190
+      "count": 19187
     },
     {
       "label": "Saturday",
@@ -118,8 +118,8 @@
     },
     {
       "label": "09:00",
-      "rate": 80.8,
-      "count": 1568
+      "rate": 80.9,
+      "count": 1563
     },
     {
       "label": "22:00",
@@ -372,6 +372,13 @@
       "count": 11
     },
     {
+      "name": "MYN",
+      "won": 21,
+      "lost": 1,
+      "rate": 95.45,
+      "count": 22
+    },
+    {
       "name": "KAPL",
       "won": 20,
       "lost": 1,
@@ -408,13 +415,6 @@
     },
     {
       "name": " CONCACAF U20",
-      "won": 13,
-      "lost": 1,
-      "rate": 92.86,
-      "count": 14
-    },
-    {
-      "name": "MOZ",
       "won": 13,
       "lost": 1,
       "rate": 92.86,
@@ -501,10 +501,10 @@
     },
     {
       "name": "Match Result 2",
-      "won": 1197,
+      "won": 1196,
       "lost": 197,
-      "rate": 85.87,
-      "count": 1394
+      "rate": 85.86,
+      "count": 1393
     },
     {
       "name": "Over 0.5 Goals",
@@ -515,10 +515,10 @@
     },
     {
       "name": "Handicap (0:1) 2",
-      "won": 2122,
+      "won": 2121,
       "lost": 368,
-      "rate": 85.22,
-      "count": 2490
+      "rate": 85.21,
+      "count": 2489
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 177998,
-    "elite_pattern": 47702,
-    "scanner_pattern": 111289,
+    "elite_pattern": 47704,
+    "scanner_pattern": 111287,
     "elite_satir": 79814,
-    "scanner_satir": 130995,
-    "skorlanan": 181,
+    "scanner_satir": 130988,
+    "skorlanan": 179,
     "min_ornek": 10,
-    "guncelleme": "2026-12-21T06:16:37"
+    "guncelleme": "2026-12-21T06:24:47"
   }
 }
