@@ -1,28 +1,28 @@
 {
   "summary": {
-    "won": 105753,
-    "lost": 25105,
+    "won": 105758,
+    "lost": 25107,
     "rate": 80.8,
-    "total": 130858,
+    "total": 130865,
     "last_24h": {
-      "won": 45,
-      "lost": 13,
-      "rate": 77.6,
-      "total": 58
+      "won": 49,
+      "lost": 16,
+      "rate": 75.4,
+      "total": 65
     },
     "all": {
       "won": 117355,
-      "lost": 60505,
-      "total": 177860,
+      "lost": 60510,
+      "total": 177865,
       "rate": 66.0,
-      "excluded": 47002
+      "excluded": 47000
     }
   },
   "by_day": [
     {
       "label": "Monday",
       "rate": 80.6,
-      "count": 8751
+      "count": 8758
     },
     {
       "label": "Tuesday",
@@ -37,7 +37,7 @@
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 30937
+      "count": 30936
     },
     {
       "label": "Thursday",
@@ -47,7 +47,7 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 19185
+      "count": 19186
     },
     {
       "label": "Saturday",
@@ -69,22 +69,22 @@
     {
       "label": "12:00",
       "rate": 81.2,
-      "count": 9287
+      "count": 9290
     },
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 10704
+      "count": 10707
     },
     {
       "label": "14:00",
       "rate": 80.8,
-      "count": 13915
+      "count": 13916
     },
     {
       "label": "15:00",
       "rate": 80.9,
-      "count": 13757
+      "count": 13758
     },
     {
       "label": "16:00",
@@ -99,7 +99,7 @@
     {
       "label": "18:00",
       "rate": 80.5,
-      "count": 13449
+      "count": 13448
     },
     {
       "label": "19:00",
@@ -269,12 +269,12 @@
       "count": 20
     },
     {
-      "team": "AFC Leopards",
+      "team": "Esteghlal Khuze",
       "rate": 95.0,
-      "count": 40
+      "count": 20
     },
     {
-      "team": "Esteghlal Khuze",
+      "team": "Belconnen Unite",
       "rate": 95.0,
       "count": 20
     }
@@ -550,9 +550,9 @@
     },
     {
       "name": "Both Teams to Score - No",
-      "won": 1105,
-      "lost": 232,
-      "rate": 82.65,
+      "won": 1106,
+      "lost": 231,
+      "rate": 82.72,
       "count": 1337
     },
     {
@@ -626,8 +626,8 @@
     },
     {
       "odd": 1.46,
-      "rate": 84.8,
-      "count": 329
+      "rate": 84.85,
+      "count": 330
     },
     {
       "odd": 1.6,
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 178189,
+    "gecmis_satir": 178197,
     "elite_pattern": 47699,
-    "scanner_pattern": 111270,
-    "elite_satir": 79902,
-    "scanner_satir": 131133,
-    "skorlanan": 337,
+    "scanner_pattern": 111267,
+    "elite_satir": 79906,
+    "scanner_satir": 131137,
+    "skorlanan": 339,
     "min_ornek": 10,
-    "guncelleme": "2026-12-21T17:59:59"
+    "guncelleme": "2026-12-21T18:09:19"
   }
 }
