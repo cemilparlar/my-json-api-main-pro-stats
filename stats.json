@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 105867,
-    "lost": 25121,
+    "won": 105873,
+    "lost": 25123,
     "rate": 80.8,
-    "total": 130988,
+    "total": 130996,
     "last_24h": {
-      "won": 62,
+      "won": 68,
       "lost": 18,
-      "rate": 77.5,
-      "total": 80
+      "rate": 79.1,
+      "total": 86
     },
     "all": {
       "won": 117462,
       "lost": 60579,
       "total": 178041,
       "rate": 66.0,
-      "excluded": 47053
+      "excluded": 47045
     }
   },
   "by_day": [
@@ -27,7 +27,7 @@
     {
       "label": "Tuesday",
       "rate": 80.9,
-      "count": 10615
+      "count": 10622
     },
     {
       "label": "Wednesday",
@@ -37,7 +37,7 @@
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 30943
+      "count": 30944
     },
     {
       "label": "Thursday",
@@ -74,7 +74,7 @@
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 10744
+      "count": 10751
     },
     {
       "label": "14:00",
@@ -89,7 +89,7 @@
     {
       "label": "16:00",
       "rate": 80.3,
-      "count": 10813
+      "count": 10814
     },
     {
       "label": "17:00",
@@ -529,10 +529,10 @@
     },
     {
       "name": "Over 3.5 Goals",
-      "won": 326,
+      "won": 327,
       "lost": 61,
-      "rate": 84.24,
-      "count": 387
+      "rate": 84.28,
+      "count": 388
     },
     {
       "name": "Total Goals 2-3",
@@ -543,10 +543,10 @@
     },
     {
       "name": "Match Result 1",
-      "won": 3177,
+      "won": 3178,
       "lost": 645,
-      "rate": 83.12,
-      "count": 3822
+      "rate": 83.13,
+      "count": 3823
     },
     {
       "name": "Both Teams to Score - No",
@@ -656,8 +656,8 @@
     },
     {
       "odd": 1.59,
-      "rate": 83.25,
-      "count": 191
+      "rate": 83.33,
+      "count": 192
     },
     {
       "odd": 1.45,
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 178286,
-    "elite_pattern": 47708,
-    "scanner_pattern": 111319,
-    "elite_satir": 79924,
-    "scanner_satir": 131192,
-    "skorlanan": 253,
+    "gecmis_satir": 178284,
+    "elite_pattern": 47709,
+    "scanner_pattern": 111325,
+    "elite_satir": 79921,
+    "scanner_satir": 131190,
+    "skorlanan": 245,
     "min_ornek": 10,
-    "guncelleme": "2026-12-22T18:25:49"
+    "guncelleme": "2026-12-22T18:33:53"
   }
 }
