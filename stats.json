@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 106039,
-    "lost": 25161,
+    "won": 106044,
+    "lost": 25163,
     "rate": 80.8,
-    "total": 131200,
+    "total": 131207,
     "last_24h": {
-      "won": 50,
-      "lost": 11,
-      "rate": 82.0,
-      "total": 61
+      "won": 55,
+      "lost": 12,
+      "rate": 82.1,
+      "total": 67
     },
     "all": {
-      "won": 117637,
-      "lost": 60687,
-      "total": 178324,
+      "won": 117642,
+      "lost": 60690,
+      "total": 178332,
       "rate": 66.0,
-      "excluded": 47124
+      "excluded": 47125
     }
   },
   "by_day": [
@@ -42,7 +42,7 @@
     {
       "label": "Thursday",
       "rate": 81.5,
-      "count": 7746
+      "count": 7752
     },
     {
       "label": "Friday",
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 43910
+      "count": 43911
     }
   ],
   "by_hour": [
@@ -69,7 +69,7 @@
     {
       "label": "12:00",
       "rate": 81.2,
-      "count": 9335
+      "count": 9342
     },
     {
       "label": "13:00",
@@ -502,9 +502,9 @@
     {
       "name": "Match Result 2",
       "won": 1198,
-      "lost": 198,
-      "rate": 85.82,
-      "count": 1396
+      "lost": 199,
+      "rate": 85.76,
+      "count": 1397
     },
     {
       "name": "Over 0.5 Goals",
@@ -515,10 +515,10 @@
     },
     {
       "name": "Handicap (0:1) 2",
-      "won": 2124,
+      "won": 2125,
       "lost": 368,
-      "rate": 85.23,
-      "count": 2492
+      "rate": 85.24,
+      "count": 2493
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 179310,
-    "elite_pattern": 47796,
-    "scanner_pattern": 111454,
-    "elite_satir": 80381,
-    "scanner_satir": 132013,
-    "skorlanan": 986,
+    "elite_pattern": 47795,
+    "scanner_pattern": 111457,
+    "elite_satir": 80376,
+    "scanner_satir": 132014,
+    "skorlanan": 978,
     "min_ornek": 10,
-    "guncelleme": "2026-12-24T17:47:35"
+    "guncelleme": "2026-12-24T17:55:40"
   }
 }
