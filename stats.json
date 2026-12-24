@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 106044,
+    "won": 106045,
     "lost": 25163,
     "rate": 80.8,
-    "total": 131207,
+    "total": 131208,
     "last_24h": {
-      "won": 35,
-      "lost": 12,
-      "rate": 74.5,
-      "total": 47
+      "won": 36,
+      "lost": 15,
+      "rate": 70.6,
+      "total": 51
     },
     "all": {
-      "won": 117643,
-      "lost": 60693,
-      "total": 178336,
+      "won": 117648,
+      "lost": 60695,
+      "total": 178343,
       "rate": 66.0,
-      "excluded": 47129
+      "excluded": 47135
     }
   },
   "by_day": [
@@ -42,12 +42,12 @@
     {
       "label": "Thursday",
       "rate": 81.5,
-      "count": 7752
+      "count": 7755
     },
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 19183
+      "count": 19181
     },
     {
       "label": "Saturday",
@@ -74,7 +74,7 @@
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 10768
+      "count": 10770
     },
     {
       "label": "14:00",
@@ -114,7 +114,7 @@
     {
       "label": "11:00",
       "rate": 80.5,
-      "count": 7527
+      "count": 7526
     },
     {
       "label": "09:00",
@@ -500,18 +500,18 @@
       "count": 511
     },
     {
-      "name": "Match Result 2",
-      "won": 1198,
-      "lost": 199,
-      "rate": 85.76,
-      "count": 1397
-    },
-    {
       "name": "Over 0.5 Goals",
       "won": 42,
       "lost": 7,
       "rate": 85.71,
       "count": 49
+    },
+    {
+      "name": "Match Result 2",
+      "won": 1198,
+      "lost": 200,
+      "rate": 85.69,
+      "count": 1398
     },
     {
       "name": "Handicap (0:1) 2",
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 179309,
-    "elite_pattern": 47795,
-    "scanner_pattern": 111457,
-    "elite_satir": 80377,
-    "scanner_satir": 132013,
-    "skorlanan": 977,
+    "elite_pattern": 47792,
+    "scanner_pattern": 111452,
+    "elite_satir": 80371,
+    "scanner_satir": 132010,
+    "skorlanan": 973,
     "min_ornek": 10,
-    "guncelleme": "2026-12-24T18:12:08"
+    "guncelleme": "2026-12-24T18:20:18"
   }
 }
