@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 106068,
+    "won": 106069,
     "lost": 25168,
     "rate": 80.8,
-    "total": 131236,
+    "total": 131237,
     "last_24h": {
-      "won": 41,
-      "lost": 11,
-      "rate": 78.8,
-      "total": 52
+      "won": 42,
+      "lost": 12,
+      "rate": 77.8,
+      "total": 54
     },
     "all": {
       "won": 117665,
       "lost": 60699,
       "total": 178364,
       "rate": 66.0,
-      "excluded": 47128
+      "excluded": 47127
     }
   },
   "by_day": [
@@ -42,7 +42,7 @@
     {
       "label": "Thursday",
       "rate": 81.5,
-      "count": 7777
+      "count": 7778
     },
     {
       "label": "Friday",
@@ -89,7 +89,7 @@
     {
       "label": "16:00",
       "rate": 80.3,
-      "count": 10817
+      "count": 10818
     },
     {
       "label": "17:00",
@@ -407,14 +407,14 @@
       "count": 16
     },
     {
-      "name": "KUVEK",
+      "name": "LIBER20",
       "won": 13,
       "lost": 1,
       "rate": 92.86,
       "count": 14
     },
     {
-      "name": "LIBER20",
+      "name": " CONCACAF U20",
       "won": 13,
       "lost": 1,
       "rate": 92.86,
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 179308,
-    "elite_pattern": 47809,
-    "scanner_pattern": 111490,
-    "elite_satir": 80389,
-    "scanner_satir": 132018,
-    "skorlanan": 947,
+    "elite_pattern": 47808,
+    "scanner_pattern": 111489,
+    "elite_satir": 80387,
+    "scanner_satir": 132016,
+    "skorlanan": 944,
     "min_ornek": 10,
-    "guncelleme": "2026-12-24T22:06:09"
+    "guncelleme": "2026-12-24T22:14:18"
   }
 }
