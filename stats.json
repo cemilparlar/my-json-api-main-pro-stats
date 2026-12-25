@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 106090,
-    "lost": 25173,
+    "won": 106081,
+    "lost": 25171,
     "rate": 80.8,
-    "total": 131263,
+    "total": 131252,
     "last_24h": {
       "won": 15,
-      "lost": 5,
-      "rate": 75.0,
-      "total": 20
+      "lost": 7,
+      "rate": 68.2,
+      "total": 22
     },
     "all": {
       "won": 117693,
       "lost": 60727,
       "total": 178420,
       "rate": 66.0,
-      "excluded": 47157
+      "excluded": 47168
     }
   },
   "by_day": [
@@ -41,13 +41,13 @@
     },
     {
       "label": "Thursday",
-      "rate": 81.5,
-      "count": 7792
+      "rate": 81.6,
+      "count": 7787
     },
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 19191
+      "count": 19185
     },
     {
       "label": "Saturday",
@@ -69,12 +69,12 @@
     {
       "label": "12:00",
       "rate": 81.2,
-      "count": 9350
+      "count": 9340
     },
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 10774
+      "count": 10773
     },
     {
       "label": "14:00",
@@ -249,11 +249,6 @@
       "count": 22
     },
     {
-      "team": "52 Orduspor FK",
-      "rate": 95.24,
-      "count": 21
-    },
-    {
       "team": "Nb Abbas",
       "rate": 95.24,
       "count": 21
@@ -275,6 +270,11 @@
     },
     {
       "team": "US Kairouan",
+      "rate": 95.0,
+      "count": 20
+    },
+    {
+      "team": "52 Orduspor FK",
       "rate": 95.0,
       "count": 20
     }
@@ -516,9 +516,9 @@
     {
       "name": "Handicap (0:1) 2",
       "won": 2125,
-      "lost": 368,
-      "rate": 85.24,
-      "count": 2493
+      "lost": 367,
+      "rate": 85.27,
+      "count": 2492
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -550,10 +550,10 @@
     },
     {
       "name": "Both Teams to Score - No",
-      "won": 1122,
+      "won": 1120,
       "lost": 235,
-      "rate": 82.68,
-      "count": 1357
+      "rate": 82.66,
+      "count": 1355
     },
     {
       "name": "Handicap (0:1) 1",
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 179373,
-    "elite_pattern": 47816,
-    "scanner_pattern": 111493,
-    "elite_satir": 80419,
-    "scanner_satir": 132057,
-    "skorlanan": 967,
+    "gecmis_satir": 179377,
+    "elite_pattern": 47809,
+    "scanner_pattern": 111480,
+    "elite_satir": 80402,
+    "scanner_satir": 132039,
+    "skorlanan": 960,
     "min_ornek": 10,
-    "guncelleme": "2026-12-25T17:40:38"
+    "guncelleme": "2026-12-25T17:49:04"
   }
 }
