@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 106081,
-    "lost": 25171,
+    "won": 106092,
+    "lost": 25173,
     "rate": 80.8,
-    "total": 131252,
+    "total": 131265,
     "last_24h": {
-      "won": 15,
-      "lost": 7,
-      "rate": 68.2,
-      "total": 22
+      "won": 19,
+      "lost": 6,
+      "rate": 76.0,
+      "total": 25
     },
     "all": {
-      "won": 117693,
-      "lost": 60727,
-      "total": 178420,
+      "won": 117702,
+      "lost": 60728,
+      "total": 178430,
       "rate": 66.0,
-      "excluded": 47168
+      "excluded": 47165
     }
   },
   "by_day": [
@@ -47,12 +47,12 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 19185
+      "count": 19195
     },
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 43916
+      "count": 43919
     }
   ],
   "by_hour": [
@@ -69,7 +69,7 @@
     {
       "label": "12:00",
       "rate": 81.2,
-      "count": 9340
+      "count": 9351
     },
     {
       "label": "13:00",
@@ -134,7 +134,7 @@
     {
       "label": "06:00",
       "rate": 81.3,
-      "count": 726
+      "count": 728
     },
     {
       "label": "07:00",
@@ -543,10 +543,10 @@
     },
     {
       "name": "Match Result 1",
-      "won": 3187,
+      "won": 3188,
       "lost": 644,
       "rate": 83.19,
-      "count": 3831
+      "count": 3832
     },
     {
       "name": "Both Teams to Score - No",
@@ -571,8 +571,8 @@
     },
     {
       "odd": 1.76,
-      "rate": 89.34,
-      "count": 122
+      "rate": 89.6,
+      "count": 125
     },
     {
       "odd": 1.79,
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 179377,
-    "elite_pattern": 47809,
-    "scanner_pattern": 111480,
-    "elite_satir": 80402,
-    "scanner_satir": 132039,
-    "skorlanan": 960,
+    "elite_pattern": 47810,
+    "scanner_pattern": 111492,
+    "elite_satir": 80405,
+    "scanner_satir": 132045,
+    "skorlanan": 947,
     "min_ornek": 10,
-    "guncelleme": "2026-12-25T17:49:04"
+    "guncelleme": "2026-12-25T17:57:06"
   }
 }
