@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 106110,
-    "lost": 25180,
+    "won": 106113,
+    "lost": 25181,
     "rate": 80.8,
-    "total": 131290,
+    "total": 131294,
     "last_24h": {
-      "won": 36,
-      "lost": 8,
-      "rate": 81.8,
-      "total": 44
+      "won": 40,
+      "lost": 9,
+      "rate": 81.6,
+      "total": 49
     },
     "all": {
-      "won": 117721,
-      "lost": 60735,
-      "total": 178456,
+      "won": 117725,
+      "lost": 60741,
+      "total": 178466,
       "rate": 66.0,
-      "excluded": 47166
+      "excluded": 47172
     }
   },
   "by_day": [
@@ -42,12 +42,12 @@
     {
       "label": "Thursday",
       "rate": 81.6,
-      "count": 7787
+      "count": 7786
     },
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 19215
+      "count": 19220
     },
     {
       "label": "Saturday",
@@ -79,7 +79,7 @@
     {
       "label": "14:00",
       "rate": 80.8,
-      "count": 13940
+      "count": 13945
     },
     {
       "label": "15:00",
@@ -89,7 +89,7 @@
     {
       "label": "16:00",
       "rate": 80.3,
-      "count": 10818
+      "count": 10817
     },
     {
       "label": "17:00",
@@ -224,14 +224,14 @@
       "count": 24
     },
     {
-      "team": "Budapest Honve",
+      "team": "RC Arbaa",
       "rate": 95.65,
       "count": 23
     },
     {
-      "team": "RC Arbaa",
-      "rate": 95.45,
-      "count": 22
+      "team": "Budapest Honve",
+      "rate": 95.65,
+      "count": 23
     },
     {
       "team": "Esteghlal Khuze",
@@ -515,10 +515,10 @@
     },
     {
       "name": "Handicap (0:1) 2",
-      "won": 2128,
+      "won": 2129,
       "lost": 368,
       "rate": 85.26,
-      "count": 2496
+      "count": 2497
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -544,16 +544,16 @@
     {
       "name": "Match Result 1",
       "won": 3193,
-      "lost": 646,
-      "rate": 83.17,
-      "count": 3839
+      "lost": 645,
+      "rate": 83.19,
+      "count": 3838
     },
     {
       "name": "Both Teams to Score - No",
-      "won": 1120,
+      "won": 1121,
       "lost": 235,
-      "rate": 82.66,
-      "count": 1355
+      "rate": 82.67,
+      "count": 1356
     },
     {
       "name": "Handicap (0:1) 1",
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 179378,
-    "elite_pattern": 47812,
-    "scanner_pattern": 111507,
-    "elite_satir": 80393,
-    "scanner_satir": 132045,
-    "skorlanan": 922,
+    "elite_pattern": 47810,
+    "scanner_pattern": 111495,
+    "elite_satir": 80387,
+    "scanner_satir": 132040,
+    "skorlanan": 912,
     "min_ornek": 10,
-    "guncelleme": "2026-12-25T19:10:09"
+    "guncelleme": "2026-12-25T19:18:13"
   }
 }
