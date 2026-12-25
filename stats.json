@@ -1,28 +1,28 @@
 {
   "summary": {
-    "won": 106082,
-    "lost": 25176,
+    "won": 106084,
+    "lost": 25172,
     "rate": 80.8,
-    "total": 131258,
+    "total": 131256,
     "last_24h": {
-      "won": 20,
+      "won": 17,
       "lost": 5,
-      "rate": 80.0,
-      "total": 25
+      "rate": 77.3,
+      "total": 22
     },
     "all": {
       "won": 117678,
       "lost": 60706,
       "total": 178384,
       "rate": 66.0,
-      "excluded": 47126
+      "excluded": 47128
     }
   },
   "by_day": [
     {
       "label": "Monday",
       "rate": 80.7,
-      "count": 8813
+      "count": 8812
     },
     {
       "label": "Tuesday",
@@ -32,7 +32,7 @@
     {
       "label": "Wednesday",
       "rate": 81.8,
-      "count": 9923
+      "count": 9922
     },
     {
       "label": "Sunday",
@@ -74,7 +74,7 @@
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 10776
+      "count": 10775
     },
     {
       "label": "14:00",
@@ -108,7 +108,7 @@
     },
     {
       "label": "20:00",
-      "rate": 81.4,
+      "rate": 81.5,
       "count": 4103
     },
     {
@@ -124,7 +124,7 @@
     {
       "label": "22:00",
       "rate": 80.6,
-      "count": 2128
+      "count": 2127
     },
     {
       "label": "01:00",
@@ -650,14 +650,14 @@
       "count": 128
     },
     {
+      "odd": 1.45,
+      "rate": 83.57,
+      "count": 353
+    },
+    {
       "odd": 1.71,
       "rate": 83.53,
       "count": 85
-    },
-    {
-      "odd": 1.45,
-      "rate": 83.33,
-      "count": 354
     },
     {
       "odd": 1.59,
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 179379,
-    "elite_pattern": 47816,
-    "scanner_pattern": 111503,
-    "elite_satir": 80427,
-    "scanner_satir": 132075,
-    "skorlanan": 998,
+    "gecmis_satir": 179369,
+    "elite_pattern": 47815,
+    "scanner_pattern": 111498,
+    "elite_satir": 80418,
+    "scanner_satir": 132062,
+    "skorlanan": 985,
     "min_ornek": 10,
-    "guncelleme": "2026-12-25T15:20:45"
+    "guncelleme": "2026-12-25T15:29:06"
   }
 }
