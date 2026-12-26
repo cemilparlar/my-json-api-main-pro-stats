@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 106448,
-    "lost": 25286,
+    "won": 106487,
+    "lost": 25295,
     "rate": 80.8,
-    "total": 131734,
+    "total": 131782,
     "last_24h": {
-      "won": 316,
-      "lost": 65,
+      "won": 359,
+      "lost": 74,
       "rate": 82.9,
-      "total": 381
+      "total": 433
     },
     "all": {
       "won": 118135,
       "lost": 60912,
       "total": 179047,
       "rate": 66.0,
-      "excluded": 47313
+      "excluded": 47265
     }
   },
   "by_day": [
@@ -26,18 +26,18 @@
     },
     {
       "label": "Tuesday",
-      "rate": 80.9,
-      "count": 10681
+      "rate": 81.0,
+      "count": 10677
     },
     {
       "label": "Wednesday",
       "rate": 81.7,
-      "count": 9929
+      "count": 9930
     },
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 30963
+      "count": 30965
     },
     {
       "label": "Thursday",
@@ -47,12 +47,12 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 19242
+      "count": 19243
     },
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 44315
+      "count": 44363
     }
   ],
   "by_hour": [
@@ -68,13 +68,13 @@
     },
     {
       "label": "12:00",
-      "rate": 81.2,
-      "count": 9415
+      "rate": 81.1,
+      "count": 9416
     },
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 10808
+      "count": 10807
     },
     {
       "label": "14:00",
@@ -84,7 +84,7 @@
     {
       "label": "15:00",
       "rate": 80.9,
-      "count": 14070
+      "count": 14119
     },
     {
       "label": "16:00",
@@ -99,7 +99,7 @@
     {
       "label": "18:00",
       "rate": 80.6,
-      "count": 13505
+      "count": 13504
     },
     {
       "label": "19:00",
@@ -269,14 +269,14 @@
       "count": 20
     },
     {
-      "team": "52 Orduspor FK",
+      "team": "Belconnen Unite",
       "rate": 95.0,
       "count": 20
     },
     {
-      "team": "Belconnen Unite",
-      "rate": 95.0,
-      "count": 20
+      "team": "Club Africain",
+      "rate": 94.87,
+      "count": 39
     }
   ],
   "top_leagues": [
@@ -494,10 +494,10 @@
     },
     {
       "name": "1st Half Result 1",
-      "won": 444,
+      "won": 445,
       "lost": 68,
-      "rate": 86.72,
-      "count": 512
+      "rate": 86.74,
+      "count": 513
     },
     {
       "name": "Over 0.5 Goals",
@@ -515,10 +515,10 @@
     },
     {
       "name": "Handicap (0:1) 2",
-      "won": 2138,
-      "lost": 371,
-      "rate": 85.21,
-      "count": 2509
+      "won": 2139,
+      "lost": 372,
+      "rate": 85.19,
+      "count": 2511
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -551,16 +551,16 @@
     {
       "name": "Match Result 1",
       "won": 3202,
-      "lost": 651,
-      "rate": 83.1,
-      "count": 3853
+      "lost": 652,
+      "rate": 83.08,
+      "count": 3854
     },
     {
       "name": "Both Teams to Score - No",
-      "won": 1120,
+      "won": 1121,
       "lost": 237,
-      "rate": 82.54,
-      "count": 1357
+      "rate": 82.55,
+      "count": 1358
     }
   ],
   "top_odds": [
@@ -615,14 +615,14 @@
       "count": 41
     },
     {
-      "odd": 1.46,
-      "rate": 85.15,
-      "count": 330
-    },
-    {
       "odd": 1.97,
       "rate": 85.0,
       "count": 40
+    },
+    {
+      "odd": 1.46,
+      "rate": 84.89,
+      "count": 331
     },
     {
       "odd": 1.66,
@@ -651,8 +651,8 @@
     },
     {
       "odd": 1.45,
-      "rate": 83.61,
-      "count": 360
+      "rate": 83.66,
+      "count": 361
     },
     {
       "odd": 1.72,
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 179549,
-    "elite_pattern": 47930,
-    "scanner_pattern": 111915,
-    "elite_satir": 80457,
-    "scanner_satir": 132199,
-    "skorlanan": 576,
+    "elite_pattern": 47934,
+    "scanner_pattern": 111963,
+    "elite_satir": 80433,
+    "scanner_satir": 132191,
+    "skorlanan": 502,
     "min_ornek": 10,
-    "guncelleme": "2026-12-26T20:10:13"
+    "guncelleme": "2026-12-26T20:18:39"
   }
 }
