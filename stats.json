@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 106247,
-    "lost": 25216,
+    "won": 106252,
+    "lost": 25222,
     "rate": 80.8,
-    "total": 131463,
+    "total": 131474,
     "last_24h": {
-      "won": 105,
-      "lost": 16,
-      "rate": 86.8,
-      "total": 121
+      "won": 110,
+      "lost": 17,
+      "rate": 86.6,
+      "total": 127
     },
     "all": {
       "won": 117857,
       "lost": 60788,
       "total": 178645,
       "rate": 66.0,
-      "excluded": 47182
+      "excluded": 47171
     }
   },
   "by_day": [
@@ -32,12 +32,12 @@
     {
       "label": "Wednesday",
       "rate": 81.7,
-      "count": 9927
+      "count": 9928
     },
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 30962
+      "count": 30963
     },
     {
       "label": "Thursday",
@@ -47,12 +47,12 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 19243
+      "count": 19245
     },
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 44052
+      "count": 44059
     }
   ],
   "by_hour": [
@@ -74,12 +74,12 @@
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 10806
+      "count": 10807
     },
     {
       "label": "14:00",
       "rate": 80.7,
-      "count": 13963
+      "count": 13970
     },
     {
       "label": "15:00",
@@ -94,12 +94,12 @@
     {
       "label": "17:00",
       "rate": 80.7,
-      "count": 11850
+      "count": 11851
     },
     {
       "label": "18:00",
       "rate": 80.6,
-      "count": 13503
+      "count": 13504
     },
     {
       "label": "19:00",
@@ -118,8 +118,8 @@
     },
     {
       "label": "09:00",
-      "rate": 81.0,
-      "count": 1565
+      "rate": 80.9,
+      "count": 1566
     },
     {
       "label": "22:00",
@@ -199,11 +199,6 @@
       "count": 26
     },
     {
-      "team": "Cooma Tigers",
-      "rate": 96.15,
-      "count": 26
-    },
-    {
       "team": "Jeunesse Sporti",
       "rate": 96.0,
       "count": 25
@@ -275,6 +270,11 @@
     },
     {
       "team": "52 Orduspor FK",
+      "rate": 95.0,
+      "count": 20
+    },
+    {
+      "team": "Belconnen Unite",
       "rate": 95.0,
       "count": 20
     }
@@ -543,10 +543,10 @@
     },
     {
       "name": "Match Result 1",
-      "won": 3197,
-      "lost": 646,
-      "rate": 83.19,
-      "count": 3843
+      "won": 3198,
+      "lost": 649,
+      "rate": 83.13,
+      "count": 3847
     },
     {
       "name": "Handicap (0:1) 1",
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 179533,
-    "elite_pattern": 47879,
-    "scanner_pattern": 111688,
+    "gecmis_satir": 179544,
+    "elite_pattern": 47878,
+    "scanner_pattern": 111694,
     "elite_satir": 80496,
-    "scanner_satir": 132203,
-    "skorlanan": 900,
+    "scanner_satir": 132213,
+    "skorlanan": 903,
     "min_ornek": 10,
-    "guncelleme": "2026-12-26T19:28:20"
+    "guncelleme": "2026-12-26T19:36:41"
   }
 }
