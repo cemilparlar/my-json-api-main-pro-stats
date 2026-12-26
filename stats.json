@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 106552,
-    "lost": 25309,
+    "won": 106555,
+    "lost": 25310,
     "rate": 80.8,
-    "total": 131861,
+    "total": 131865,
     "last_24h": {
-      "won": 433,
+      "won": 436,
       "lost": 87,
-      "rate": 83.3,
-      "total": 520
+      "rate": 83.4,
+      "total": 523
     },
     "all": {
-      "won": 118222,
+      "won": 118224,
       "lost": 60961,
-      "total": 179183,
+      "total": 179185,
       "rate": 66.0,
-      "excluded": 47322
+      "excluded": 47320
     }
   },
   "by_day": [
@@ -41,18 +41,18 @@
     },
     {
       "label": "Thursday",
-      "rate": 81.6,
-      "count": 7792
+      "rate": 81.5,
+      "count": 7793
     },
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 19244
+      "count": 19245
     },
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 44448
+      "count": 44450
     }
   ],
   "by_hour": [
@@ -69,12 +69,12 @@
     {
       "label": "12:00",
       "rate": 81.2,
-      "count": 9416
+      "count": 9419
     },
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 10807
+      "count": 10808
     },
     {
       "label": "14:00",
@@ -508,10 +508,10 @@
     },
     {
       "name": "Match Result 2",
-      "won": 1203,
-      "lost": 201,
-      "rate": 85.68,
-      "count": 1404
+      "won": 1204,
+      "lost": 202,
+      "rate": 85.63,
+      "count": 1406
     },
     {
       "name": "Handicap (0:1) 2",
@@ -558,9 +558,9 @@
     {
       "name": "Both Teams to Score - No",
       "won": 1125,
-      "lost": 237,
-      "rate": 82.6,
-      "count": 1362
+      "lost": 236,
+      "rate": 82.66,
+      "count": 1361
     }
   ],
   "top_odds": [
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 179551,
-    "elite_pattern": 47958,
-    "scanner_pattern": 112031,
+    "elite_pattern": 47960,
+    "scanner_pattern": 112034,
     "elite_satir": 80441,
-    "scanner_satir": 132172,
-    "skorlanan": 373,
+    "scanner_satir": 132170,
+    "skorlanan": 366,
     "min_ornek": 10,
-    "guncelleme": "2026-12-27T00:53:47"
+    "guncelleme": "2026-12-27T01:02:02"
   }
 }
