@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 106621,
-    "lost": 25337,
+    "won": 106640,
+    "lost": 25341,
     "rate": 80.8,
-    "total": 131958,
+    "total": 131981,
     "last_24h": {
-      "won": 55,
-      "lost": 17,
-      "rate": 76.4,
-      "total": 72
+      "won": 77,
+      "lost": 23,
+      "rate": 77.0,
+      "total": 100
     },
     "all": {
-      "won": 118295,
-      "lost": 60995,
-      "total": 179290,
+      "won": 118321,
+      "lost": 61012,
+      "total": 179333,
       "rate": 66.0,
-      "excluded": 47332
+      "excluded": 47352
     }
   },
   "by_day": [
@@ -27,7 +27,7 @@
     {
       "label": "Tuesday",
       "rate": 81.0,
-      "count": 10676
+      "count": 10675
     },
     {
       "label": "Wednesday",
@@ -37,17 +37,17 @@
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 31022
+      "count": 31046
     },
     {
       "label": "Thursday",
       "rate": 81.5,
-      "count": 7793
+      "count": 7792
     },
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 19247
+      "count": 19248
     },
     {
       "label": "Saturday",
@@ -79,7 +79,7 @@
     {
       "label": "14:00",
       "rate": 80.7,
-      "count": 14000
+      "count": 14023
     },
     {
       "label": "15:00",
@@ -89,12 +89,12 @@
     {
       "label": "16:00",
       "rate": 80.3,
-      "count": 10825
+      "count": 10826
     },
     {
       "label": "17:00",
       "rate": 80.7,
-      "count": 11870
+      "count": 11869
     },
     {
       "label": "18:00",
@@ -259,11 +259,6 @@
       "count": 21
     },
     {
-      "team": "Vllaznia",
-      "rate": 95.24,
-      "count": 21
-    },
-    {
       "team": "US Kairouan",
       "rate": 95.0,
       "count": 20
@@ -277,6 +272,11 @@
       "team": "Karela",
       "rate": 94.59,
       "count": 37
+    },
+    {
+      "team": "Czech Republic",
+      "rate": 94.12,
+      "count": 34
     }
   ],
   "top_leagues": [
@@ -494,10 +494,10 @@
     },
     {
       "name": "1st Half Result 1",
-      "won": 445,
+      "won": 444,
       "lost": 69,
-      "rate": 86.58,
-      "count": 514
+      "rate": 86.55,
+      "count": 513
     },
     {
       "name": "Over 0.5 Goals",
@@ -645,14 +645,14 @@
       "count": 107
     },
     {
-      "odd": 1.45,
-      "rate": 83.75,
-      "count": 363
-    },
-    {
       "odd": 1.71,
       "rate": 83.72,
       "count": 86
+    },
+    {
+      "odd": 1.45,
+      "rate": 83.7,
+      "count": 362
     },
     {
       "odd": 1.72,
@@ -661,8 +661,8 @@
     },
     {
       "odd": 1.4,
-      "rate": 83.18,
-      "count": 666
+      "rate": 83.21,
+      "count": 667
     }
   ],
   "top_matches": [
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 179656,
-    "elite_pattern": 47970,
-    "scanner_pattern": 112108,
-    "elite_satir": 80462,
-    "scanner_satir": 132281,
-    "skorlanan": 368,
+    "elite_pattern": 47981,
+    "scanner_pattern": 112131,
+    "elite_satir": 80455,
+    "scanner_satir": 132264,
+    "skorlanan": 323,
     "min_ornek": 10,
-    "guncelleme": "2026-12-27T18:57:14"
+    "guncelleme": "2026-12-27T19:05:34"
   }
 }
