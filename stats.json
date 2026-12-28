@@ -1,28 +1,28 @@
 {
   "summary": {
-    "won": 106791,
-    "lost": 25373,
+    "won": 106809,
+    "lost": 25375,
     "rate": 80.8,
-    "total": 132164,
+    "total": 132184,
     "last_24h": {
-      "won": 95,
-      "lost": 28,
-      "rate": 77.2,
-      "total": 123
+      "won": 113,
+      "lost": 30,
+      "rate": 79.0,
+      "total": 143
     },
     "all": {
       "won": 118511,
       "lost": 61113,
       "total": 179624,
       "rate": 66.0,
-      "excluded": 47460
+      "excluded": 47440
     }
   },
   "by_day": [
     {
       "label": "Monday",
       "rate": 80.7,
-      "count": 8918
+      "count": 8939
     },
     {
       "label": "Tuesday",
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.6,
-      "count": 44485
+      "count": 44484
     }
   ],
   "by_hour": [
@@ -64,17 +64,17 @@
     {
       "label": "10:00",
       "rate": 80.4,
-      "count": 4418
+      "count": 4417
     },
     {
       "label": "12:00",
       "rate": 81.2,
-      "count": 9442
+      "count": 9441
     },
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 10834
+      "count": 10833
     },
     {
       "label": "14:00",
@@ -84,12 +84,12 @@
     {
       "label": "15:00",
       "rate": 80.8,
-      "count": 14268
+      "count": 14292
     },
     {
       "label": "16:00",
       "rate": 80.3,
-      "count": 10833
+      "count": 10832
     },
     {
       "label": "17:00",
@@ -194,17 +194,17 @@
       "count": 27
     },
     {
+      "team": "Enugu Rangers",
+      "rate": 96.15,
+      "count": 26
+    },
+    {
       "team": "Albania",
       "rate": 96.15,
       "count": 26
     },
     {
       "team": "Jeunesse Sporti",
-      "rate": 96.0,
-      "count": 25
-    },
-    {
-      "team": "Enugu Rangers",
       "rate": 96.0,
       "count": 25
     },
@@ -516,9 +516,9 @@
     {
       "name": "Handicap (0:1) 2",
       "won": 2147,
-      "lost": 374,
-      "rate": 85.16,
-      "count": 2521
+      "lost": 373,
+      "rate": 85.2,
+      "count": 2520
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 180090,
-    "elite_pattern": 47979,
-    "scanner_pattern": 112183,
-    "elite_satir": 80669,
-    "scanner_satir": 132610,
-    "skorlanan": 489,
+    "elite_pattern": 47997,
+    "scanner_pattern": 112227,
+    "elite_satir": 80683,
+    "scanner_satir": 132609,
+    "skorlanan": 466,
     "min_ornek": 10,
-    "guncelleme": "2026-12-28T20:14:21"
+    "guncelleme": "2026-12-28T20:23:00"
   }
 }
