@@ -1,21 +1,21 @@
 {
   "summary": {
     "won": 106827,
-    "lost": 25378,
+    "lost": 25377,
     "rate": 80.8,
-    "total": 132205,
+    "total": 132204,
     "last_24h": {
-      "won": 15,
+      "won": 16,
       "lost": 3,
-      "rate": 83.3,
-      "total": 18
+      "rate": 84.2,
+      "total": 19
     },
     "all": {
-      "won": 118530,
-      "lost": 61124,
-      "total": 179654,
+      "won": 118531,
+      "lost": 61127,
+      "total": 179658,
       "rate": 66.0,
-      "excluded": 47449
+      "excluded": 47454
     }
   },
   "by_day": [
@@ -37,7 +37,7 @@
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 31117
+      "count": 31116
     },
     {
       "label": "Thursday",
@@ -69,7 +69,7 @@
     {
       "label": "12:00",
       "rate": 81.2,
-      "count": 9441
+      "count": 9440
     },
     {
       "label": "13:00",
@@ -529,10 +529,10 @@
     },
     {
       "name": "Over 3.5 Goals",
-      "won": 326,
+      "won": 325,
       "lost": 61,
-      "rate": 84.24,
-      "count": 387
+      "rate": 84.2,
+      "count": 386
     },
     {
       "name": "Handicap (0:1) 1",
@@ -630,14 +630,14 @@
       "count": 112
     },
     {
+      "odd": 1.6,
+      "rate": 84.76,
+      "count": 164
+    },
+    {
       "odd": 1.44,
       "rate": 84.34,
       "count": 581
-    },
-    {
-      "odd": 1.6,
-      "rate": 84.34,
-      "count": 166
     },
     {
       "odd": 1.67,
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 180153,
-    "elite_pattern": 48005,
-    "scanner_pattern": 112244,
-    "elite_satir": 80704,
-    "scanner_satir": 132639,
-    "skorlanan": 499,
+    "gecmis_satir": 180160,
+    "elite_pattern": 48006,
+    "scanner_pattern": 112243,
+    "elite_satir": 80701,
+    "scanner_satir": 132637,
+    "skorlanan": 527,
     "min_ornek": 10,
-    "guncelleme": "2026-12-29T17:04:00"
+    "guncelleme": "2026-12-29T17:19:26"
   }
 }
