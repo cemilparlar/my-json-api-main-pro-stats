@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 106839,
-    "lost": 25380,
+    "won": 106859,
+    "lost": 25385,
     "rate": 80.8,
-    "total": 132219,
+    "total": 132244,
     "last_24h": {
-      "won": 20,
-      "lost": 6,
-      "rate": 76.9,
-      "total": 26
+      "won": 35,
+      "lost": 8,
+      "rate": 81.4,
+      "total": 43
     },
     "all": {
       "won": 118564,
       "lost": 61153,
       "total": 179717,
       "rate": 66.0,
-      "excluded": 47498
+      "excluded": 47473
     }
   },
   "by_day": [
@@ -27,7 +27,7 @@
     {
       "label": "Tuesday",
       "rate": 81.0,
-      "count": 10692
+      "count": 10712
     },
     {
       "label": "Wednesday",
@@ -37,7 +37,7 @@
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 31118
+      "count": 31122
     },
     {
       "label": "Thursday",
@@ -47,7 +47,7 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 19247
+      "count": 19248
     },
     {
       "label": "Saturday",
@@ -69,22 +69,22 @@
     {
       "label": "12:00",
       "rate": 81.2,
-      "count": 9460
+      "count": 9461
     },
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 10830
+      "count": 10848
     },
     {
       "label": "14:00",
       "rate": 80.7,
-      "count": 14043
+      "count": 14044
     },
     {
       "label": "15:00",
       "rate": 80.8,
-      "count": 14294
+      "count": 14296
     },
     {
       "label": "16:00",
@@ -104,7 +104,7 @@
     {
       "label": "19:00",
       "rate": 80.6,
-      "count": 12676
+      "count": 12678
     },
     {
       "label": "20:00",
@@ -149,7 +149,7 @@
     {
       "label": "05:00",
       "rate": 81.0,
-      "count": 2740
+      "count": 2741
     },
     {
       "label": "00:00",
@@ -219,11 +219,6 @@
       "count": 24
     },
     {
-      "team": "RC Arbaa",
-      "rate": 95.65,
-      "count": 23
-    },
-    {
       "team": "Budapest Honve",
       "rate": 95.65,
       "count": 23
@@ -260,6 +255,11 @@
     },
     {
       "team": "US Kairouan",
+      "rate": 95.0,
+      "count": 20
+    },
+    {
+      "team": "WA Tlemcen",
       "rate": 95.0,
       "count": 20
     },
@@ -508,10 +508,10 @@
     },
     {
       "name": "Match Result 2",
-      "won": 1207,
+      "won": 1208,
       "lost": 202,
-      "rate": 85.66,
-      "count": 1409
+      "rate": 85.67,
+      "count": 1410
     },
     {
       "name": "Handicap (0:1) 2",
@@ -550,17 +550,17 @@
     },
     {
       "name": "Match Result 1",
-      "won": 3209,
-      "lost": 649,
-      "rate": 83.18,
-      "count": 3858
+      "won": 3211,
+      "lost": 650,
+      "rate": 83.16,
+      "count": 3861
     },
     {
       "name": "Both Teams to Score - No",
-      "won": 1135,
-      "lost": 236,
-      "rate": 82.79,
-      "count": 1371
+      "won": 1137,
+      "lost": 235,
+      "rate": 82.87,
+      "count": 1372
     }
   ],
   "top_odds": [
@@ -590,14 +590,14 @@
       "count": 65
     },
     {
+      "odd": 2.03,
+      "rate": 87.5,
+      "count": 40
+    },
+    {
       "odd": 1.9,
       "rate": 87.5,
       "count": 48
-    },
-    {
-      "odd": 2.03,
-      "rate": 87.18,
-      "count": 39
     },
     {
       "odd": 1.99,
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 180173,
-    "elite_pattern": 48006,
-    "scanner_pattern": 112239,
-    "elite_satir": 80692,
-    "scanner_satir": 132638,
-    "skorlanan": 485,
+    "gecmis_satir": 180182,
+    "elite_pattern": 48008,
+    "scanner_pattern": 112260,
+    "elite_satir": 80702,
+    "scanner_satir": 132647,
+    "skorlanan": 468,
     "min_ornek": 10,
-    "guncelleme": "2026-12-29T18:12:59"
+    "guncelleme": "2026-12-29T18:21:49"
   }
 }
