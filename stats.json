@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 106877,
-    "lost": 25392,
+    "won": 106882,
+    "lost": 25393,
     "rate": 80.8,
-    "total": 132269,
+    "total": 132275,
     "last_24h": {
-      "won": 50,
-      "lost": 10,
-      "rate": 83.3,
-      "total": 60
+      "won": 53,
+      "lost": 11,
+      "rate": 82.8,
+      "total": 64
     },
     "all": {
       "won": 118587,
       "lost": 61161,
       "total": 179748,
       "rate": 66.0,
-      "excluded": 47479
+      "excluded": 47473
     }
   },
   "by_day": [
@@ -27,17 +27,17 @@
     {
       "label": "Tuesday",
       "rate": 81.0,
-      "count": 10736
+      "count": 10740
     },
     {
       "label": "Wednesday",
       "rate": 81.7,
-      "count": 9937
+      "count": 9938
     },
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 31119
+      "count": 31120
     },
     {
       "label": "Thursday",
@@ -74,7 +74,7 @@
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 10854
+      "count": 10855
     },
     {
       "label": "14:00",
@@ -89,12 +89,12 @@
     {
       "label": "16:00",
       "rate": 80.3,
-      "count": 10837
+      "count": 10841
     },
     {
       "label": "17:00",
       "rate": 80.7,
-      "count": 11880
+      "count": 11881
     },
     {
       "label": "18:00",
@@ -509,9 +509,9 @@
     {
       "name": "Match Result 2",
       "won": 1208,
-      "lost": 202,
-      "rate": 85.67,
-      "count": 1410
+      "lost": 203,
+      "rate": 85.61,
+      "count": 1411
     },
     {
       "name": "Handicap (0:1) 2",
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 180181,
-    "elite_pattern": 48009,
-    "scanner_pattern": 112269,
-    "elite_satir": 80710,
-    "scanner_satir": 132656,
-    "skorlanan": 447,
+    "gecmis_satir": 180179,
+    "elite_pattern": 48013,
+    "scanner_pattern": 112275,
+    "elite_satir": 80716,
+    "scanner_satir": 132658,
+    "skorlanan": 441,
     "min_ornek": 10,
-    "guncelleme": "2026-12-29T21:54:51"
+    "guncelleme": "2026-12-29T22:04:25"
   }
 }
