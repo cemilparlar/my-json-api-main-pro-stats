@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 106890,
-    "lost": 25389,
+    "won": 106894,
+    "lost": 25388,
     "rate": 80.8,
-    "total": 132279,
+    "total": 132282,
     "last_24h": {
-      "won": 67,
-      "lost": 12,
-      "rate": 84.8,
-      "total": 79
+      "won": 69,
+      "lost": 13,
+      "rate": 84.1,
+      "total": 82
     },
     "all": {
       "won": 118609,
       "lost": 61170,
       "total": 179779,
       "rate": 66.0,
-      "excluded": 47500
+      "excluded": 47497
     }
   },
   "by_day": [
@@ -27,12 +27,12 @@
     {
       "label": "Tuesday",
       "rate": 81.0,
-      "count": 10748
+      "count": 10749
     },
     {
       "label": "Wednesday",
       "rate": 81.7,
-      "count": 9937
+      "count": 9938
     },
     {
       "label": "Sunday",
@@ -42,7 +42,7 @@
     {
       "label": "Thursday",
       "rate": 81.6,
-      "count": 7784
+      "count": 7785
     },
     {
       "label": "Friday",
@@ -99,7 +99,7 @@
     {
       "label": "18:00",
       "rate": 80.6,
-      "count": 13540
+      "count": 13543
     },
     {
       "label": "19:00",
@@ -557,10 +557,10 @@
     },
     {
       "name": "Both Teams to Score - No",
-      "won": 1137,
+      "won": 1140,
       "lost": 234,
-      "rate": 82.93,
-      "count": 1371
+      "rate": 82.97,
+      "count": 1374
     }
   ],
   "top_odds": [
@@ -1070,11 +1070,11 @@
   "patterns": {
     "gecmis_satir": 180176,
     "elite_pattern": 48023,
-    "scanner_pattern": 112281,
-    "elite_satir": 80736,
-    "scanner_satir": 132644,
-    "skorlanan": 401,
+    "scanner_pattern": 112279,
+    "elite_satir": 80738,
+    "scanner_satir": 132645,
+    "skorlanan": 397,
     "min_ornek": 10,
-    "guncelleme": "2026-12-29T23:13:26"
+    "guncelleme": "2026-12-29T23:21:28"
   }
 }
