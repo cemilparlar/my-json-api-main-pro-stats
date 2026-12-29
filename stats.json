@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 106862,
-    "lost": 25387,
+    "won": 106865,
+    "lost": 25388,
     "rate": 80.8,
-    "total": 132249,
+    "total": 132253,
     "last_24h": {
-      "won": 33,
-      "lost": 8,
-      "rate": 80.5,
-      "total": 41
+      "won": 40,
+      "lost": 9,
+      "rate": 81.6,
+      "total": 49
     },
     "all": {
       "won": 118572,
       "lost": 61158,
       "total": 179730,
       "rate": 66.0,
-      "excluded": 47481
+      "excluded": 47477
     }
   },
   "by_day": [
@@ -27,32 +27,32 @@
     {
       "label": "Tuesday",
       "rate": 81.0,
-      "count": 10714
+      "count": 10724
     },
     {
       "label": "Wednesday",
       "rate": 81.7,
-      "count": 9936
+      "count": 9934
     },
     {
       "label": "Sunday",
       "rate": 80.6,
-      "count": 31122
+      "count": 31119
     },
     {
       "label": "Thursday",
       "rate": 81.6,
-      "count": 7786
+      "count": 7783
     },
     {
       "label": "Friday",
-      "rate": 80.7,
-      "count": 19248
+      "rate": 80.6,
+      "count": 19249
     },
     {
       "label": "Saturday",
       "rate": 80.6,
-      "count": 44481
+      "count": 44482
     }
   ],
   "by_hour": [
@@ -74,7 +74,7 @@
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 10853
+      "count": 10854
     },
     {
       "label": "14:00",
@@ -84,7 +84,7 @@
     {
       "label": "15:00",
       "rate": 80.8,
-      "count": 14296
+      "count": 14301
     },
     {
       "label": "16:00",
@@ -99,12 +99,12 @@
     {
       "label": "18:00",
       "rate": 80.6,
-      "count": 13538
+      "count": 13535
     },
     {
       "label": "19:00",
       "rate": 80.6,
-      "count": 12678
+      "count": 12679
     },
     {
       "label": "20:00",
@@ -249,11 +249,6 @@
       "count": 21
     },
     {
-      "team": "Vardar",
-      "rate": 95.24,
-      "count": 21
-    },
-    {
       "team": "US Kairouan",
       "rate": 95.0,
       "count": 20
@@ -277,6 +272,11 @@
       "team": "Czech Republic",
       "rate": 94.12,
       "count": 34
+    },
+    {
+      "team": "Al Ittihad Kalb",
+      "rate": 93.94,
+      "count": 33
     }
   ],
   "top_leagues": [
@@ -515,10 +515,10 @@
     },
     {
       "name": "Handicap (0:1) 2",
-      "won": 2148,
+      "won": 2149,
       "lost": 373,
-      "rate": 85.2,
-      "count": 2521
+      "rate": 85.21,
+      "count": 2522
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -543,24 +543,24 @@
     },
     {
       "name": "Total Goals 2-3",
-      "won": 344,
+      "won": 345,
       "lost": 68,
-      "rate": 83.5,
-      "count": 412
+      "rate": 83.54,
+      "count": 413
     },
     {
       "name": "Match Result 1",
       "won": 3212,
-      "lost": 651,
-      "rate": 83.15,
-      "count": 3863
+      "lost": 652,
+      "rate": 83.13,
+      "count": 3864
     },
     {
       "name": "Both Teams to Score - No",
-      "won": 1137,
+      "won": 1136,
       "lost": 235,
-      "rate": 82.87,
-      "count": 1372
+      "rate": 82.86,
+      "count": 1371
     }
   ],
   "top_odds": [
@@ -586,8 +586,8 @@
     },
     {
       "odd": 1.88,
-      "rate": 87.69,
-      "count": 65
+      "rate": 87.88,
+      "count": 66
     },
     {
       "odd": 2.03,
@@ -611,8 +611,8 @@
     },
     {
       "odd": 1.46,
-      "rate": 85.29,
-      "count": 333
+      "rate": 85.33,
+      "count": 334
     },
     {
       "odd": 1.77,
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 180177,
-    "elite_pattern": 48008,
-    "scanner_pattern": 112263,
-    "elite_satir": 80697,
-    "scanner_satir": 132647,
-    "skorlanan": 459,
+    "gecmis_satir": 180194,
+    "elite_pattern": 48007,
+    "scanner_pattern": 112258,
+    "elite_satir": 80702,
+    "scanner_satir": 132649,
+    "skorlanan": 468,
     "min_ornek": 10,
-    "guncelleme": "2026-12-29T20:11:48"
+    "guncelleme": "2026-12-29T20:20:25"
   }
 }
