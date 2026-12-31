@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 107149,
-    "lost": 25445,
+    "won": 107152,
+    "lost": 25448,
     "rate": 80.8,
-    "total": 132594,
+    "total": 132600,
     "last_24h": {
-      "won": 63,
+      "won": 65,
       "lost": 25,
-      "rate": 71.6,
-      "total": 88
+      "rate": 72.2,
+      "total": 90
     },
     "all": {
       "won": 118909,
       "lost": 61335,
       "total": 180244,
       "rate": 66.0,
-      "excluded": 47650
+      "excluded": 47644
     }
   },
   "by_day": [
@@ -27,7 +27,7 @@
     {
       "label": "Tuesday",
       "rate": 80.9,
-      "count": 10930
+      "count": 10931
     },
     {
       "label": "Wednesday",
@@ -37,17 +37,17 @@
     {
       "label": "Sunday",
       "rate": 80.7,
-      "count": 31107
+      "count": 31108
     },
     {
       "label": "Thursday",
-      "rate": 81.6,
-      "count": 7801
+      "rate": 81.5,
+      "count": 7803
     },
     {
       "label": "Friday",
       "rate": 80.6,
-      "count": 19250
+      "count": 19252
     },
     {
       "label": "Saturday",
@@ -74,7 +74,7 @@
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 10877
+      "count": 10880
     },
     {
       "label": "14:00",
@@ -84,7 +84,7 @@
     {
       "label": "15:00",
       "rate": 80.8,
-      "count": 14309
+      "count": 14310
     },
     {
       "label": "16:00",
@@ -109,7 +109,7 @@
     {
       "label": "20:00",
       "rate": 81.4,
-      "count": 4179
+      "count": 4180
     },
     {
       "label": "11:00",
@@ -123,8 +123,8 @@
     },
     {
       "label": "22:00",
-      "rate": 80.7,
-      "count": 2126
+      "rate": 80.6,
+      "count": 2127
     },
     {
       "label": "01:00",
@@ -234,14 +234,14 @@
       "count": 22
     },
     {
-      "team": "Reyady Abaseya",
+      "team": "Paraguay",
       "rate": 95.45,
       "count": 22
     },
     {
-      "team": "Paraguay",
-      "rate": 95.45,
-      "count": 22
+      "team": "Reyady Abaseya",
+      "rate": 95.24,
+      "count": 21
     },
     {
       "team": "Dominican Republic",
@@ -557,10 +557,10 @@
     },
     {
       "name": "Both Teams to Score - No",
-      "won": 1145,
+      "won": 1147,
       "lost": 235,
-      "rate": 82.97,
-      "count": 1380
+      "rate": 83.0,
+      "count": 1382
     }
   ],
   "top_odds": [
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 181419,
-    "elite_pattern": 48117,
-    "scanner_pattern": 112510,
-    "elite_satir": 81338,
-    "scanner_satir": 133585,
-    "skorlanan": 1183,
+    "elite_pattern": 48115,
+    "scanner_pattern": 112505,
+    "elite_satir": 81336,
+    "scanner_satir": 133591,
+    "skorlanan": 1175,
     "min_ornek": 10,
-    "guncelleme": "2026-12-31T18:48:12"
+    "guncelleme": "2026-12-31T18:56:23"
   }
 }
