@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 107156,
-    "lost": 25447,
+    "won": 107161,
+    "lost": 25446,
     "rate": 80.8,
-    "total": 132603,
+    "total": 132607,
     "last_24h": {
-      "won": 26,
-      "lost": 9,
-      "rate": 74.3,
-      "total": 35
+      "won": 29,
+      "lost": 10,
+      "rate": 74.4,
+      "total": 39
     },
     "all": {
       "won": 118920,
       "lost": 61342,
       "total": 180262,
       "rate": 66.0,
-      "excluded": 47659
+      "excluded": 47655
     }
   },
   "by_day": [
@@ -42,7 +42,7 @@
     {
       "label": "Thursday",
       "rate": 81.5,
-      "count": 7810
+      "count": 7814
     },
     {
       "label": "Friday",
@@ -69,7 +69,7 @@
     {
       "label": "12:00",
       "rate": 81.3,
-      "count": 9483
+      "count": 9487
     },
     {
       "label": "13:00",
@@ -84,7 +84,7 @@
     {
       "label": "15:00",
       "rate": 80.8,
-      "count": 14313
+      "count": 14315
     },
     {
       "label": "16:00",
@@ -94,7 +94,7 @@
     {
       "label": "17:00",
       "rate": 80.7,
-      "count": 11879
+      "count": 11877
     },
     {
       "label": "18:00",
@@ -515,10 +515,10 @@
     },
     {
       "name": "Handicap (0:1) 2",
-      "won": 2157,
+      "won": 2158,
       "lost": 375,
-      "rate": 85.19,
-      "count": 2532
+      "rate": 85.2,
+      "count": 2533
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -550,10 +550,10 @@
     },
     {
       "name": "Match Result 1",
-      "won": 3217,
+      "won": 3218,
       "lost": 647,
       "rate": 83.26,
-      "count": 3864
+      "count": 3865
     },
     {
       "name": "Both Teams to Score - No",
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 181463,
-    "elite_pattern": 48114,
-    "scanner_pattern": 112505,
-    "elite_satir": 81354,
-    "scanner_satir": 133612,
-    "skorlanan": 1209,
+    "elite_pattern": 48113,
+    "scanner_pattern": 112504,
+    "elite_satir": 81350,
+    "scanner_satir": 133609,
+    "skorlanan": 1201,
     "min_ornek": 10,
-    "guncelleme": "2026-12-31T20:27:58"
+    "guncelleme": "2026-12-31T20:36:25"
   }
 }
