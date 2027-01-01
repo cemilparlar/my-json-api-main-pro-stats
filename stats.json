@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 107188,
-    "lost": 25456,
+    "won": 107194,
+    "lost": 25457,
     "rate": 80.8,
-    "total": 132644,
+    "total": 132651,
     "last_24h": {
-      "won": 22,
-      "lost": 6,
-      "rate": 78.6,
-      "total": 28
+      "won": 29,
+      "lost": 8,
+      "rate": 78.4,
+      "total": 37
     },
     "all": {
-      "won": 118948,
-      "lost": 61359,
-      "total": 180307,
+      "won": 118955,
+      "lost": 61361,
+      "total": 180316,
       "rate": 66.0,
-      "excluded": 47663
+      "excluded": 47665
     }
   },
   "by_day": [
@@ -32,12 +32,12 @@
     {
       "label": "Wednesday",
       "rate": 81.7,
-      "count": 10070
+      "count": 10071
     },
     {
       "label": "Sunday",
       "rate": 80.7,
-      "count": 31107
+      "count": 31105
     },
     {
       "label": "Thursday",
@@ -47,7 +47,7 @@
     {
       "label": "Friday",
       "rate": 80.6,
-      "count": 19277
+      "count": 19285
     },
     {
       "label": "Saturday",
@@ -74,7 +74,7 @@
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 10880
+      "count": 10887
     },
     {
       "label": "14:00",
@@ -459,10 +459,10 @@
     },
     {
       "name": "Under 1.5 Goals",
-      "won": 86,
+      "won": 85,
       "lost": 9,
-      "rate": 90.53,
-      "count": 95
+      "rate": 90.43,
+      "count": 94
     },
     {
       "name": "Match Result X",
@@ -557,10 +557,10 @@
     },
     {
       "name": "Both Teams to Score - No",
-      "won": 1147,
-      "lost": 235,
-      "rate": 83.0,
-      "count": 1382
+      "won": 1148,
+      "lost": 236,
+      "rate": 82.95,
+      "count": 1384
     }
   ],
   "top_odds": [
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 181557,
-    "elite_pattern": 48136,
-    "scanner_pattern": 112538,
-    "elite_satir": 81413,
-    "scanner_satir": 133691,
-    "skorlanan": 1250,
+    "elite_pattern": 48137,
+    "scanner_pattern": 112540,
+    "elite_satir": 81407,
+    "scanner_satir": 133689,
+    "skorlanan": 1241,
     "min_ornek": 10,
-    "guncelleme": "2027-01-01T18:01:31"
+    "guncelleme": "2027-01-01T18:09:41"
   }
 }
