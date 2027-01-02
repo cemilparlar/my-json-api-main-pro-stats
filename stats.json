@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 107345,
+    "won": 107346,
     "lost": 25474,
     "rate": 80.8,
-    "total": 132819,
+    "total": 132820,
     "last_24h": {
-      "won": 40,
-      "lost": 7,
-      "rate": 85.1,
-      "total": 47
+      "won": 41,
+      "lost": 9,
+      "rate": 82.0,
+      "total": 50
     },
     "all": {
       "won": 119119,
       "lost": 61442,
       "total": 180561,
       "rate": 66.0,
-      "excluded": 47742
+      "excluded": 47741
     }
   },
   "by_day": [
@@ -47,12 +47,12 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 19424
+      "count": 19422
     },
     {
       "label": "Saturday",
       "rate": 80.6,
-      "count": 44520
+      "count": 44523
     }
   ],
   "by_hour": [
@@ -74,7 +74,7 @@
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 10893
+      "count": 10892
     },
     {
       "label": "14:00",
@@ -99,7 +99,7 @@
     {
       "label": "18:00",
       "rate": 80.6,
-      "count": 13551
+      "count": 13550
     },
     {
       "label": "19:00",
@@ -113,8 +113,8 @@
     },
     {
       "label": "11:00",
-      "rate": 80.5,
-      "count": 7557
+      "rate": 80.4,
+      "count": 7560
     },
     {
       "label": "09:00",
@@ -508,10 +508,10 @@
     },
     {
       "name": "Match Result 2",
-      "won": 1216,
+      "won": 1217,
       "lost": 204,
-      "rate": 85.63,
-      "count": 1420
+      "rate": 85.64,
+      "count": 1421
     },
     {
       "name": "Handicap (0:1) 2",
@@ -566,8 +566,8 @@
   "top_odds": [
     {
       "odd": 1.76,
-      "rate": 89.6,
-      "count": 125
+      "rate": 88.89,
+      "count": 126
     },
     {
       "odd": 1.75,
@@ -1070,11 +1070,11 @@
   "patterns": {
     "gecmis_satir": 181698,
     "elite_pattern": 48226,
-    "scanner_pattern": 112675,
+    "scanner_pattern": 112670,
     "elite_satir": 81489,
-    "scanner_satir": 133787,
-    "skorlanan": 1149,
+    "scanner_satir": 133784,
+    "skorlanan": 1137,
     "min_ornek": 10,
-    "guncelleme": "2027-01-02T16:05:31"
+    "guncelleme": "2027-01-02T16:14:54"
   }
 }
