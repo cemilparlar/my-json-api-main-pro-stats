@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 107608,
-    "lost": 25516,
+    "won": 107618,
+    "lost": 25517,
     "rate": 80.8,
-    "total": 133124,
+    "total": 133135,
     "last_24h": {
-      "won": 276,
-      "lost": 74,
+      "won": 284,
+      "lost": 76,
       "rate": 78.9,
-      "total": 350
+      "total": 360
     },
     "all": {
       "won": 119407,
       "lost": 61595,
       "total": 181002,
       "rate": 66.0,
-      "excluded": 47878
+      "excluded": 47867
     }
   },
   "by_day": [
@@ -47,12 +47,12 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 19416
+      "count": 19417
     },
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 44828
+      "count": 44838
     }
   ],
   "by_hour": [
@@ -83,8 +83,8 @@
     },
     {
       "label": "15:00",
-      "rate": 80.9,
-      "count": 14600
+      "rate": 81.0,
+      "count": 14609
     },
     {
       "label": "16:00",
@@ -103,13 +103,13 @@
     },
     {
       "label": "19:00",
-      "rate": 80.6,
-      "count": 12877
+      "rate": 80.5,
+      "count": 12878
     },
     {
       "label": "20:00",
       "rate": 81.3,
-      "count": 4187
+      "count": 4188
     },
     {
       "label": "11:00",
@@ -630,19 +630,19 @@
       "count": 112
     },
     {
-      "odd": 1.44,
-      "rate": 84.78,
-      "count": 578
-    },
-    {
       "odd": 1.71,
       "rate": 84.71,
       "count": 85
     },
     {
+      "odd": 1.44,
+      "rate": 84.63,
+      "count": 579
+    },
+    {
       "odd": 1.45,
-      "rate": 84.2,
-      "count": 367
+      "rate": 84.24,
+      "count": 368
     },
     {
       "odd": 1.6,
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 181693,
-    "elite_pattern": 48322,
+    "elite_pattern": 48323,
     "scanner_pattern": 112893,
-    "elite_satir": 81425,
-    "scanner_satir": 133711,
-    "skorlanan": 707,
+    "elite_satir": 81426,
+    "scanner_satir": 133710,
+    "skorlanan": 691,
     "min_ornek": 10,
-    "guncelleme": "2027-01-02T20:11:06"
+    "guncelleme": "2027-01-02T20:19:37"
   }
 }
