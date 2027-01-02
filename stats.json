@@ -1,28 +1,28 @@
 {
   "summary": {
-    "won": 107374,
-    "lost": 25480,
+    "won": 107394,
+    "lost": 25481,
     "rate": 80.8,
-    "total": 132854,
+    "total": 132875,
     "last_24h": {
-      "won": 55,
-      "lost": 18,
-      "rate": 75.3,
-      "total": 73
+      "won": 75,
+      "lost": 25,
+      "rate": 75.0,
+      "total": 100
     },
     "all": {
       "won": 119171,
       "lost": 61484,
       "total": 180655,
       "rate": 66.0,
-      "excluded": 47801
+      "excluded": 47780
     }
   },
   "by_day": [
     {
       "label": "Monday",
       "rate": 80.8,
-      "count": 8953
+      "count": 8952
     },
     {
       "label": "Tuesday",
@@ -47,12 +47,12 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 19420
+      "count": 19418
     },
     {
       "label": "Saturday",
       "rate": 80.6,
-      "count": 44558
+      "count": 44582
     }
   ],
   "by_hour": [
@@ -69,32 +69,32 @@
     {
       "label": "12:00",
       "rate": 81.3,
-      "count": 9536
+      "count": 9541
     },
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 10892
+      "count": 10916
     },
     {
       "label": "14:00",
       "rate": 80.7,
-      "count": 14054
+      "count": 14053
     },
     {
       "label": "15:00",
       "rate": 80.8,
-      "count": 14435
+      "count": 14434
     },
     {
       "label": "16:00",
       "rate": 80.4,
-      "count": 10866
+      "count": 10864
     },
     {
       "label": "17:00",
       "rate": 80.7,
-      "count": 11887
+      "count": 11886
     },
     {
       "label": "18:00",
@@ -104,12 +104,12 @@
     {
       "label": "19:00",
       "rate": 80.5,
-      "count": 12874
+      "count": 12872
     },
     {
       "label": "20:00",
-      "rate": 81.3,
-      "count": 4186
+      "rate": 81.4,
+      "count": 4185
     },
     {
       "label": "11:00",
@@ -204,11 +204,6 @@
       "count": 26
     },
     {
-      "team": "Jeunesse Sporti",
-      "rate": 96.0,
-      "count": 25
-    },
-    {
       "team": "Weymouth",
       "rate": 95.83,
       "count": 24
@@ -277,6 +272,11 @@
       "team": "Czech Republic",
       "rate": 94.12,
       "count": 34
+    },
+    {
+      "team": "Serbia",
+      "rate": 93.94,
+      "count": 33
     }
   ],
   "top_leagues": [
@@ -508,17 +508,17 @@
     },
     {
       "name": "Match Result 2",
-      "won": 1217,
+      "won": 1218,
       "lost": 204,
-      "rate": 85.64,
-      "count": 1421
+      "rate": 85.65,
+      "count": 1422
     },
     {
       "name": "Handicap (0:1) 2",
-      "won": 2159,
+      "won": 2161,
       "lost": 375,
-      "rate": 85.2,
-      "count": 2534
+      "rate": 85.21,
+      "count": 2536
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -557,10 +557,10 @@
     },
     {
       "name": "Both Teams to Score - No",
-      "won": 1149,
-      "lost": 236,
-      "rate": 82.96,
-      "count": 1385
+      "won": 1153,
+      "lost": 237,
+      "rate": 82.95,
+      "count": 1390
     }
   ],
   "top_odds": [
@@ -616,8 +616,8 @@
     },
     {
       "odd": 1.46,
-      "rate": 85.12,
-      "count": 336
+      "rate": 85.16,
+      "count": 337
     },
     {
       "odd": 1.97,
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 181698,
-    "elite_pattern": 48223,
-    "scanner_pattern": 112677,
-    "elite_satir": 81483,
-    "scanner_satir": 133774,
-    "skorlanan": 1096,
+    "gecmis_satir": 181700,
+    "elite_pattern": 48225,
+    "scanner_pattern": 112658,
+    "elite_satir": 81465,
+    "scanner_satir": 133750,
+    "skorlanan": 1045,
     "min_ornek": 10,
-    "guncelleme": "2027-01-02T18:02:55"
+    "guncelleme": "2027-01-02T18:11:24"
   }
 }
