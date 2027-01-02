@@ -1,21 +1,21 @@
 {
   "summary": {
-    "won": 107440,
-    "lost": 25485,
+    "won": 107443,
+    "lost": 25486,
     "rate": 80.8,
-    "total": 132925,
+    "total": 132929,
     "last_24h": {
-      "won": 124,
-      "lost": 38,
+      "won": 127,
+      "lost": 39,
       "rate": 76.5,
-      "total": 162
+      "total": 166
     },
     "all": {
       "won": 119229,
       "lost": 61506,
       "total": 180735,
       "rate": 66.0,
-      "excluded": 47810
+      "excluded": 47806
     }
   },
   "by_day": [
@@ -52,7 +52,7 @@
     {
       "label": "Saturday",
       "rate": 80.7,
-      "count": 44637
+      "count": 44641
     }
   ],
   "by_hour": [
@@ -74,7 +74,7 @@
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 10940
+      "count": 10944
     },
     {
       "label": "14:00",
@@ -480,10 +480,10 @@
     },
     {
       "name": "1st Half Under 0.5",
-      "won": 115,
+      "won": 116,
       "lost": 16,
-      "rate": 87.79,
-      "count": 131
+      "rate": 87.88,
+      "count": 132
     },
     {
       "name": "Away Team 1st Half Under 0.5",
@@ -558,9 +558,9 @@
     {
       "name": "Both Teams to Score - No",
       "won": 1154,
-      "lost": 236,
-      "rate": 83.02,
-      "count": 1390
+      "lost": 237,
+      "rate": 82.96,
+      "count": 1391
     }
   ],
   "top_odds": [
@@ -1068,13 +1068,13 @@
     }
   ],
   "patterns": {
-    "gecmis_satir": 181691,
+    "gecmis_satir": 181700,
     "elite_pattern": 48253,
     "scanner_pattern": 112733,
-    "elite_satir": 81440,
-    "scanner_satir": 133731,
-    "skorlanan": 963,
+    "elite_satir": 81441,
+    "scanner_satir": 133733,
+    "skorlanan": 969,
     "min_ornek": 10,
-    "guncelleme": "2027-01-02T19:19:21"
+    "guncelleme": "2027-01-02T19:27:42"
   }
 }
