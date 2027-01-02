@@ -1,28 +1,28 @@
 {
   "summary": {
-    "won": 107340,
-    "lost": 25479,
+    "won": 107344,
+    "lost": 25477,
     "rate": 80.8,
-    "total": 132819,
+    "total": 132821,
     "last_24h": {
-      "won": 136,
-      "lost": 26,
-      "rate": 84.0,
-      "total": 162
+      "won": 140,
+      "lost": 27,
+      "rate": 83.8,
+      "total": 167
     },
     "all": {
-      "won": 119109,
-      "lost": 61435,
-      "total": 180544,
+      "won": 119114,
+      "lost": 61437,
+      "total": 180551,
       "rate": 66.0,
-      "excluded": 47725
+      "excluded": 47730
     }
   },
   "by_day": [
     {
       "label": "Monday",
       "rate": 80.8,
-      "count": 8954
+      "count": 8953
     },
     {
       "label": "Tuesday",
@@ -47,19 +47,19 @@
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 19426
+      "count": 19425
     },
     {
       "label": "Saturday",
       "rate": 80.6,
-      "count": 44515
+      "count": 44519
     }
   ],
   "by_hour": [
     {
       "label": "08:00",
-      "rate": 81.8,
-      "count": 1222
+      "rate": 81.9,
+      "count": 1224
     },
     {
       "label": "10:00",
@@ -380,10 +380,10 @@
     },
     {
       "name": "MYN",
-      "won": 21,
+      "won": 22,
       "lost": 1,
-      "rate": 95.45,
-      "count": 22
+      "rate": 95.65,
+      "count": 23
     },
     {
       "name": "KAPL",
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 181660,
-    "elite_pattern": 48224,
-    "scanner_pattern": 112680,
-    "elite_satir": 81476,
-    "scanner_satir": 133761,
-    "skorlanan": 1122,
+    "elite_pattern": 48223,
+    "scanner_pattern": 112679,
+    "elite_satir": 81474,
+    "scanner_satir": 133758,
+    "skorlanan": 1109,
     "min_ornek": 10,
-    "guncelleme": "2027-01-02T13:38:25"
+    "guncelleme": "2027-01-02T13:46:44"
   }
 }
