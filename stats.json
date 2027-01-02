@@ -1,21 +1,21 @@
 {
   "summary": {
     "won": 107394,
-    "lost": 25481,
+    "lost": 25477,
     "rate": 80.8,
-    "total": 132875,
+    "total": 132871,
     "last_24h": {
-      "won": 75,
-      "lost": 25,
-      "rate": 75.0,
-      "total": 100
+      "won": 80,
+      "lost": 27,
+      "rate": 74.8,
+      "total": 107
     },
     "all": {
-      "won": 119171,
-      "lost": 61484,
-      "total": 180655,
+      "won": 119177,
+      "lost": 61489,
+      "total": 180666,
       "rate": 66.0,
-      "excluded": 47780
+      "excluded": 47795
     }
   },
   "by_day": [
@@ -27,7 +27,7 @@
     {
       "label": "Tuesday",
       "rate": 80.9,
-      "count": 10931
+      "count": 10928
     },
     {
       "label": "Wednesday",
@@ -37,22 +37,22 @@
     {
       "label": "Sunday",
       "rate": 80.7,
-      "count": 31101
+      "count": 31099
     },
     {
       "label": "Thursday",
-      "rate": 81.5,
-      "count": 7819
+      "rate": 81.6,
+      "count": 7818
     },
     {
       "label": "Friday",
       "rate": 80.7,
-      "count": 19418
+      "count": 19417
     },
     {
       "label": "Saturday",
       "rate": 80.6,
-      "count": 44582
+      "count": 44585
     }
   ],
   "by_hour": [
@@ -69,12 +69,12 @@
     {
       "label": "12:00",
       "rate": 81.3,
-      "count": 9541
+      "count": 9540
     },
     {
       "label": "13:00",
       "rate": 81.3,
-      "count": 10916
+      "count": 10915
     },
     {
       "label": "14:00",
@@ -84,7 +84,7 @@
     {
       "label": "15:00",
       "rate": 80.8,
-      "count": 14434
+      "count": 14432
     },
     {
       "label": "16:00",
@@ -269,14 +269,14 @@
       "count": 39
     },
     {
+      "team": "Club Africain",
+      "rate": 94.74,
+      "count": 38
+    },
+    {
       "team": "Czech Republic",
       "rate": 94.12,
       "count": 34
-    },
-    {
-      "team": "Serbia",
-      "rate": 93.94,
-      "count": 33
     }
   ],
   "top_leagues": [
@@ -494,10 +494,10 @@
     },
     {
       "name": "1st Half Result 1",
-      "won": 446,
+      "won": 445,
       "lost": 70,
-      "rate": 86.43,
-      "count": 516
+      "rate": 86.41,
+      "count": 515
     },
     {
       "name": "Over 0.5 Goals",
@@ -515,10 +515,10 @@
     },
     {
       "name": "Handicap (0:1) 2",
-      "won": 2161,
+      "won": 2160,
       "lost": 375,
       "rate": 85.21,
-      "count": 2536
+      "count": 2535
     },
     {
       "name": "Home Team 1st Half Under 0.5",
@@ -550,10 +550,10 @@
     },
     {
       "name": "Match Result 1",
-      "won": 3225,
-      "lost": 645,
-      "rate": 83.33,
-      "count": 3870
+      "won": 3227,
+      "lost": 646,
+      "rate": 83.32,
+      "count": 3873
     },
     {
       "name": "Both Teams to Score - No",
@@ -631,8 +631,8 @@
     },
     {
       "odd": 1.44,
-      "rate": 84.48,
-      "count": 580
+      "rate": 84.46,
+      "count": 579
     },
     {
       "odd": 1.6,
@@ -640,14 +640,14 @@
       "count": 167
     },
     {
+      "odd": 1.45,
+      "rate": 84.11,
+      "count": 365
+    },
+    {
       "odd": 1.67,
       "rate": 84.11,
       "count": 107
-    },
-    {
-      "odd": 1.45,
-      "rate": 83.88,
-      "count": 366
     },
     {
       "odd": 1.71,
@@ -1069,12 +1069,12 @@
   ],
   "patterns": {
     "gecmis_satir": 181700,
-    "elite_pattern": 48225,
-    "scanner_pattern": 112658,
-    "elite_satir": 81465,
-    "scanner_satir": 133750,
-    "skorlanan": 1045,
+    "elite_pattern": 48226,
+    "scanner_pattern": 112659,
+    "elite_satir": 81463,
+    "scanner_satir": 133738,
+    "skorlanan": 1034,
     "min_ornek": 10,
-    "guncelleme": "2027-01-02T18:11:24"
+    "guncelleme": "2027-01-02T18:19:50"
   }
 }
